@@ -1,19 +1,19 @@
-// Görünür müşteri yorumları (Google'daki gerçek yorumlar). Yorum yıldızı şeması verilmez (sahip kararı, 29 Kasım 2026).
-import { GOOGLE_REVIEWS, GOOGLE_PROFILE_URL, reviewStats } from '@/lib/reviews';
+// Görünür müşteri yorumları (Google'daki gerçek yorumlar; iki Google profili). Yorum yıldızı şeması verilmez (sahip kararı, 29 Kasım 2026).
+import { GOOGLE_REVIEWS, GOOGLE_PROFILE_URL, GOOGLE_REVIEW_URL_2, reviewStats } from '@/lib/reviews';
 
 type L = 'tr' | 'en' | 'ru' | 'de' | 'es' | 'fr' | 'pl' | 'uk' | 'nl' | 'ar';
 const hasLang = (x: string | string[], l: string) => (Array.isArray(x) ? x.includes(l) : x === l);
 const T = {
-  tr: { h: 'Müşteri Yorumları', on: "Google'da", rev: 'yorum', all: "Tüm yorumları Google'da gör", shown: (n: number, c: number) => `Google profilinde ${c} yorum var; metni doğrulanmış ${n} tanesi burada gösteriliyor.` },
-  en: { h: 'Customer Reviews', on: 'on Google', rev: 'reviews', all: 'See all reviews on Google', shown: (n: number, c: number) => `The Google profile has ${c} reviews; the ${n} with verified text are shown here.` },
-  ru: { h: 'Отзывы клиентов', on: 'в Google', rev: 'отзывов', all: 'Все отзывы в Google', shown: (n: number, c: number) => `В профиле Google ${c} отзывов; здесь показаны ${n} с проверенным текстом.` },
-  de: { h: 'Kundenbewertungen', on: 'bei Google', rev: 'Bewertungen', all: 'Alle Bewertungen bei Google ansehen', shown: (n: number, c: number) => `Das Google-Profil hat ${c} Bewertungen; ${n} mit geprüftem Text werden hier gezeigt.` },
-  es: { h: 'Opiniones de clientes', on: 'en Google', rev: 'opiniones', all: 'Ver todas las opiniones en Google', shown: (n: number, c: number) => `El perfil de Google tiene ${c} opiniones; aquí se muestran ${n} con texto verificado.` },
-  fr: { h: 'Avis clients', on: 'sur Google', rev: 'avis', all: 'Voir tous les avis sur Google', shown: (n: number, c: number) => `Le profil Google compte ${c} avis ; ${n} avec texte vérifié sont affichés ici.` },
-  pl: { h: 'Opinie klientów', on: 'w Google', rev: 'opinii', all: 'Zobacz wszystkie opinie w Google', shown: (n: number, c: number) => `Profil Google ma ${c} opinii; tutaj pokazano ${n} ze zweryfikowanym tekstem.` },
-  uk: { h: 'Відгуки клієнтів', on: 'у Google', rev: 'відгуків', all: 'Усі відгуки в Google', shown: (n: number, c: number) => `У профілі Google ${c} відгуків; тут показано ${n} з перевіреним текстом.` },
-  nl: { h: 'Klantbeoordelingen', on: 'op Google', rev: 'beoordelingen', all: 'Alle beoordelingen op Google bekijken', shown: (n: number, c: number) => `Het Google-profiel heeft ${c} beoordelingen; ${n} met geverifieerde tekst worden hier getoond.` },
-  ar: { h: 'آراء العملاء', on: 'على Google', rev: 'تقييمات', all: 'عرض كل التقييمات على Google', shown: (n: number, c: number) => `لدى ملف Google ${c} تقييمات؛ يُعرض هنا ${n} منها بنص موثّق.` },
+  tr: { w: "Google'da yorum yazın", h: 'Müşteri Yorumları', on: "Google'da", rev: 'yorum', all: "Tüm yorumları Google'da gör", shown: (n: number, c: number) => `Google profillerimizde ${c} yorum var; metni doğrulanmış ${n} tanesi burada gösteriliyor.` },
+  en: { w: 'Write a review on Google', h: 'Customer Reviews', on: 'on Google', rev: 'reviews', all: 'See all reviews on Google', shown: (n: number, c: number) => `Our Google profiles have ${c} reviews; the ${n} with verified text are shown here.` },
+  ru: { w: 'Оставить отзыв в Google', h: 'Отзывы клиентов', on: 'в Google', rev: 'отзывов', all: 'Все отзывы в Google', shown: (n: number, c: number) => `В наших профилях Google ${c} отзывов; здесь показаны ${n} с проверенным текстом.` },
+  de: { w: 'Bewertung bei Google schreiben', h: 'Kundenbewertungen', on: 'bei Google', rev: 'Bewertungen', all: 'Alle Bewertungen bei Google ansehen', shown: (n: number, c: number) => `Unsere Google-Profile haben ${c} Bewertungen; ${n} mit geprüftem Text werden hier gezeigt.` },
+  es: { w: 'Escribir una opinión en Google', h: 'Opiniones de clientes', on: 'en Google', rev: 'opiniones', all: 'Ver todas las opiniones en Google', shown: (n: number, c: number) => `Nuestros perfiles de Google tienen ${c} opiniones; aquí se muestran ${n} con texto verificado.` },
+  fr: { w: 'Laisser un avis sur Google', h: 'Avis clients', on: 'sur Google', rev: 'avis', all: 'Voir tous les avis sur Google', shown: (n: number, c: number) => `Nos profils Google comptent ${c} avis ; ${n} avec texte vérifié sont affichés ici.` },
+  pl: { w: 'Napisz opinię w Google', h: 'Opinie klientów', on: 'w Google', rev: 'opinii', all: 'Zobacz wszystkie opinie w Google', shown: (n: number, c: number) => `Nasze profile Google mają ${c} opinii; tutaj pokazano ${n} ze zweryfikowanym tekstem.` },
+  uk: { w: 'Залишити відгук у Google', h: 'Відгуки клієнтів', on: 'у Google', rev: 'відгуків', all: 'Усі відгуки в Google', shown: (n: number, c: number) => `У наших профілях Google ${c} відгуків; тут показано ${n} з перевіреним текстом.` },
+  nl: { w: 'Schrijf een review op Google', h: 'Klantbeoordelingen', on: 'op Google', rev: 'beoordelingen', all: 'Alle beoordelingen op Google bekijken', shown: (n: number, c: number) => `Onze Google-profielen hebben ${c} beoordelingen; ${n} met geverifieerde tekst worden hier getoond.` },
+  ar: { w: 'اكتب تقييمًا على Google', h: 'آراء العملاء', on: 'على Google', rev: 'تقييمات', all: 'عرض كل التقييمات على Google', shown: (n: number, c: number) => `لدى ملفاتنا على Google ${c} تقييمًا؛ يُعرض هنا ${n} منها بنص موثّق.` },
 } as const;
 
 // schema: sayfada işletme şeması yorumları zaten üretmiyorsa (BusinessSchema reviews=...) true ver; aynı @id'li düğüme yalnızca yorum alanlarını ekler.
@@ -47,6 +47,8 @@ export default function ReviewsBlock({ lang = 'tr', schema = false }: { lang?: L
       </div>
       <p style={{ marginTop: 12, fontSize: 14 }}>
         <a href={GOOGLE_PROFILE_URL} target="_blank" rel="noopener noreferrer">{t.all}</a>
+        {' · '}
+        <a href={GOOGLE_REVIEW_URL_2} target="_blank" rel="noopener noreferrer">{t.w}</a>
       </p>
     </section>
   );
