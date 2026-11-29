@@ -14,7 +14,7 @@ const BASE_URL = 'https://swaphubs.com';
 const PARENT = `${BASE_URL}/terzi`;
 const PHONE = '+90 531 898 64 18';
 const PHONE_E = '+905318986418';
-const GBP_URL = 'https://www.google.com/maps?cid=5846987472659818117';
+const GBP_URL = 'https://www.google.com/maps?cid=6436895271281342624';
 const HOURS = '08:00–23:00';
 const WA = (t: string) => `https://wa.me/905318986418?text=${encodeURIComponent(t)}`;
 const GREEN = '#2d8c6e', INK = '#1f2a24', TEXT = '#3b4a42', MUTED = '#6b7a72', SOFT = '#f4faf7', BORDER = '#e3ece7';
