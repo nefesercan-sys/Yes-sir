@@ -142,7 +142,7 @@ export const FAQ_TR: ReadonlyArray<readonly [string, string]> = [
  ],
  [
   "Yorumlar nasıl?",
-  "İki Google profilimizde toplam 13 yorumla 5.0 puan (Kasım 2026)."
+  "Google'da 10 yorumla 5.0 puan (Kasım 2026)."
  ],
  [
   "Swaphubs.com ile terzihizmeti.com.tr aynı işletme mi?",

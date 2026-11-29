@@ -16,8 +16,6 @@ export type RLang = 'tr' | 'en' | 'ru' | 'de';
 
 export const GOOGLE_PROFILE_URL = 'https://www.google.com/maps?cid=6436895271281342624';
 export const GOOGLE_REVIEW_URL  = 'https://www.google.com/maps?cid=6436895271281342624';
-/** swaphubs.com'un kendi Google profili (29 Kasım 2026'dan itibaren; 3 yorum, 5,0). */
-export const GOOGLE_PROFILE_URL_2 = 'https://www.google.com/maps?cid=5846987472659818117';
 
 export const GOOGLE_REVIEWS: GoogleReview[] = [
   {
@@ -83,27 +81,11 @@ export const GOOGLE_REVIEWS: GoogleReview[] = [
     lang: 'de',
     text: 'Top Service, tolle Arbeit. Vielen Dank und bis zum nächsten Mal.',
   },
-  // ── swaphubs profili (cid=5846987472659818117) — sahibin ekran görüntüsünden, 29 Kasım 2026 ──
-  // Selvinaz D. (5★, ~Ekim 2026) metni ekranda kısaltılmış göründüğü için EKLENMEDİ; tam metin gelince eklenebilir.
-  {
-    author: 'Anastasia B.',
-    rating: 5,
-    date: '2026-10',
-    lang: 'en',
-    text: 'Very happy with the Service. Quick and efficient. Got my trousers picked up and delivered the next day. Can only recommend',
-  },
-  {
-    author: 'M. Akın E.',
-    rating: 5,
-    date: '2026-08',
-    lang: 'tr',
-    text: 'İstanbul da yetişmiş işinin ehli bir usta.. Fiyat ları da çok uygun.',
-  },
 ];
 
-// İşletmenin iki Google profilindeki toplam: terzihizmeti profili 5,0 · 10 yorum + swaphubs profili 5,0 · 3 yorum (29 Kasım 2026, sahibin ekranından). Yeni yorum gelince count'u güncelle.
+// Google profilindeki toplam puan ve yorum sayısı (Google profil ekranında doğrulandı: 5,0 · 10 yorum). Yeni yorum gelince count'u güncelle.
 // Listedeki GOOGLE_REVIEWS yalnızca metni birebir doğrulanmış yorumlardır; sayı profildeki toplamı gösterir.
-export const GOOGLE_PROFILE_STATS = { count: 13, average: '5.0' };
+export const GOOGLE_PROFILE_STATS = { count: 10, average: '5.0' };
 
 export function reviewStats() {
   return GOOGLE_PROFILE_STATS;
