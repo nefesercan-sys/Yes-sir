@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL } from '@/lib/business';
 import SpeakableSchema from '@/components/SpeakableSchema';
 import QuickActionBanner from '@/components/QuickActionBanner';
+import ReviewsBlock from '@/components/ReviewsBlock';
 import { jsonLdString, faqPageSchema } from '@/lib/json-ld';
 
 import { resimFiyat } from '@/lib/meta-fit';
@@ -573,6 +574,8 @@ export default function TerziCagirPage() {
         </section>
 
         {/* FOOTER */}
+        <ReviewsBlock lang="tr" />
+
         <footer className="footer">
           <div className="footer-brand">Terzi Can · Konyaaltı, Antalya</div>
           <p style={{fontSize:'.72rem',color:'rgba(255,255,255,.3)'}}>

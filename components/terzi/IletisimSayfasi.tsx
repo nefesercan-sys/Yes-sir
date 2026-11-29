@@ -5,6 +5,7 @@
 // Tek doğruluk kaynağı: lib/seo-data.ts (SITE, BUSINESS_ID, PHONE, PHONE_TEL, MAPS, SERVICES, serviceUrl...).
 // Siteye özgü ayarlar yalnızca aşağıdaki SITE_CFG bloğundadır.
 // ============================================================
+import ReviewsBlock from '@/components/ReviewsBlock';
 import QuickActionBanner from '@/components/QuickActionBanner';
 import { BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL } from '@/lib/business';
 import { lastMod } from '@/lib/lastmod';
@@ -460,6 +461,7 @@ export default function IletisimSayfasi({ lang }: { lang: Lang }) {
               </nav>
             </div>
           </section>
+          <ReviewsBlock lang={lang} />
           <QuickActionBanner lang={lang} />
         </main>
       </div>

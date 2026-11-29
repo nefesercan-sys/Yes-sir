@@ -9,6 +9,7 @@ import { findDistrict, byPriority } from '@/lib/seo-data';
 import { isFar, farDesc, farNote } from '@/lib/uzak-bolge';
 import { trAreaJobsDesc } from '@/lib/kw-desc';
 import FaqBlock from '@/components/FaqBlock';
+import ReviewsBlock from '@/components/ReviewsBlock';
 import SpeakableSchema from '@/components/SpeakableSchema';
 import QuickActionBanner from '@/components/QuickActionBanner';
 import { ANTALYA_ILCELERI } from '@/lib/turkiye-lokasyonlar';
@@ -113,6 +114,7 @@ export default async function AntalyaIlceTerziSayfasi({ params }: PageProps) {
       />
       {!isFar(ilce.slug) && <TerziHizmetleriBolumu lang="tr" />}
       <FaqBlock heading={`${ilce.ad} Terzi — Sık Sorulan Sorular`} items={faq} />
+      <ReviewsBlock lang="tr" />
       <KeywordBlock slug={ilce.slug} />
     </>
   );

@@ -904,6 +904,7 @@ export function DistrictPage({ lang, d }: { lang: Lang; d: District }) {
             {(() => { const tz = tzDistrictLink(lang, d); return tz ? (<p style={{ marginTop: '1rem', fontSize: '.9rem' }}><a href={tz.href} hrefLang={lang} style={{ textDecoration: 'underline' }}>{tz.label}</a></p>) : null; })()}
           </div>
         </section>
+        <ReviewsBlock lang={lang} />
         {otherLangLinks(lang, (l) => districtUrl(l, d), (l) => isIndexable(l, d.slug))}
       </Shell>
     </>
@@ -1034,6 +1035,7 @@ export function ServicePage({ lang, s }: { lang: Lang; s: Service }) {
             <div>{[...related].reverse().map((x) => (<a key={x.id} href={serviceUrl(lang, x)} style={linkChip}>{x.name[lang]}</a>))}</div>
           </div>
         </section>
+        <ReviewsBlock lang={lang} />
         {otherLangLinks(lang, (l) => serviceUrl(l, s))}
       </Shell>
     </>
