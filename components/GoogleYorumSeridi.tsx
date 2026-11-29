@@ -1,5 +1,5 @@
 // Tüm sayfaların altında: Google'da yorum yazma bağlantısı (Google İşletme Profili: TERZİ Can - Antalya Tailor Service).
-// Bağlantı lib/business.ts GOOGLE_REVIEW_URL'den gelir (swaphubs profili cid=5846987472659818117). Puan/yorum sayısı YAZILMAZ.
+// Bağlantı lib/business.ts GOOGLE_REVIEW_URL'den gelir (profil cid=6436895271281342624). Puan/yorum sayısı YAZILMAZ.
 import { GOOGLE_REVIEW_URL } from '@/lib/business';
 
 const T: Record<string, { q: string; cta: string }> = {
