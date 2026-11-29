@@ -119,7 +119,7 @@ const jsonLd = {
         'Seri Üretim ve İhracat',
       ],
       subOrganization: { '@id': 'https://swaphubs.com/terzi#business' },
-      sameAs: [BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL, 'https://www.google.com/maps?cid=6436895271281342624', 'https://terzihizmeti.com.tr'],
+      sameAs: [BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL, 'https://www.google.com/maps?cid=5846987472659818117', 'https://terzihizmeti.com.tr'],
     },
   ],
 };
