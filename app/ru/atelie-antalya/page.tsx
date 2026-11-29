@@ -71,7 +71,7 @@ export const metadata: Metadata = {
     title: 'Ателье в Анталье (Коньяалты) — Ремонт и Пошив Одежды | Terzi Can',
     description:
       'Ремонт, подгонка, пошив одежды и работа с кожей в Анталье. Срочный ремонт, выездной портной. WhatsApp на вашем языке.',
-    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: 'Terzi Can — ателье в Анталье, Коньяалты' }],
+    images: [{ url: OG_IMAGE, width: 801, height: 1212, alt: 'Terzi Can — ателье в Анталье, Коньяалты' }],
     locale: 'ru_RU',
   },
 

@@ -142,6 +142,7 @@ export interface Service {
   time: TimeKey;
   priceFrom?: number; // ₺ — yalnızca sitede zaten yayınlanan başlangıç fiyatları
   priceText?: L4;     // fiyat birden fazla kaleme bölünüyorsa serbest metin
+  timeText?: L4;      // süre için özel metin (varsa time yerine; terzihizmeti ile aynı)
   extra?: { href: string; label: L4 };
 }
 
@@ -275,6 +276,13 @@ export const SERVICES: Service[] = [
   },
   {
     id: 'gelinlik-abiye', icon: '👰', time: 'repair',
+    // Sahip kararı: gelinlikte süre işin kapsamına göre (terzihizmeti ile aynı metin)
+    timeText: {
+      tr: 'Abiye tadilatı aynı gün teslim edilir; gelinlikte süre işlemin kapsamına göre WhatsApp\'ta netleştirilir',
+      en: 'Evening dress alterations are ready the same day; for wedding dresses the time depends on the work and is confirmed on WhatsApp',
+      ru: 'Вечерние платья готовы в тот же день; для свадебных платьев срок зависит от объёма работы и уточняется в WhatsApp',
+      de: 'Abendkleid-Änderungen sind am selben Tag fertig; beim Brautkleid hängt die Dauer vom Umfang ab und wird per WhatsApp geklärt',
+    },
     slug: { tr: 'gelinlik-abiye-tadilati', en: 'wedding-evening-dress-alteration', ru: 'podgonka-svadebnogo-vechernego-platya', de: 'brautkleid-abendkleid-aendern' },
     name: { tr: 'Abiye ve Gelinlik Tadilatı', en: 'Evening & Wedding Dress Alteration', ru: 'Подгонка вечерних и свадебных платьев', de: 'Abendkleid und Brautkleid ändern' },
     q: { tr: 'abiye ve gelinlik tadilatı', en: 'evening dress alteration', ru: 'подгонка вечернего платья', de: 'Abendkleid ändern' },
@@ -489,6 +497,12 @@ export const SERVICES: Service[] = [
   },
   {
     id: 'perde', icon: '🪟', time: 'custom',
+    timeText: {
+      tr: 'Süre perde sayısına ve işe göre WhatsApp\'ta netleşir',
+      en: 'Timing depends on the number of curtains and the work; confirmed on WhatsApp',
+      ru: 'Срок зависит от количества штор и работы; уточняется в WhatsApp',
+      de: 'Die Dauer hängt von der Anzahl der Gardinen und dem Aufwand ab; Klärung per WhatsApp',
+    },
     slug: { tr: 'perde-dikimi-kisaltma', en: 'curtain-sewing-hemming', ru: 'poshiv-i-podshiv-shtor', de: 'gardinen-naehen-kuerzen' },
     name: { tr: 'Perde Dikimi ve Kısaltma', en: 'Curtain Sewing & Hemming', ru: 'Пошив и подшив штор', de: 'Gardinen nähen und kürzen' },
     q: { tr: 'perde dikimi ve kısaltma', en: 'curtain hemming', ru: 'подшив штор', de: 'Gardinen kürzen' },
@@ -605,8 +619,11 @@ export const TIME_TEXT: Record<TimeKey, L4> = Object.fromEntries((['repair', 'cu
     return [l, k === 'repair' ? D.repairLine : k === 'custom' ? D.custom : `${D.repairLine}; ${lowerFirst(D.custom)}`];
   })) as L4,
 ])) as Record<TimeKey, L4>;
-export const timeOf = (lang: Lang, s: Service) => TIME_TEXT[s.time][lang];
+export const timeOf = (lang: Lang, s: Service) => (s.timeText ? s.timeText[lang] : TIME_TEXT[s.time][lang]);
 export const priceOf = (lang: Lang, s: Service) =>
   lang !== 'tr' && eurFromText(lang, s.id)
     ? eurFromText(lang, s.id)
     : s.priceText ? s.priceText[lang] : s.priceFrom && lang === 'tr' ? `₺${s.priceFrom}'den başlar` : null; // yabancı dilde: EUR başlangıç fiyatı (varsa), yoksa fotoğrafla
+
+/** /terzi/antalya/<ilçe> bağlantısı; Konyaaltı'nın asıl sayfası başka adreste olduğu için doğrudan oraya (canonical ile aynı). */
+export const ilceHref = (slug: string) => (slug === 'konyaalti' ? '/antalya-konyaalti-terzi-elbise-dikim-tadilat-utu-hizmeti' : `/terzi/antalya/${slug}`);

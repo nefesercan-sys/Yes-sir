@@ -36,13 +36,13 @@ const HOTELS = [
 
 // SSS: görünür liste ve FAQPage şeması (BusinessSchema faq=) bu tek diziden beslenir.
 const FAQ = [
-  { q: 'Do you offer mobile tailor service directly to hotel rooms?', a: `Yes! Tailor Can's mobile tailor service visits any hotel across Antalya. Share your hotel name and room number on WhatsApp. WhatsApp: ${PHONE}` },
+  { q: 'Do you offer mobile tailor service directly to hotel rooms?', a: `Yes. Terzi Can's mobile tailor service visits hotels in our Antalya service area (Konyaaltı, Lara, Belek, Kemer, Side and nearby). Share your hotel name and room number on WhatsApp. WhatsApp: ${PHONE}` },
   { q: 'What currencies and payment methods do you accept?', a: 'Payment in any currency, cash or card, including international credit cards, contactless and mobile payments, right at your hotel. Prices include VAT.' },
   { q: 'Do you visit hotels?', a: 'Yes. We visit hotels in every hotel area we cover; arrange the time on WhatsApp. The tailoring work is priced from a photo.' },
   { q: 'Do you serve Belek and Lara luxury hotels?', a: `Yes! We regularly visit all hotels in Belek, Lara, Kundu, Kemer, and Side. WhatsApp: ${PHONE}` },
   { q: 'How fast can the tailor arrive at my hotel?', a: 'We confirm an appointment on WhatsApp during opening hours (daily 08:00–23:00). The arrival time depends on your location and our schedule.' },
-  { q: 'Do your tailors speak English?', a: `Yes, our customer coordinators and senior tailors speak fluent English, Russian, German, and Turkish.` },
-  { q: 'Do you offer a mobile tailor service in Antalya hotels?', a: `Yes! Tailor Can's mobile tailor service comes to any hotel or address across Antalya. Share your hotel name or location on WhatsApp and our tailor will come to measure, sew and deliver. WhatsApp: ${PHONE}` },
+  { q: 'Do your tailors speak English?', a: `Yes. We reply on WhatsApp in 10 languages, including English, Russian and German.` },
+  { q: 'Do you offer a mobile tailor service in Antalya hotels?', a: `Yes. Terzi Can's mobile tailor service comes to hotels and addresses in our Antalya service area. Share your hotel name or location on WhatsApp and our tailor will come to measure, sew and deliver. WhatsApp: ${PHONE}` },
   { q: 'Which currencies and payment methods do you accept?', a: `Payment in any currency, cash or card, including international credit cards and contactless mobile payments, right at your hotel.` },
   { q: 'Which hotels do you serve in Belek, Lara and Kemer?', a: `We serve all major hotels including Rixos, Regnum, Maxx Royal, Kaya Palazzo, Delphin, Calista, Gloria and Titanic. ${HOTEL_NOTE.en} WhatsApp: ${PHONE}` },
   { q: 'Does the tailor come to the hotel?', a: `Yes, we visit hotels in every hotel area we cover. The price is confirmed on WhatsApp from a photo. WhatsApp: ${PHONE}` },
@@ -195,7 +195,7 @@ export default function HotelTailorAntalyaPage() {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(180px,1fr))', gap: '1px', background: '#E8E0D2' }}>
               {[
                 ['📍', 'Message on WhatsApp', `Send your hotel name and room or request to ${PHONE}`],
-                ['📞', 'Quick Confirmation', 'Our English-speaking team confirms an appointment time on WhatsApp'],
+                ['📞', 'Quick Confirmation', 'We confirm an appointment time on WhatsApp in English'],
                 ['✂️', 'Tailor Visits Hotel', 'Our professional mobile tailor visits your hotel room or lobby'],
                 ['🚗', 'Room Delivery', 'Finished garment delivered back to your hotel door'],
               ].map(([ic, t, d], i) => (
@@ -239,10 +239,10 @@ export default function HotelTailorAntalyaPage() {
         <section style={{ background: '#fff', padding: '4rem 1.5rem' }}>
           <div style={{ maxWidth: '1000px', margin: '0 auto' }}>
             <h2 style={{ fontFamily: 'Georgia,serif', fontSize: '1.9rem', color: '#1C1814', marginBottom: '.5rem' }}>
-              Partner & Frequently Visited Antalya Hotels
+              Hotels in Our Antalya Service Area
             </h2>
             <p style={{ color: '#6B5F53', fontSize: '.88rem', marginBottom: '2rem' }}>
-              We regularly visit all major resort hotels in Antalya. No need to consult the concierge desk — message us directly on WhatsApp for fast service.
+              Examples of hotels in the areas we serve (we are not affiliated with them). No need to consult the concierge desk — message us directly on WhatsApp for fast service.
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '.4rem', marginBottom: '1.5rem' }}>
               {HOTELS.map(hotel => (
@@ -267,7 +267,7 @@ export default function HotelTailorAntalyaPage() {
         <section style={{ background: '#F2EDE4', padding: '4rem 1.5rem' }}>
           <div style={{ maxWidth: '860px', margin: '0 auto' }}>
             <h2 style={{ fontFamily: 'Georgia,serif', fontSize: '1.9rem', color: '#1C1814', marginBottom: '.5rem' }}>
-              Transparent Tourist Pricing (any currency)
+              Transparent Pricing (any currency)
             </h2>
             <p style={{ color: '#6B5F53', fontSize: '.85rem', marginBottom: '1.5rem' }}>Hotel visits and measurements are arranged on WhatsApp — the price is confirmed from a photo.</p>
             <table style={{ width: '100%', borderCollapse: 'collapse', background: '#fff' }}>
@@ -286,7 +286,7 @@ export default function HotelTailorAntalyaPage() {
                   ['Dress / Jacket Alteration','from ₺200 (≈€4)',TURN],
                   ['Sleeve Shortening','from ₺200 (≈€4)',TURN],
                   ['Evening Gown Repair','by photo',TURN],
-                  ['Wedding Dress Alteration (no wedding dress sewing)','by photo',TURN],
+                  ['Wedding Dress Alteration (no wedding dress sewing)','by photo','Time depends on the work'],
                   ['Tear Repair','by photo',TURN],
                 ].map(([s, p, t], i) => (
                   <tr key={i} style={{ borderBottom: '1px solid rgba(60,40,20,.06)', background: i % 2 ? 'rgba(184,151,90,.02)' : '#fff' }}>
@@ -298,7 +298,7 @@ export default function HotelTailorAntalyaPage() {
               </tbody>
             </table>
             <div style={{ marginTop: '1rem', fontSize: '.8rem', color: '#6B5F53', textAlign: 'center' }}>
-              💳 Payment in any currency: cash or credit card / contactless / Apple Pay. Prices include VAT.
+              💳 Payment in any currency: cash or card (contactless accepted). Prices include VAT.
             </div>
           </div>
         </section>

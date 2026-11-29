@@ -212,8 +212,8 @@ const LOCAL_UI: Record<Lang, { h: (n: string) => string; where: string; needs: s
 const SW_DIST_TITLES: Record<Lang, ((n: string) => string)[]> = {
   tr: [(n) => `${n} Terzi Çağır · Kıyafet Dikimi, Tamiri, Tadilatı`, (n) => `${n} Terzi Çağır · Tamir, Tadilat, Dikim`, (n) => `${n} Terzi · Tamir, Tadilat | Terzi Can`, (n) => `${n} Terzi | Terzi Can`],
   en: [(n) => `Call a Tailor in ${n} · Sewing, Repairs, Alterations`, (n) => `${n} Tailor on Call · Repairs, Alterations | Terzi Can`, (n) => `Tailor in ${n} | Terzi Can`],
-  ru: [(n) => `Портной на дом ${n}: пошив, ремонт, подгонка`, (n) => `Портной на выезд ${n}: ремонт, подгонка | Terzi Can`, (n) => `Портной ${n} | Terzi Can`],
-  de: [(n) => `Schneider rufen ${n} · Nähen, Reparatur, Änderung`, (n) => `Schneider ${n} auf Abruf: Reparatur, Änderung`, (n) => `Schneider ${n} | Terzi Can`],
+  ru: [(n) => `Портной на дом, ${n}: пошив, ремонт, подгонка`, (n) => `Портной на выезд, ${n}: ремонт, подгонка | Terzi Can`, (n) => `Портной ${n} | Terzi Can`],
+  de: [(n) => `Schneider rufen in ${n} · Nähen, Reparatur, Änderung`, (n) => `Schneider ${n} auf Abruf: Reparatur, Änderung`, (n) => `Schneider ${n} | Terzi Can`],
 };
 function districtCopy(lang: Lang, d: District) {
   const r0 = _districtCopy(lang, d);
@@ -424,7 +424,7 @@ function serviceCopy(lang: Lang, s: Service) {
   const lead = { tr: 'Fotoğrafını WhatsApp\'tan at,', en: 'Send a photo on WhatsApp,', ru: 'Пришлите фото в WhatsApp,', de: 'Foto per WhatsApp senden,' }[lang];
   const rep = { tr: 'fiyatı ve gününü söyleyelim.', en: 'we reply with price and date.', ru: 'ответим ценой и сроком.', de: 'wir nennen Preis und Termin.' }[lang];
   const open = { tr: 'Her gün 08:00–23:00', en: 'Daily 08:00–23:00', ru: 'Ежедневно 08:00–23:00', de: 'Täglich 08:00–23:00' }[lang];
-  const pickup = { tr: 'otellere servis', en: 'hotel pick-up', ru: 'выезд в отели', de: 'Hotelabholung' }[lang];
+  const pickup = { tr: 'Otellere servis', en: 'Hotel pick-up', ru: 'Выезд в отели', de: 'Hotelabholung' }[lang];
   const priceTxt = price ? (lang === 'tr' ? `2026 fiyatı ${price}` : price) : '';
   const info = [tm, priceTxt].filter(Boolean).join(', ');
   const candidates = [
@@ -480,7 +480,7 @@ function serviceFaq(lang: Lang, s: Service): [string, string][] {
   // Hizmete özgü süreç sorusu + (tamir/tadilat hizmetlerinde) acil iş sorusu
   const urgentQ: Record<Lang, string> = { tr: `${nm} acil yapılabilir mi?`, en: `Can ${nm.toLowerCase()} be done urgently?`, ru: `Можно ли сделать «${nm}» срочно?`, de: `Geht „${nm}“ auch dringend?` };
   const extra: [string, string][] = [[proc.h, proc.p]];
-  if (s.time !== 'custom') extra.push([urgentQ[lang], `${D.urgent}. ${D.normal}.`]);
+  if (s.time !== 'custom' && !s.timeText) extra.push([urgentQ[lang], `${D.urgent}. ${D.normal}.`]);
   return [...base, ...extra];
 }
 

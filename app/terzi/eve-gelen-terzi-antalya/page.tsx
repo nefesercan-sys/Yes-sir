@@ -229,7 +229,7 @@ export default function EveGelenTerziPage() {
         <section style={{ background: '#F2EDE4', padding: '4rem 1.5rem' }}>
           <div style={{ maxWidth: '1000px', margin: '0 auto' }}>
             <h2 style={{ fontFamily: 'Georgia,serif', fontSize: '1.9rem', color: '#1C1814', marginBottom: '.5rem' }}>
-              Antalya'nın Tüm İlçelerine Araçlı Terzi Servisi
+              Antalya'da Eve ve Otele Araçlı Terzi Servisi
             </h2>
             <p style={{ color: '#6B5F53', fontSize: '.88rem', marginBottom: '2.5rem' }}>Konyaaltı merkezimizden Antalya'nın yakın ilçelerine terzi servisi</p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(280px,1fr))', gap: '1rem' }}>

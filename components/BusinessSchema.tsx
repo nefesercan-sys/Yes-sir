@@ -11,7 +11,6 @@
 import { BUSINESS, SITE_URL, areaServedSchema, businessCore } from '@/lib/business';
 import { lastMod } from '@/lib/lastmod';
 import { jsonLdString } from '@/lib/json-ld';
-import { reviewStats } from '@/lib/reviews';
 
 type Crumb = { name: string; path: string };
 type Faq = { q: string; a: string };
@@ -74,25 +73,8 @@ export default function BusinessSchema({
     };
   }
 
-  // Yorum işaretlemesi yalnızca yorumların sayfada GÖRÜNÜR olduğu sayfalarda (ReviewsBlock) `reviews` ile verilir.
-  // aggregateRating Google profilindeki toplamı yansıtır (lib/reviews.ts GOOGLE_PROFILE_STATS) — listedeki 8 metinden hesaplanmaz.
-  const real = (reviews ?? []).filter(r => r.author && r.text && r.rating >= 1 && r.rating <= 5);
-  if (real.length > 0) {
-    business.review = real.map(r => ({
-      '@type': 'Review',
-      author: { '@type': 'Person', name: r.author },
-      reviewRating: { '@type': 'Rating', ratingValue: String(r.rating), bestRating: '5' },
-      reviewBody: r.text,
-      ...(r.date ? { datePublished: r.date } : {}),
-    }));
-    const stats = reviewStats();
-    business.aggregateRating = {
-      '@type': 'AggregateRating',
-      ratingValue: stats.average,
-      reviewCount: String(Math.max(stats.count, real.length)),
-      bestRating: '5',
-    };
-  }
+  // Sahip kararı (29 Kasım 2026): yorum yıldızı işaretlemesi (review/aggregateRating) verilmez; `reviews` prop'u yok sayılır.
+  void reviews;
 
   const graph: Record<string, unknown>[] = [
     business,

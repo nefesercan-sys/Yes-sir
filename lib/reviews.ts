@@ -92,25 +92,9 @@ export function reviewStats() {
 }
 
 // LocalBusiness düğümüne `...reviewSchema()` olarak eklenir. Yorum yoksa boş döner.
+// Sahip kararı (29 Kasım 2026, bağımsız denetim): yorum yıldızı işaretlemesi (aggregateRating/review) KALDIRILDI.
+// Google işletmenin kendi sitesindeki kendi yorumlarına yıldız göstermez ve Google Haritalar'dan alınan yorumların
+// işaretlenmesi kurallara aykırı sayılabilir. Yorumlar sayfada düz metin olarak görünmeye devam eder.
 export function reviewSchema(): Record<string, unknown> {
-  const { count, average } = reviewStats();
-  if (!count) return {};
-  return {
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: average,
-      reviewCount: String(count),
-      bestRating: '5',
-      worstRating: '1',
-    },
-    review: GOOGLE_REVIEWS.map((r) => ({
-      '@type': 'Review',
-      author: { '@type': 'Person', name: r.author },
-      datePublished: r.date,
-      reviewBody: r.text,
-      inLanguage: r.lang,
-      // reviewCount (GOOGLE_PROFILE_STATS.count) Google profilindeki toplamdır; burada metni doğrulanmış yorumlar listelenir
-      reviewRating: { '@type': 'Rating', bestRating: '5', ratingValue: String(r.rating) },
-    })),
-  };
+  return {};
 }

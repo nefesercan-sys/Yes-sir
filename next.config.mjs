@@ -62,6 +62,12 @@ const nextConfig = {
         { source: `/${slug}/:path*`, destination: '/terzi', permanent: true },
       ]),
       { source: '/terzi-talep', destination: '/terzi/iletisim', permanent: true },
+      // Denetim (29 Kasım 2026): eski pazaryerinin dil önekli adresleri (/tr/ilanlar, /en/kesfet…) 200 'Bulunamadı' dönüyordu → /terzi
+      ...['ilan', 'ilanlar', 'kesfet', 'kayit', 'uye-ol', 'panel', 'mesajlar'].map((slug) => ({ source: `/:locale(tr|en|ru|de|es|fr|pl|uk|nl|ar)/${slug}/:path*`, destination: '/terzi', permanent: true })),
+      // Eski ilçe/mahalle kök adresleri (içeriksiz 200 dönüyordu) → asıl sayfalar
+      { source: '/terzi/konyaalti', destination: '/antalya-konyaalti-terzi-elbise-dikim-tadilat-utu-hizmeti', permanent: true },
+      { source: '/terzi/muratpasa', destination: '/terzi/antalya/muratpasa', permanent: true },
+      { source: '/terzi-konyaalti/:mahalle', destination: '/terzi/konyaalti/:mahalle', permanent: true },
       // Meltem, Şirinyalı, Fener, Güzeloba Muratpaşa mahallesi: /terzi/konyaalti/<slug> kopyası 301 ile asıl sayfaya (canonical zaten oradaydı)
       ...['meltem', 'sirinyali', 'fener', 'guzeloba'].map((slug) => ({ source: `/terzi/konyaalti/${slug}`, destination: `/terzi/muratpasa/${slug}`, permanent: true })),
       // Kopya sayfa: canonical'ı zaten Konyaaltı tadilat sayfasıydı; 301 ile birleştirildi (genel tarama, 23 Kasım)

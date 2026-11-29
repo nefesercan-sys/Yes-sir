@@ -203,7 +203,7 @@ export const ZONE_HOW_ALT: Record<ILang, ((z: string, home: boolean) => string)[
   ],
   uk: [
     (z, home) => `Надішліть у WhatsApp фото одягу ${home ? 'і назву готелю в Коньяалти' : `і назву готелю в районі ${z}`}; ми відповімо ціною та строком, заберемо річ і привеземо її виправленою.`,
-    (z, home) => `Три кроки: фото у WhatsApp, підтвердження ціни та строку, забирання й доставка ${home ? 'до готелю' : `до готелю в районі ${z}`}. Якщо потрібна приміряння, зустрінемося в готелі.`,
+    (z, home) => `Три кроки: фото у WhatsApp, підтвердження ціни та строку, забирання й доставка ${home ? 'до готелю' : `до готелю в районі ${z}`}. Якщо потрібне приміряння, зустрінемося в готелі.`,
   ],
   nl: [
     (z, home) => `Stuur via WhatsApp een foto van het kledingstuk ${home ? 'en de naam van uw hotel in Konyaaltı' : `en de naam van uw hotel in ${z}`}; wij antwoorden met prijs en termijn, halen het kledingstuk op en brengen het verstelde terug.`,

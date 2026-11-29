@@ -296,7 +296,7 @@ export default function SchneiderServiceHotelAntalyaPage() {
                   ['Kleid / Jacke enger machen','ab ₺200 (≈€4)',TURN],
                   ['Ärmel kürzen','ab ₺200 (≈€4)',TURN],
                   ['Abendkleid reparieren','nach Foto',TURN],
-                  ['Brautkleid ändern (kein Brautkleid-Nähen)','nach Foto',TURN],
+                  ['Brautkleid ändern (kein Brautkleid-Nähen)','nach Foto','Dauer je nach Umfang'],
                   ['Riss reparieren','per Foto',TURN],
                 ].map(([s, p, t], i) => (
                   <tr key={i} style={{ borderBottom: '1px solid rgba(60,40,20,.06)', background: i % 2 ? 'rgba(184,151,90,.02)' : '#fff' }}>

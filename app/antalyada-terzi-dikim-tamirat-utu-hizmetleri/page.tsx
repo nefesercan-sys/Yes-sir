@@ -235,7 +235,7 @@ const jsonLd = {
 // ─── METADATA ────────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: { absolute: "Antalya'da Terzi · Dikim, Tamirat, Ütü, Adrese Teslim" },
+  title: { absolute: "Antalya'da Terzi · Dikim, Tamirat, Tadilat, Adrese Teslim" },
   description: resimFiyat(`Antalya en yakın terzi servisi: Konyaaltı, Muratpaşa, Lara, Kepez adresten alım. Özel dikim, abiye tadilatı.`),
   keywords: [
     'Antalya terzi', 'Antalyada terzi', 'Lara terzi', 'Konyaaltı terzi', 'Muratpaşa terzi', 'Kepez terzi',
@@ -570,7 +570,7 @@ export default function GeminiOptimizedTailorPage() {
               Geleneksel terzi anlayışını teknoloji ve lojistik hızla birleştiriyoruz. Sadece yakınınızdaki
               terzileri aramakla kalmayın; Terzi Can kuryeli alım ve teslim hizmeti sayesinde{' '}
               <strong style={{ color: INK }}>Hurma, Liman, Uncalı, Şirinyalı, Fener ve Güzeloba</strong> gibi
-              yoğun semtlerde kıyafetlerinizi kapınızdan motorlu veya araçlı kuryelerimizle alıyor, kusursuz
+              yoğun semtlerde kıyafetlerinizi kapınızdan alıyor, kusursuz
               şekilde tamir ettikten sonra yine kapınıza teslim ediyoruz.
             </p>
           </section>

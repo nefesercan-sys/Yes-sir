@@ -5,7 +5,7 @@
 // ============================================================
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { findDistrict, byPriority } from '@/lib/seo-data';
+import { findDistrict, byPriority, ilceHref } from '@/lib/seo-data';
 import { isFar, farDesc, farNote } from '@/lib/uzak-bolge';
 import { trAreaJobsDesc } from '@/lib/kw-desc';
 import FaqBlock from '@/components/FaqBlock';
@@ -110,7 +110,7 @@ export default async function AntalyaIlceTerziSayfasi({ params }: PageProps) {
         lokasyonAdi={ilce.ad}
         url={url}
         komsuLokasyonlar={komsular}
-        komsuHref={(s) => `/terzi/antalya/${s}`}
+        komsuHref={(s) => ilceHref(s)}
       />
       {!isFar(ilce.slug) && <TerziHizmetleriBolumu lang="tr" />}
       <FaqBlock heading={`${ilce.ad} Terzi — Sık Sorulan Sorular`} items={faq} />

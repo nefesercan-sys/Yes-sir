@@ -37,7 +37,7 @@ const WA_DEFAULT  = WA('Merhaba! Terzi hizmetiniz hakkında bilgi almak istiyoru
 // ─── Metadata ─────────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: { absolute: 'Konyaaltı Elbise Dikimi ve Tadilatı · Ütü | Terzi Can' },
+  title: { absolute: 'Konyaaltı Elbise Dikimi ve Tadilatı | Terzi Can' },
   description:
     resimFiyat(`${GBP1_NAME}: paça, fermuar, elbise dikimi, tadilat. Hurma Mah., Konyaaltı. Her gün 08:00–23:00, adrese servis.`),
   keywords: [
