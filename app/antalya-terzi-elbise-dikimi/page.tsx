@@ -14,7 +14,7 @@ import { hzSixForService } from '@/lib/intl-hz';
 const BASE_URL = 'https://swaphubs.com';
 const SITE_URL = `${BASE_URL}/antalya-terzi-elbise-dikimi`;
 const PHONE_E = '+905318986418';
-const GBP_URL = 'https://www.google.com/maps?cid=5846987472659818117'; // TERZİ Can - Antalya Tailor Service
+const GBP_URL = 'https://www.google.com/maps?cid=6436895271281342624'; // TERZİ Can - Antalya Tailor Service
 const OG_IMG = `${BASE_URL}/images/elbise-dikimi/antalya-terzi-elbise-takim-ozel-dikim.jpg`;
 
 export const metadata: Metadata = {
