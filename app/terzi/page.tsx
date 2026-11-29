@@ -23,18 +23,16 @@ const PHONE_E164    = '+905318986418';
 const LAST_MODIFIED = lastMod('/terzi', '2026-10-04');
 
 // ── Google Business Profil ────────────────────────────────────────────────────
-// Kaynak: maps.app.goo.gl/kFRDqRohAc4fRsbS9  →  ftid 0x14c39311e6924c67:0x59547225251db8a0
-const GBP_SHORT = 'https://www.google.com/maps?cid=6436895271281342624';
-const GBP_CID   = '6436895271281342624';
+// Kaynak: maps.app.goo.gl/kFRDqRohAc4fRsbS9  →  swaphubs profili cid=5846987472659818117 (29 Kasım 2026)
+const GBP_SHORT = 'https://www.google.com/maps?cid=5846987472659818117';
+const GBP_CID   = '5846987472659818117';
 const GBP_MAPS  = `https://www.google.com/maps?cid=${GBP_CID}`;
 const GBP_NAME  = 'TERZİ Can - Antalya Tailor Service';
 const GBP_ADDR  = 'Hurma Mahallesi, 07130 Konyaaltı / Antalya';
 
-// Harita işletme kaydına (ftid) bağlı: pin artık limana değil işletmeye düşer.
+// Harita swaphubs Google profiline (cid) bağlı.
 const MAP_EMBED_URL =
-  'https://www.google.com/maps?q=' +
-  encodeURIComponent(`${GBP_NAME}, Hurma, 07130 Konyaaltı/Antalya`) +
-  '&ftid=0x14c39311e6924c67:0x59547225251db8a0&z=17&output=embed';
+  `https://www.google.com/maps?cid=${GBP_CID}&z=17&output=embed`;
 
 const GBP_1 = {
   cid:    GBP_CID,
@@ -42,7 +40,7 @@ const GBP_1 = {
   share:  GBP_SHORT,
   maps:   GBP_MAPS,
   embed:  MAP_EMBED_URL,
-  review: GBP_SHORT,
+  review: 'https://g.page/r/CYUmDLIgrCRREAE/review',
   name:   GBP_NAME,
   addr:   GBP_ADDR,
 };
