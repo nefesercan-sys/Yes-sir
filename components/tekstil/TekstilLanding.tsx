@@ -1,4 +1,5 @@
 import { PROMO_ALL } from '@/lib/intl-promo';
+import ReviewsBlock from '@/components/ReviewsBlock';
 import QuickActionBanner from '@/components/QuickActionBanner';
 import { BASE, CONTENT, GALLERY, GALLERY_BASE, HREFLANG, LANGS, RELATED, SERVICE_URL, UI, URLS, WA_NUMBER, type Lang, type Topic } from '@/lib/tekstil-sayfalari';
 import { jsonLdString } from '@/lib/json-ld';
@@ -115,6 +116,7 @@ export default function TekstilLanding({ topic, lang }: { topic: Topic; lang: La
             <a href={`https://terzihizmeti.com.tr${B2B_PATH[lang]}`}>Anavera Tekstil</a>
           </p>
         </section>
+        {topic !== 'tekstil' && topic !== 'promo' && topic !== 'keten' && <ReviewsBlock lang={lang} />}
         {topic !== 'tekstil' && topic !== 'promo' && <QuickActionBanner lang={lang} />}
       </main>
 

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL } from '@/lib/business';
 import SpeakableSchema from '@/components/SpeakableSchema';
 import QuickActionBanner from '@/components/QuickActionBanner';
+import ReviewsBlock from '@/components/ReviewsBlock';
 import { jsonLdString, faqPageSchema } from '@/lib/json-ld';
 
 import { resimFiyat } from '@/lib/meta-fit';
@@ -9,7 +10,7 @@ const SITE = 'https://swaphubs.com';
 const PAGE_URL = `${SITE}/terzi-cagir`;
 const PHONE = '+90 531 898 64 18';
 const PHONE_E164 = '+905318986418';
-const MAPS_URL = 'https://www.google.com/maps?cid=6436895271281342624';
+const MAPS_URL = 'https://www.google.com/maps?cid=5846987472659818117';
 const WA_MSG = 'Merhaba, Konyaaltı bölgesinde terzi hizmetiniz için bilgi almak istiyorum.';
 
 // SSS: görünür liste ve FAQPage şeması bu tek diziden beslenir.
@@ -521,7 +522,7 @@ export default function TerziCagirPage() {
         <section className="map-sec" id="konum">
           <div className="map-wrap">
             <iframe
-              src="https://www.google.com/maps?q=TERZ%C4%B0+Can+-+Antalya+Tailor+Service%2C+Hurma%2C+07130+Konyaalt%C4%B1%2FAntalya&ftid=0x14c39311e6924c67:0x59547225251db8a0&z=17&output=embed"
+              src="https://www.google.com/maps?cid=5846987472659818117&z=17&output=embed"
               height="240"
               allowFullScreen
               loading="lazy"
@@ -573,6 +574,8 @@ export default function TerziCagirPage() {
         </section>
 
         {/* FOOTER */}
+        <ReviewsBlock lang="tr" />
+
         <footer className="footer">
           <div className="footer-brand">Terzi Can · Konyaaltı, Antalya</div>
           <p style={{fontSize:'.72rem',color:'rgba(255,255,255,.3)'}}>
