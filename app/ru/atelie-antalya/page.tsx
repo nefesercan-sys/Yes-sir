@@ -33,7 +33,7 @@ const OG_IMAGE = `${SITE_URL}/images/elbise-dikimi/antalya-terzi-kruvaze-elbise-
 
 // Gerçek Google Maps kaydı (maps.app.goo.gl linkinden çözümlendi)
 // TERZİ Can - Antalya Tailor Service, Hurma, 07000 Konyaaltı/Antalya
-const GMAPS_SHORT_LINK = 'https://www.google.com/maps?cid=6436895271281342624'
+const GMAPS_SHORT_LINK = 'https://www.google.com/maps?cid=5846987472659818117'
 const GMAPS_DIRECTIONS = 'https://www.google.com/maps/dir/?api=1&destination=36.8572868,30.5970193'
 const GMAPS_PLACE_LINK = GMAPS_SHORT_LINK
 

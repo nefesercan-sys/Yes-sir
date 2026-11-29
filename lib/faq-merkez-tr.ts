@@ -102,7 +102,7 @@ export const FAQ_TR: ReadonlyArray<readonly [string, string]> = [
  ],
  [
   "Terzi Can nerede?",
-  "Atölye Hurma Mahallesi, 07130 Konyaaltı / Antalya'dadır. Google Haritalar: https://www.google.com/maps?cid=6436895271281342624"
+  "Atölye Hurma Mahallesi, 07130 Konyaaltı / Antalya'dadır. Google Haritalar: https://www.google.com/maps?cid=5846987472659818117"
  ],
  [
   "Terzi Can kaç yıldır hizmet veriyor?",

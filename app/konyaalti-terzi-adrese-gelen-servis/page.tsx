@@ -22,13 +22,13 @@ const PHONE_E   = '+905318986418'
 const WA = (t: string) => `https://wa.me/${PHONE_E}?text=${encodeURIComponent(t)}`
 const TODAY = lastMod('/konyaalti-terzi-adrese-gelen-servis', '2026-11-24'); // gerçek içerik tarihi (lib/lastmod.json); derleme günü değil
 
-// ── DÜZELTME: Doğrulanmış tek GBP kaydı (cid=6436895271281342624) ──
+// ── DÜZELTME: swaphubs Google profili (cid=5846987472659818117) ──
 // Önceki sürümde farklı bir CID (1496201377277644027) kullanılıyordu.
 // GBP ekran görüntüsünde bu kaydın "kopya profil" olarak işaretlendiği görüldü —
 // aynı işletme için iki farklı CID kullanmak Google'ın güven skorunu düşürür.
-const MAPS_CID_URL = 'https://www.google.com/maps?cid=6436895271281342624'
-// Embed, MAPS_CID_URL ile aynı işletmeye (swaphubs profili) ait ftid kullanır.
-const MAPS_EMBED = 'https://www.google.com/maps?q=TERZ%C4%B0+Can+Antalya+Tailor+Service%2C+Hurma%2C+07130+Konyaalt%C4%B1%2FAntalya&ftid=0x14c39311e6924c67:0x59547225251db8a0&z=17&output=embed'
+const MAPS_CID_URL = 'https://www.google.com/maps?cid=5846987472659818117'
+// Embed, MAPS_CID_URL ile aynı profile (cid) bağlıdır.
+const MAPS_EMBED = 'https://www.google.com/maps?cid=5846987472659818117&z=17&output=embed'
 
 // SEO için Konyaaltı mahalleleri
 const KONYAALTI_MAHALLELERI = [
