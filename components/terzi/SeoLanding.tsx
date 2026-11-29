@@ -212,8 +212,8 @@ const LOCAL_UI: Record<Lang, { h: (n: string) => string; where: string; needs: s
 const SW_DIST_TITLES: Record<Lang, ((n: string) => string)[]> = {
   tr: [(n) => `${n} Terzi Çağır · Kıyafet Dikimi, Tamiri, Tadilatı`, (n) => `${n} Terzi Çağır · Tamir, Tadilat, Dikim`, (n) => `${n} Terzi · Tamir, Tadilat | Terzi Can`, (n) => `${n} Terzi | Terzi Can`],
   en: [(n) => `Call a Tailor in ${n} · Sewing, Repairs, Alterations`, (n) => `${n} Tailor on Call · Repairs, Alterations | Terzi Can`, (n) => `Tailor in ${n} | Terzi Can`],
-  ru: [(n) => `Портной на дом ${n}: пошив, ремонт, подгонка`, (n) => `Портной на выезд ${n}: ремонт, подгонка | Terzi Can`, (n) => `Портной ${n} | Terzi Can`],
-  de: [(n) => `Schneider rufen ${n} · Nähen, Reparatur, Änderung`, (n) => `Schneider ${n} auf Abruf: Reparatur, Änderung`, (n) => `Schneider ${n} | Terzi Can`],
+  ru: [(n) => `Портной на дом, ${n}: пошив, ремонт, подгонка`, (n) => `Портной на выезд, ${n}: ремонт, подгонка | Terzi Can`, (n) => `Портной ${n} | Terzi Can`],
+  de: [(n) => `Schneider rufen in ${n} · Nähen, Reparatur, Änderung`, (n) => `Schneider ${n} auf Abruf: Reparatur, Änderung`, (n) => `Schneider ${n} | Terzi Can`],
 };
 function districtCopy(lang: Lang, d: District) {
   const r0 = _districtCopy(lang, d);

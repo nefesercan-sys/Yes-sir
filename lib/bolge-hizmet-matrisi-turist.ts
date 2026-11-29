@@ -281,7 +281,7 @@ const HA: Record<ILang, string> = {
   es: 'Sí. Recogemos y entregamos la prenda en el hotel; si hace falta una prueba, nos vemos en el hotel.',
   fr: "Oui. Nous récupérons et rapportons le vêtement à l'hôtel ; si un essayage est utile, nous nous retrouvons à l'hôtel.",
   pl: 'Tak. Odbieramy i dowozimy ubranie do hotelu; jeśli potrzebna jest przymiarka, spotykamy się w hotelu.',
-  uk: 'Так. Забираємо й привозимо одяг до готелю ; якщо потрібна приміряння, зустрічаємося в готелі.',
+  uk: 'Так. Забираємо й привозимо одяг до готелю ; якщо потрібне приміряння, зустрічаємося в готелі.',
   nl: 'Ja. Wij halen het kledingstuk op in het hotel en brengen het terug; is een pasbeurt nodig, dan spreken we af in het hotel.',
   ar: 'نعم. نستلم القطعة ونسلّمها في الفندق؛ وإذا لزم القياس نلتقي في الفندق.',
 };
