@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { lastMod } from '@/lib/lastmod';
 import { zoneAlt } from '@/lib/intl-zones';
-import { HOTEL_NOTE } from '@/lib/business';
+import { HOTEL_NOTE, OG_IMAGES, OG_IMAGE_URL } from '@/lib/business';
 import ReviewsBlock from '@/components/ReviewsBlock';
 import SpeakableSchema from '@/components/SpeakableSchema';
 import QuickActionBanner from '@/components/QuickActionBanner';
@@ -124,7 +124,7 @@ export const metadata: Metadata = {
       'x-default': SITE_URL,
     },
   },
-  openGraph: {
+  openGraph: { images: OG_IMAGES, 
     title: 'Eve Gelen Terzi Antalya · Otele Gelen Terzi · Araçlı Servis',
     description: "Belek, Lara, Kemer ve Side otellerine terzi servisi. Her gün 08:00–23:00.",
     url: SITE_URL, type: 'website',

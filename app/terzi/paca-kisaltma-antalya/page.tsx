@@ -1,4 +1,5 @@
 import KargoKisaNot from '@/components/terzi/KargoKisaNot';
+import { OG_IMAGES, OG_IMAGE_URL } from '@/lib/business';
 import type { Metadata } from 'next';
 import { SERVICES, serviceUrl, abs, LANGS } from '@/lib/seo-data';
 import ReviewsBlock from '@/components/ReviewsBlock';
@@ -107,7 +108,7 @@ export const metadata: Metadata = {
       },
     };
   })(),
-  openGraph: {
+  openGraph: { images: OG_IMAGES, 
     title: 'Paça Kısaltma Antalya · Kot Paça · Aynı Gün Teslim',
     description: "Kot paça ₺200, kumaş pantolon ₺200. Eve ve otele gelen terzi; otellere servis.",
     url: SITE_URL, type: 'website',

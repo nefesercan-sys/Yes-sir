@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { OG_IMAGES, OG_IMAGE_URL } from '@/lib/business';
 import KonuSayfasi, { type KonuData } from '@/components/terzi/KonuSayfasi';
 
 const BASE_URL = 'https://swaphubs.com';
@@ -155,7 +156,7 @@ export const metadata: Metadata = {
   description: "Palto uzun, kaban kolu uzun ya da beden bol mu? Kısaltma ve daraltma 200 TL'den, fermuar 300 TL'den (KDV dahil). Fotoğraf gönderin.",
   keywords: ["kaban tadilatı", "palto tadilatı", "kaban kısaltma", "palto kısaltma", "palto daraltma", "kaban kol kısaltma", "palto astar değişimi", "kaban düğme değişimi", "palto tamiri Antalya"],
   alternates: { canonical: `${BASE_URL}${PATH}` },
-  openGraph: { title: "Kaban ve Palto Kısaltma, Daraltma | Terzi Can Antalya", description: "Uzun kol, uzun etek, bol beden, yırtık astar: fotoğrafı gönderin, net fiyatı öğrenin. Normal işler aynı gün.", url: `${BASE_URL}${PATH}`, siteName: 'Terzi Can Antalya', locale: 'tr_TR', type: 'website' },
+  openGraph: { images: OG_IMAGES,  title: "Kaban ve Palto Kısaltma, Daraltma | Terzi Can Antalya", description: "Uzun kol, uzun etek, bol beden, yırtık astar: fotoğrafı gönderin, net fiyatı öğrenin. Normal işler aynı gün.", url: `${BASE_URL}${PATH}`, siteName: 'Terzi Can Antalya', locale: 'tr_TR', type: 'website' },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
 };
 

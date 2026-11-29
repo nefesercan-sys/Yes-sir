@@ -53,12 +53,12 @@ export const UI: Record<Lang, { home: string; faq: string; examples: string; oth
 };
 
 export const GALLERY = [
-  { f: 'linen-maxi-dress-hadrians-gate.jpg', w: 938, h: 768, alt: { tr: 'Kahverengi işlemeli yakalı keten maxi elbise, özel dikim örneği', en: 'Linen maxi dress with embroidered brown collar, made-to-measure example', ru: 'Льняное макси-платье с вышитым коричневым воротником, пример индивидуального пошива', de: 'Maxikleid aus Leinen mit brauner Stickereikante, Maßanfertigung' } },
-  { f: 'linen-dress-slit-hadrians-gate-antalya.jpg', w: 720, h: 1290, alt: { tr: 'Yandan yırtmaçlı bej keten maxi elbise', en: 'Beige linen maxi dress with a side slit', ru: 'Бежевое льняное макси-платье с боковым разрезом', de: 'Beiges Leinen-Maxikleid mit seitlichem Schlitz' } },
-  { f: 'linen-dress-white-garden.jpg', w: 760, h: 1018, alt: { tr: 'İnce askılı beyaz keten yazlık elbise', en: 'White linen summer dress with thin straps', ru: 'Белое льняное летнее платье на тонких бретелях', de: 'Weißes Leinen-Sommerkleid mit dünnen Trägern' } },
-  { f: 'linen-shirt-man-tea-antalya.jpg', w: 1100, h: 600, alt: { tr: 'Açık mavi keten erkek gömlek', en: 'Light blue linen shirt for men', ru: 'Голубая льняная мужская рубашка', de: 'Hellblaues Leinenhemd für Herren' } },
-  { f: 'linen-shirt-trousers-man-castle-antalya.jpg', w: 720, h: 1290, alt: { tr: 'Keten gömlek ve beyaz keten pantolon, erkek takım', en: 'Linen shirt and white linen trousers for men', ru: 'Льняная рубашка и белые льняные брюки, мужской комплект', de: 'Leinenhemd und weiße Leinenhose für Herren' } },
-  { f: 'kids-linen-shirt-shorts-kaleici.jpg', w: 938, h: 768, alt: { tr: 'Hardal rengi keten gömlek ve şort, çocuk', en: 'Mustard linen shirt and shorts for kids', ru: 'Горчичная льняная рубашка и шорты для детей', de: 'Senffarbenes Leinenhemd mit Shorts für Kinder' } },
+  { f: 'antalya-tailor-made-linen-maxi-dress-hadrians-gate.jpg', w: 938, h: 768, alt: { tr: 'Kahverengi işlemeli yakalı keten maxi elbise, özel dikim örneği', en: 'Linen maxi dress with embroidered brown collar, made-to-measure example', ru: 'Льняное макси-платье с вышитым коричневым воротником, пример индивидуального пошива', de: 'Maxikleid aus Leinen mit brauner Stickereikante, Maßanfertigung' } },
+  { f: 'antalya-tailor-made-linen-dress-slit-hadrians-gate.jpg', w: 720, h: 1290, alt: { tr: 'Yandan yırtmaçlı bej keten maxi elbise', en: 'Beige linen maxi dress with a side slit', ru: 'Бежевое льняное макси-платье с боковым разрезом', de: 'Beiges Leinen-Maxikleid mit seitlichem Schlitz' } },
+  { f: 'antalya-tailor-made-linen-dress-white-garden.jpg', w: 760, h: 1018, alt: { tr: 'İnce askılı beyaz keten yazlık elbise', en: 'White linen summer dress with thin straps', ru: 'Белое льняное летнее платье на тонких бретелях', de: 'Weißes Leinen-Sommerkleid mit dünnen Trägern' } },
+  { f: 'antalya-tailor-made-linen-shirt-man-tea.jpg', w: 1100, h: 600, alt: { tr: 'Açık mavi keten erkek gömlek', en: 'Light blue linen shirt for men', ru: 'Голубая льняная мужская рубашка', de: 'Hellblaues Leinenhemd für Herren' } },
+  { f: 'antalya-tailor-made-linen-shirt-trousers-man-castle.jpg', w: 720, h: 1290, alt: { tr: 'Keten gömlek ve beyaz keten pantolon, erkek takım', en: 'Linen shirt and white linen trousers for men', ru: 'Льняная рубашка и белые льняные брюки, мужской комплект', de: 'Leinenhemd und weiße Leinenhose für Herren' } },
+  { f: 'antalya-tailor-made-kids-linen-shirt-shorts-kaleici.jpg', w: 938, h: 768, alt: { tr: 'Hardal rengi keten gömlek ve şort, çocuk', en: 'Mustard linen shirt and shorts for kids', ru: 'Горчичная льняная рубашка и шорты для детей', de: 'Senffarbenes Leinenhemd mit Shorts für Kinder' } },
 ];
 export const GALLERY_BASE = 'https://terzihizmeti.com.tr/linen/';
 

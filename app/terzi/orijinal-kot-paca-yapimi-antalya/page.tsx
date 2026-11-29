@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { OG_IMAGES, OG_IMAGE_URL } from '@/lib/business';
 import KonuSayfasi, { type KonuData } from '@/components/terzi/KonuSayfasi';
 
 import { resimFiyat } from '@/lib/meta-fit';
@@ -63,7 +64,7 @@ export const metadata: Metadata = {
     'kot paça kısaltma antalya',
   ],
   alternates: { canonical: `${BASE_URL}${PATH}` },
-  openGraph: { title: 'Orijinal Kot Paça Yapımı Antalya | Terzi Can', description: 'Kot paça kısaltırken orijinal paça görünümü korunur. Aynı gün; Konyaaltı / Antalya.', url: `${BASE_URL}${PATH}`, siteName: 'Terzi Can Antalya', locale: 'tr_TR', type: 'website' },
+  openGraph: { images: OG_IMAGES,  title: 'Orijinal Kot Paça Yapımı Antalya | Terzi Can', description: 'Kot paça kısaltırken orijinal paça görünümü korunur. Aynı gün; Konyaaltı / Antalya.', url: `${BASE_URL}${PATH}`, siteName: 'Terzi Can Antalya', locale: 'tr_TR', type: 'website' },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
 };
 

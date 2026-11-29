@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { OG_IMAGES, OG_IMAGE_URL } from '@/lib/business';
 import KonuSayfasi, { type KonuData } from '@/components/terzi/KonuSayfasi';
 
 const BASE_URL = 'https://swaphubs.com';
@@ -69,7 +70,7 @@ export const metadata: Metadata = {
     'deri mont terzi',
   ],
   alternates: { canonical: `${BASE_URL}${PATH}` },
-  openGraph: { title: 'Deri Ceket Tadilatı Antalya | Terzi Can', description: 'Deri ceket, pantolon ve yelek tamir ve tadilatı. Fotoğrafla net fiyat; Konyaaltı / Antalya.', url: `${BASE_URL}${PATH}`, siteName: 'Terzi Can Antalya', locale: 'tr_TR', type: 'website' },
+  openGraph: { images: OG_IMAGES,  title: 'Deri Ceket Tadilatı Antalya | Terzi Can', description: 'Deri ceket, pantolon ve yelek tamir ve tadilatı. Fotoğrafla net fiyat; Konyaaltı / Antalya.', url: `${BASE_URL}${PATH}`, siteName: 'Terzi Can Antalya', locale: 'tr_TR', type: 'website' },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
 };
 

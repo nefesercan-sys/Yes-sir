@@ -7,7 +7,7 @@ import { crossCanonical } from '@/lib/cross-canonical';
 import SpeakableSchema from '@/components/SpeakableSchema';
 import QuickActionBanner from '@/components/QuickActionBanner';
 import Link from 'next/link';
-import { DURATION, HOTEL_NOTE } from '@/lib/business';
+import { DURATION, HOTEL_NOTE, OG_IMAGES, OG_IMAGE_URL } from '@/lib/business';
 import { jsonLdString, faqPageSchema } from '@/lib/json-ld';
 import { byPriority } from '@/lib/seo-data';
 
@@ -122,7 +122,7 @@ export const metadata: Metadata = {
       'x-default': 'https://swaphubs.com/terzi/eve-gelen-terzi-antalya',
     },
   },
-  openGraph: {
+  openGraph: { images: OG_IMAGES, 
     title: 'Выездное ателье и портной Анталья · В отель',
     description: 'Выездной портной приедет в ваш отель в Белеке, Ларе, Кемере и по всей Анталье.',
     url: SITE_URL, type: 'website', locale: 'ru_RU',

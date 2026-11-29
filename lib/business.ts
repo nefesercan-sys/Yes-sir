@@ -12,6 +12,9 @@ export const YANDEX_MAPS_URL = 'https://yandex.com.tr/maps/org/terzi_can_kiyafet
 /** Instagram işletme hesabı. Sahip ekledi, 25 Kasım 2026. */
 export const INSTAGRAM_URL = 'https://www.instagram.com/tailorantalyaterzican/';
 export const SITE_URL = 'https://swaphubs.com';
+/** Paylaşım ve arama küçük resmi (1200×630). Sayfa openGraph'ı images vermezse Next.js varsayılanı DEVRALMAZ; bu yüzden her sayfada açıkça verilir. */
+export const OG_IMAGE_URL = `${SITE_URL}/og/antalya-terzi-can-dikim-tamir-tadilat.jpg`;
+export const OG_IMAGES = [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: 'Terzi Can Antalya · dikim, tamir, tadilat' }];
 
 export const PHONE_E164 = '+905318986418';
 export const PHONE_DISPLAY = '+90 531 898 64 18';

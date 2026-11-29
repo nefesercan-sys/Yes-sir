@@ -1,5 +1,5 @@
 import KargoFermuarKutusu from '@/components/terzi/KargoFermuarKutusu';
-import { BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL } from '@/lib/business';
+import { BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL, OG_IMAGES, OG_IMAGE_URL } from '@/lib/business';
 import type { Metadata } from 'next';
 import { SERVICES, serviceUrl, abs, LANGS } from '@/lib/seo-data';
 import ReviewsBlock from '@/components/ReviewsBlock';
@@ -118,7 +118,7 @@ export const metadata: Metadata = {
       },
     };
   })(),
-  openGraph: {
+  openGraph: { images: OG_IMAGES, 
     title: 'Fermuar Değişimi Antalya · Aynı Gün | Terzi Can',
     description: 'Pantolon, elbise, mont ve ceket fermuar değişimi. Haftanın her günü 08:00–23:00, Konyaaltı / Antalya.',
     url: SITE_URL,

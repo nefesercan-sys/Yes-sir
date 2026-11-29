@@ -7,7 +7,7 @@ import SpeakableSchema from '@/components/SpeakableSchema';
 import QuickActionBanner from '@/components/QuickActionBanner';
 import BusinessSchema from '@/components/BusinessSchema';
 import Link from 'next/link';
-import { DURATION, HOTEL_NOTE } from '@/lib/business';
+import { DURATION, HOTEL_NOTE, OG_IMAGES, OG_IMAGE_URL } from '@/lib/business';
 import { byPriority } from '@/lib/seo-data';
 
 import { photoPrice } from '@/lib/meta-fit';
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
       'x-default': 'https://swaphubs.com/terzi/eve-gelen-terzi-antalya',
     },
   },
-  openGraph: {
+  openGraph: { images: OG_IMAGES, 
     title: 'Mobile Tailor Antalya · Hotel Tailor Service',
     description: 'Mobile tailor service to your hotel in Belek, Lara, Kemer, Side and nearby districts. Accepts foreign currencies & cards.',
     url: SITE_URL, type: 'website', locale: 'en_US',
