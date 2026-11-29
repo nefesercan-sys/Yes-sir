@@ -13,7 +13,7 @@ import { MAHALLE_ILCE, type MahalleIlce } from '@/lib/turkiye-lokasyonlar';
 import { mahalleMeta } from '@/lib/mahalle-meta';
 import BolgeSayfasi from '@/components/terzi/BolgeSayfasi';
 import { KeywordBlock, trDistrictAlternates } from '@/components/terzi/SeoLanding';
-import { SITE_URL, BUSINESS_ID, PHONE_DISPLAY } from '@/lib/business';
+import { SITE_URL, BUSINESS_ID, PHONE_DISPLAY, OG_IMAGES, OG_IMAGE_URL } from '@/lib/business';
 import { jsonLdString } from '@/lib/json-ld';
 import ReviewsBlock from '@/components/ReviewsBlock';
 import { mahalleFaq, trLoc } from '@/lib/bolge-icerik';
@@ -43,8 +43,8 @@ export async function mahalleMetadata(ilce: MahalleIlce, { params }: MahallePara
     description: fitDesc(desc),
     keywords: kw,
     alternates,
-    openGraph: { title, description: desc, url, siteName: 'Terzi Can Antalya', locale: 'tr_TR', type: 'website' },
-    twitter: { card: 'summary_large_image', title, description: desc },
+    openGraph: { images: OG_IMAGES,  title, description: desc, url, siteName: 'Terzi Can Antalya', locale: 'tr_TR', type: 'website' },
+    twitter: { images: [OG_IMAGE_URL],  card: 'summary_large_image', title, description: desc },
   };
 }
 

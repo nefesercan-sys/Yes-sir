@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { OG_IMAGES, OG_IMAGE_URL } from '@/lib/business';
 import FaqHub, { FAQ_HUB, FAQ_HUB_PATH } from '@/components/terzi/FaqHub';
 
 import { photoPrice } from '@/lib/meta-fit';
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   title: t.title,
   description: photoPrice(t.desc, 'ru'),
   alternates: { canonical: `${BASE}${FAQ_HUB_PATH[L]}`, languages },
-  openGraph: { title: t.title, description: t.desc, url: `${BASE}${FAQ_HUB_PATH[L]}`, type: 'website', siteName: 'Terzi Can Antalya' },
+  openGraph: { images: OG_IMAGES,  title: t.title, description: t.desc, url: `${BASE}${FAQ_HUB_PATH[L]}`, type: 'website', siteName: 'Terzi Can Antalya' },
   robots: { index: true, follow: true },
 };
 

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { OG_IMAGES, OG_IMAGE_URL } from '@/lib/business';
 import ReviewsBlock from '@/components/ReviewsBlock';
 import SpeakableSchema from '@/components/SpeakableSchema';
 import QuickActionBanner from '@/components/QuickActionBanner';
@@ -62,7 +63,7 @@ export const metadata: Metadata = {
     'men tailor Antalya', 'bespoke suit Antalya',
   ],
   alternates: { canonical: SITE_URL },
-  openGraph: {
+  openGraph: { images: OG_IMAGES, 
     title: 'Bay Terzi Antalya · Erkek Takım Elbise · Pantolon Kısaltma',
     description: "Pantolon kısaltma ₺200'den; takım elbise dikimi fotoğrafa ve istediğiniz modele göre. Eve gelen terzi. Konyaaltı ve çevresi.",
     url: SITE_URL, type: 'website',

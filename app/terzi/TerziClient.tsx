@@ -507,6 +507,8 @@ export default function TerziClient({ gbp1 }: Props) {
               <Link href="/terzi/uniforma-uretimi-antalya">Üniforma Üretimi</Link>
               <Link href="/terzi/dikis-atolyesi-antalya">Dikiş Atölyesi</Link>
               <Link href="/online-terzi-hizmeti">Online Terzi Hizmeti</Link>
+              <Link href="/konyaalti-terzi-adrese-gelen-servis">Adrese Gelen Terzi Konyaaltı</Link>
+              <Link href="/antalya-terzi-dikim-utu-kuru-temizleme-tekstil-imalat">Konyaaltı Terzi Atölyesi</Link>
             </nav>
           )}
         </section>

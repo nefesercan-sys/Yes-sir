@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { OG_IMAGES, OG_IMAGE_URL } from '@/lib/business';
 import ReviewsBlock from '@/components/ReviewsBlock';
 import SpeakableSchema from '@/components/SpeakableSchema';
 import QuickActionBanner from '@/components/QuickActionBanner';
@@ -56,7 +57,7 @@ export const metadata: Metadata = {
     'büyük beden bayan terzi Antalya', 'women tailor Antalya', 'dress alteration Antalya',
   ],
   alternates: { canonical: SITE_URL },
-  openGraph: {
+  openGraph: { images: OG_IMAGES, 
     title: 'Bayan Terzi Antalya · Kadın Elbise Dikimi · Gelinlik Tadilatı',
     description: "Elbise dikimi fotoğrafa ve istediğiniz modele göre. Gelinlik ve abiye tadilatı fotoğrafa göre. Eve gelen terzi.",
     url: SITE_URL, type: 'website',

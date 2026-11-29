@@ -15,7 +15,7 @@ import QuickActionBanner from '@/components/QuickActionBanner';
 import { ANTALYA_ILCELERI } from '@/lib/turkiye-lokasyonlar';
 import BolgeSayfasi from '@/components/terzi/BolgeSayfasi';
 import { KeywordBlock, trDistrictAlternates } from '@/components/terzi/SeoLanding';
-import { SITE_URL, BUSINESS_ID, PHONE_DISPLAY, isFreeService } from '@/lib/business';
+import { SITE_URL, BUSINESS_ID, PHONE_DISPLAY, isFreeService, OG_IMAGES, OG_IMAGE_URL } from '@/lib/business';
 import { jsonLdString } from '@/lib/json-ld';
 import { districtFaqItems, withEkSss, trLoc } from '@/lib/bolge-icerik';
 import TerziHizmetleriBolumu from '@/components/TerziHizmetleriBolumu';
@@ -65,8 +65,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     ],
     // Kendi adresinde canonical; EN/RU/DE bölge sayfaları bu adresi tr karşılığı olarak gösterdiğinden hreflang kümesi karşılıklı verilir
     alternates: trDistrictAlternates(ilce.slug, url),
-    openGraph: { title, description: desc, url, siteName: 'Terzi Can Antalya', locale: 'tr_TR', type: 'website' },
-    twitter: { card: 'summary_large_image', title, description: desc },
+    openGraph: { images: OG_IMAGES,  title, description: desc, url, siteName: 'Terzi Can Antalya', locale: 'tr_TR', type: 'website' },
+    twitter: { images: [OG_IMAGE_URL],  card: 'summary_large_image', title, description: desc },
   };
 }
 

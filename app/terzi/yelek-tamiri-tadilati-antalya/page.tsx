@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { OG_IMAGES, OG_IMAGE_URL } from '@/lib/business';
 import KonuSayfasi, { type KonuData } from '@/components/terzi/KonuSayfasi';
 
 const BASE_URL = 'https://swaphubs.com';
@@ -151,7 +152,7 @@ export const metadata: Metadata = {
   description: "Yelek bol mu, fermuarı mı bozuk? Yelek daraltma 200 TL'den, fermuar 300 TL'den, deri yelek 400 TL'den (KDV dahil). Fotoğraf gönderin.",
   keywords: ["yelek tamiri", "yelek tadilatı", "yelek daraltma", "yelek kısaltma", "yelek fermuarı değişimi", "takım elbise yeleği tadilatı", "deri yelek tamiri", "kot yelek tadilatı", "yelek tamiri Antalya"],
   alternates: { canonical: `${BASE_URL}${PATH}` },
-  openGraph: { title: "Yelek Daraltma, Tamir ve Fermuar | Terzi Can Antalya", description: "Bol gelen yelek, bozulan fermuar, kopan düğme: fotoğrafı gönderin, net fiyatı öğrenin. Normal işler aynı gün.", url: `${BASE_URL}${PATH}`, siteName: 'Terzi Can Antalya', locale: 'tr_TR', type: 'website' },
+  openGraph: { images: OG_IMAGES,  title: "Yelek Daraltma, Tamir ve Fermuar | Terzi Can Antalya", description: "Bol gelen yelek, bozulan fermuar, kopan düğme: fotoğrafı gönderin, net fiyatı öğrenin. Normal işler aynı gün.", url: `${BASE_URL}${PATH}`, siteName: 'Terzi Can Antalya', locale: 'tr_TR', type: 'website' },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
 };
 
