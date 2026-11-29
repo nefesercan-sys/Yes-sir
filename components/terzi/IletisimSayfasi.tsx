@@ -253,7 +253,7 @@ export function iletisimMetadata(lang: Lang): Metadata {
     robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
     openGraph: {
       title: c.title, description: c.desc, url, siteName: SITE_CFG.siteName, locale: OG_LOCALE[lang], type: 'website',
-      images: [{ url: SITE_CFG.image, width: 1024, height: 1024, alt: c.title, type: 'image/jpeg' }],
+      images: [{ url: SITE_CFG.image, width: 1200, height: 630, alt: c.title, type: 'image/jpeg' }],
     },
     twitter: { card: 'summary_large_image', title: c.title, description: c.desc, images: [SITE_CFG.image] },
   };

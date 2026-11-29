@@ -15,6 +15,8 @@
 // ─────────────────────────────────────────────────────────────────────────────
 import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
+// Konyaaltı'nın asıl sayfası başka adreste (lib/seo-data.ts ilceHref ile aynı kural; büyük modülü istemciye taşımamak için burada)
+const ilceHref = (slug: string) => (slug === 'konyaalti' ? '/antalya-konyaalti-terzi-elbise-dikim-tadilat-utu-hizmeti' : `/terzi/antalya/${slug}`);
 import { ANTALYA_ILCELERI, KONYAALTI_MAHALLELERI } from '@/lib/turkiye-lokasyonlar';
 import { DURATION, PRICE_BY_MODEL } from '@/lib/business';
 import { TERZI_FAQ as FAQ } from './faq-data';
@@ -204,8 +206,8 @@ const WHY = [
   { icon:'📍', tr:['Yerinde Ölçü','Adresinize gelip ölçü alıyoruz'], en:['On-Site Fitting','We come to your address'], ru:['Замеры на месте','Приедем по адресу'], de:['Maß vor Ort','Wir kommen zu Ihnen'] },
   { icon:'🚗', tr:['Araçlı Servis','Eve ve otele gelen terzi'], en:['Mobile Tailor','We come to you'], ru:['Выездной портной','Приедем к вам'], de:['Mobiler Schneider','Kommen zu Ihnen'] },
   { icon:'🌍', tr:['10 Dil','TR · EN · RU · DE +6'], en:['10 Languages','TR · EN · RU · DE +6'], ru:['10 языков','TR · EN · RU · DE +6'], de:['10 Sprachen','TR · EN · RU · DE +6'] },
-  { icon:'🏨', tr:['Otele Teslimat','Belek, Lara, Kemer ve Side otellerine'], en:['Hotel Delivery','Hotels in Belek, Lara, Kemer, Side'], ru:['Доставка в отель','Все отели Антальи'], de:['Hotel Lieferung','Alle Antalya-Hotels'] },
-  { icon:'👔', tr:['Bay & Bayan','Erkek ve kadın kıyafeti uzman ekip'], en:['Men & Women','Specialist team for both'], ru:['Мужской & Женский','Специалисты для обоих'], de:['Herren & Damen','Spezialisiert für beide'] },
+  { icon:'🏨', tr:['Otele Teslimat','Belek, Lara, Kemer ve Side otellerine'], en:['Hotel Delivery','Hotels in Belek, Lara, Kemer, Side'], ru:['Доставка в отель','Отели в Белеке, Ларе, Кемере, Сиде'], de:['Hotel Lieferung','Hotels in Belek, Lara, Kemer, Side'] },
+  { icon:'👔', tr:['Bay & Bayan','Erkek ve kadın kıyafetinde deneyim'], en:['Men & Women','Experienced with both'], ru:['Мужской & Женский','Специалисты для обоих'], de:['Herren & Damen','Spezialisiert für beide'] },
   { icon:'🏭', tr:['Tekstil İmalatı','Tişört, sweatshirt, pantolon seri üretim'], en:['Textile Mfg','T-shirt, sweatshirt, trousers production'], ru:['Производство','Серийное производство'], de:['Textilproduktion','Serienproduktion'] },
 ];
 
@@ -517,7 +519,7 @@ export default function TerziClient({ gbp1 }: Props) {
         <section className="twhy" aria-labelledby="why-title">
           <div className="twhy-inner">
             <span className="ey">✦ Neden Terzi Can?</span>
-            <h2 id="why-title" className="tst">Deneyimli Ekip · 10 Dil · Konyaaltı ve çevresi</h2>
+            <h2 id="why-title" className="tst">20 Yıl Deneyim · 10 Dil · Konyaaltı ve çevresi</h2>
             <span className="tgl" />
             <div className="twhy-grid">
               {WHY.map((w, i) => (
@@ -649,7 +651,7 @@ export default function TerziClient({ gbp1 }: Props) {
           <div className="tareas-inner">
             <div style={{ textAlign: 'center' }}>
               <span className="ey">📍 Hizmet Bölgeleri</span>
-              <h2 id="areas-title" className="tst">Antalya — Tüm İlçeler</h2>
+              <h2 id="areas-title" className="tst">Antalya — Hizmet Verdiğimiz Bölgeler</h2>
               <p className="tss" style={{ margin: '.6rem auto 0' }}>{L.areaLabel}</p>
               <span className="tgl tgl-center" />
             </div>
@@ -678,7 +680,7 @@ export default function TerziClient({ gbp1 }: Props) {
                 )}
                 {/* İlçe sayfası varsa tek link */}
                 {ilceSayfasi && !isKonyaalti && (
-                  <Link href={`/terzi/antalya/${ilceSayfasi.slug}`} className="tmchip tmchip-all">
+                  <Link href={ilceHref(ilceSayfasi.slug)} className="tmchip tmchip-all">
                     {activeIlce} {L.districtPage} →
                   </Link>
                 )}
@@ -767,7 +769,7 @@ export default function TerziClient({ gbp1 }: Props) {
             <h2 id="antalya-ilceleri-title" style={{ fontSize: '1.1rem', fontWeight: 800, color: '#0f172a', marginBottom: '1.2rem' }}>Hizmet Verdiğimiz Bölgeler</h2>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '.5rem', justifyContent: 'center' }}>
               {ANTALYA_ILCELERI.map(i => (
-                <Link key={i.slug} href={`/terzi/antalya/${i.slug}`} style={{ fontSize: '.8rem', color: '#2d8c6e', textDecoration: 'none', border: '1px solid #cfe8dd', padding: '.5rem 1rem', borderRadius: 20 }}>
+                <Link key={i.slug} href={ilceHref(i.slug)} style={{ fontSize: '.8rem', color: '#2d8c6e', textDecoration: 'none', border: '1px solid #cfe8dd', padding: '.5rem 1rem', borderRadius: 20 }}>
                   {i.ad} Terzi
                 </Link>
               ))}

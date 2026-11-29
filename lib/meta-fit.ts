@@ -30,15 +30,64 @@ export function withAsk(desc: string, _lang?: string, _phone?: string): string {
   return stripPhone(desc);
 }
 
-export function fitDesc(s: string, max = 155, lang?: string): string {
+// ── Ortak açıklama kısaltma çekirdeği (iki sitede birebir aynı; denetim 29 Kasım 2026) ──
+// Kurallar: kelime ortasında kesmez; kısaltmaları (z. B., ca., Mah., т. е.) cümle sonu saymaz;
+// sonda "&", "·", ";" ya da tek başına kalmış 1–2 harfli kelime bırakmaz; fotoğraf/fiyat cümlesi asla kesilmez.
+const clen = (s: string) => Array.from(s).length;
+const cslice = (s: string, n: number) => Array.from(s).slice(0, n).join('');
+const ABBR = /(?:^|[\s(])(?:z|B|d|h|ca|bzw|inkl|ggf|evtl|usw|Std|Tel|Mo|So|Jh|Mah|Sk|Cd|No|Nr|Str|np|vb|vs|örn|yak|Dr|St|т|е|г|ул|д|см|мин|т\.е|e\.g|i\.e|etc|approx|min|max|incl)\.$/i;
+const END = '.!?؟…';
+/** Metni cümlelere böler (kısaltma ve sayı içindeki noktayı cümle sonu saymaz). */
+export function sentences(t: string): string[] {
+  const out: string[] = []; let cur = '';
+  const ch = Array.from(t);
+  for (let i = 0; i < ch.length; i++) {
+    cur += ch[i];
+    if (END.indexOf(ch[i]) >= 0 && (i + 1 >= ch.length || /\s/.test(ch[i + 1]))) {
+      const tail = cur.trimEnd();
+      if (ch[i] === '.' && ABBR.test(tail)) continue;
+      out.push(cur.trim()); cur = '';
+    }
+  }
+  if (cur.trim()) out.push(cur.trim());
+  return out;
+}
+/** Kesilmiş metnin sonunu temizler: bağlaç/işaret ve tek başına kalmış kısa kelimeler atılır, nokta konur. */
+function tidyEnd(s: string): string {
+  let t = s.replace(/[\s,;:·&+–—\-/(،؛]+$/, '');
+  for (let k = 0; k < 3; k++) {
+    const m = t.match(/\s(\S{1,2})$/);
+    if (m && !/\d/.test(m[1])) t = t.slice(0, t.length - m[0].length).replace(/[\s,;:·&+–—\-/(،؛]+$/, ''); else break;
+  }
+  return END.indexOf(t.slice(-1)) >= 0 ? t : t + '.';
+}
+/** En çok `max` karaktere sığdırır: önce sondan cümle atar; kalan çok kısaysa kelime sınırında keser. */
+export function fitCore(t: string, max: number): string {
+  if (clen(t) <= max) return t;
+  const parts = sentences(t);
+  while (parts.length > 1 && clen(parts.join(' ')) > max) parts.pop();
+  const joined = parts.join(' ');
+  if (clen(joined) <= max && clen(joined) >= Math.min(max * 0.55, clen(t))) return joined;
+  const cut = cslice(t, max - 1);
+  // tercihen son virgül/noktalı virgülde (metnin son %30'unda ise), yoksa son kelime sınırında kes
+  const pun = Math.max(cut.lastIndexOf(', '), cut.lastIndexOf('; '), cut.lastIndexOf('، '), cut.lastIndexOf('؛ '));
+  const i = pun > cut.length * 0.7 ? pun : cut.lastIndexOf(' ');
+  return tidyEnd(cut.slice(0, i > 40 ? i : cut.length));
+}
+/** Fotoğraf/fiyat cümlesini (add) hiç kesmeden ekler: kısa ilk cümleden sonra, yoksa sona. */
+export function withSentence(t: string, add: string, max: number): string {
+  const budget = max - clen(add) - 1;
+  const base = fitCore(t, budget);
+  const ps = sentences(base);
+  if (ps.length > 1 && clen(ps[0]) <= 95 && clen(ps[0]) >= 10) return `${ps[0]} ${add} ${ps.slice(1).join(' ')}`;
+  return `${base} ${add}`.trim();
+}
+
+export function fitDesc(s: string, max = 155, _lang?: string): string {
   let t = stripPhone(s);
-  if (t.length <= max) return t;
-  t = t.replace(/\s*☎.*$/, '').trim();
-  if (t.length <= max) return t;
-  const cut = t.slice(0, max);
-  const sentence = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('; '));
-  if (sentence > max * 0.6) return cut.slice(0, sentence + 1).trim();
-  return cut.replace(/[\s,.;:–-]+\S*$/, '').trim() + '.';
+  if (Array.from(t).length <= max) return t;
+  t = t.replace(/\s*☎.*$/, '').trim(); // sondaki telefon eki (telefon sayfada ve şemada zaten var)
+  return fitCore(t, max);
 }
 
 /** Arama sonucunda görünsün diye (sahip isteği, 26 Kasım 2026): açıklamada fotoğraf/resim bilgisi yoksa
@@ -54,17 +103,11 @@ const PHOTO_RE: Record<string, RegExp> = {
 };
 export function photoPrice(s: string, lang: string = 'tr', max?: number): string {
   const add = PHOTO_PRICE[lang]; const re = PHOTO_RE[lang];
-  const t = stripPhone(s);
-  const fitted = fitDesc(t, max, lang);
+  const t = stripPhone(s).replace(/\s*☎.*$/, '').trim();
+  const lim = max ?? 155;
+  const fitted = fitCore(t, lim);
   if (!add || !re || re.test(fitted)) return fitted; // kısaltılmış hâlde de görünüyorsa dokunma
-  const m = t.match(/^[^.!?؟]{10,95}[.!?؟](?=\s)/);
-  const out = fitDesc((m ? `${m[0]} ${add} ${t.slice(m[0].length).trim()}` : `${add} ${t}`).trim(), max, lang);
-  if ([...out].length >= [...add].length + 40) return out;
-  // ilk cümle çok uzunsa: asıl metin kısaltılır, fotoğraf cümlesi sona eklenir (açıklama yalnızca bu cümleden ibaret kalmasın)
-  const lim = (max ?? 155) - [...add].length - 1;
-  let base = fitDesc(t, lim, lang);
-  if ([...t].length > lim) base = base.replace(/\s+\S{1,2}\.$/, '.'); // kesildiyse sonda tek başına kalan kısa kelime atılır
-  return `${base} ${add}`;
+  return withSentence(t, add, lim); // fotoğraf cümlesi hiç kesilmez
 }
 /** Eski ad: yalnızca Türkçe. */
 export function resimFiyat(s: string, max?: number): string {

@@ -45,7 +45,7 @@ const SERVICES = [
     feats:['Kleid','Bluse','Rock','Overall','Business-Kleidung','Abendkleid'],
     price:'per Foto', note:"Preis nach Foto und Maßen", time:'Je nach Modell & Menge',
     waMsg:'Hallo, ich hätte gerne Informationen zur Damenschneiderei.' },
-  { id:'online-terzi', icon:'📱', badge:'YENİ', badgeColor:'#059669',
+  { id:'online-terzi', icon:'📱', badge:'NEU', badgeColor:'#059669',
     img: IMGS.online,
     title:'Online-Schneiderservice', sub:'Foto Senden · Maße Angeben · Lieferung Nach Hause',
     desc:'Senden Sie Ihr Design und Ihre Maße per WhatsApp — wir fertigen es an und liefern es in Antalya zu Ihnen oder versenden es ins Ausland.',
@@ -69,16 +69,16 @@ const SERVICES = [
   { id:'seri-imalat', icon:'🏭', badge:'B2B', badgeColor:'#1E40AF',
     img: IMGS.seri,
     title:'Textilatelier & Serienproduktion', sub:'Lohnfertigung · Sammelbestellungen · Eigenmarke',
-    desc:'Komplette Textilproduktion für Marken und Boutiquen. Serienproduktion ab mindestens 50 Stück.',
-    feats:['Lohnfertigung','Schnittentwicklung','Qualitätskontrolle','Mind. 50 Stück'],
-    price:'Angebot Anfordern', note:'Mind. 50 Stück', time:'Je nach Menge',
+    desc:'Komplette Textilproduktion für Marken und Boutiquen. Serienproduktion, Menge nach Projekt.',
+    feats:['Lohnfertigung','Schnittentwicklung','Qualitätskontrolle','Menge nach Projekt'],
+    price:'Angebot Anfordern', note:'Menge nach Projekt', time:'Je nach Menge',
     waMsg:'Hallo, ich hätte gerne Informationen zur Serienproduktion.' },
   { id:'spor-gunluk', icon:'🏃', badge:'', badgeColor:'',
     img: IMGS.spor,
     title:'Sport- & Freizeitbekleidung', sub:'Trainingsanzug · Sweatshirt · Hoodie · Sportshorts',
     desc:'Auch bei Sportbekleidung ganz individuell. Stickerei und Logodruck inklusive.',
     feats:['Trainingsanzug','Sweatshirt','Hoodie','Logo-Stickerei','Team-Bestellung'],
-    price:'per Foto', note:'Mengenrabatt möglich', time:'Je nach Modell & Menge',
+    price:'per Foto', note:'Menge nach Projekt', time:'Je nach Modell & Menge',
     waMsg:'Hallo, ich hätte gerne Informationen zur Sportbekleidung.' },
 ];
 
@@ -276,8 +276,8 @@ export default function OnlineSchneiderClient({
 
       {/* ANNOUNCE */}
       <div className="oannounce" role="banner">
-        🧵 2026 — 15% Rabatt auf Serienproduktionsbestellungen ·{' '}
-        <a href={WA('Hallo, ich hätte gerne Informationen zur Aktion.')}>Für Details schreiben →</a>
+        📸 Foto senden, Preis erhalten ·{' '}
+        <a href={WA('Hallo, ich möchte einen Preis erfragen. Ich schicke ein Foto.')}>Schreiben Sie uns auf WhatsApp →</a>
       </div>
 
       {/* NAV */}
@@ -309,7 +309,7 @@ export default function OnlineSchneiderClient({
             <a href="#services" className="obtn obtn-ghost">Unsere Leistungen ↓</a>
           </div>
           <div className="ohero-stats">
-            {([['20','Jahre Erfahrung'],['5.0★','Google-Bewertung'],['4','Sprachen'],['1–2 Std.','Eilreparatur']] as [string,string][]).map(([n,l])=>(
+            {([['20','Jahre Erfahrung'],['5.0★','Google-Bewertung'],['10','Sprachen auf WhatsApp'],['1–2 Std.','Eilreparatur']] as [string,string][]).map(([n,l])=>(
               <div key={l}><span className="ohstat-n">{n}</span><span className="ohstat-l">{l}</span></div>
             ))}
           </div>
@@ -334,7 +334,7 @@ export default function OnlineSchneiderClient({
           <strong style={{ color: 'var(--bone2)' }}>Online-Schneiderservice</strong> — von unserem Standort in Konyaaltı in ganz Antalya:
           Herren- und Damenschneiderei, Reparaturen, Änderungen, individuelle Schnittentwicklung,
           Serienproduktion und Lohnfertigung. Kürzen, Reißverschluss-Austausch. Sportbekleidung, Trainingsanzüge
-          und Sweatshirts nach Maß. Serienproduktion ab mindestens 50 Stück. Kurier innerhalb Antalyas; Versand ins Ausland wird per WhatsApp geklärt.
+          und Sweatshirts nach Maß. Serienproduktion, Menge nach Projekt. Kurier innerhalb Antalyas; Versand ins Ausland wird per WhatsApp geklärt.
         </p>
       </div>
 
@@ -432,8 +432,8 @@ export default function OnlineSchneiderClient({
               ['📐','Maßanfertigung nach Ihren Maßen','Jedes Kleidungsstück wird exakt nach Ihren Maßen gefertigt.'],
               ['⚡','Schnelle Lieferung','Reparaturen am selben Tag, eilig in 1–2 Stunden; Maßanfertigung je nach Modell und Stückzahl.'],
               ['📱','Online-Bestellung',"Per WhatsApp bestellen, Lieferung in Antalya."],
-              ['🎨','Individuelles Design','Bringen Sie Ihr eigenes Design mit oder arbeiten Sie mit unserem Expertenteam.'],
-              ['🏭','Serienproduktionskapazität','Serienproduktion ab mindestens 50 Stück.'],
+              ['🎨','Individuelles Design','Bringen Sie Ihr eigenes Design mit oder beschreiben Sie das gewünschte Modell.'],
+              ['🏭','Serienproduktionskapazität','Serienproduktion, Menge nach Projekt.'],
               ['💰','Transparente Preise','Keine versteckten Kosten — klarer Preis im Voraus.'],
               ['🌍','Versand Aus Dem Ausland','Auch aus dem Ausland möglich; Details klären wir per WhatsApp.'],
               ['📍','Auf Google Maps finden',"Öffnen Sie unser Google-Unternehmensprofil für Route und Kundenbewertungen."],

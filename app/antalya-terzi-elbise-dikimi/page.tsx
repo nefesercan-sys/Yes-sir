@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     siteName: 'Terzi Can Antalya',
     locale: 'tr_TR',
     type: 'website',
-    images: [{ url: OG_IMG, width: 1200, height: 630, alt: 'Antalya terzi elbise dikimi' }],
+    images: [{ url: OG_IMG, width: 826, height: 1203, alt: 'Antalya terzi elbise dikimi' }],
   },
   robots: {
     index: true,

@@ -45,7 +45,7 @@ const SERVICES = [
     feats:['Dress','Blouse','Skirt','Jumpsuit','Office Wear','Evening Gown'],
     price:'by photo', note:"Price quoted from photo and measurements", time:'By design & quantity',
     waMsg:'Hello, I would like information about womenswear tailoring.' },
-  { id:'online-terzi', icon:'📱', badge:'YENİ', badgeColor:'#059669',
+  { id:'online-terzi', icon:'📱', badge:'NEW', badgeColor:'#059669',
     img: IMGS.online,
     title:'Online Tailor Service', sub:'Send a Photo · Share Your Measurements · Delivered to Your Door',
     desc:'Send your design and measurements via WhatsApp — we tailor it and we deliver it to your address in Antalya, or ship it abroad.',
@@ -78,7 +78,7 @@ const SERVICES = [
     title:'Sportswear & Casual Wear', sub:'Tracksuits · Sweatshirts · Hoodies · Sport Shorts',
     desc:'Made-to-measure sportswear too. Embroidery and logo printing included.',
     feats:['Tracksuit','Sweatshirt','Hoodie','Logo Embroidery','Team Orders'],
-    price:'by photo', note:'Bulk discounts available', time:'By design & quantity',
+    price:'by photo', note:'Quantity quoted per project', time:'By design & quantity',
     waMsg:'Hello, I would like information about sportswear tailoring.' },
 ];
 
@@ -278,8 +278,8 @@ export default function OnlineTailorClient({
 
       {/* ANNOUNCE */}
       <div className="oannounce" role="banner">
-        🧵 2026 — 15% off mass-production orders ·{' '}
-        <a href={WA('Hello, I would like information about the promotion.')}>Message us for details →</a>
+        📸 Send a photo, get a price ·{' '}
+        <a href={WA('Hello, I would like a price. I will send a photo.')}>Message us on WhatsApp →</a>
       </div>
 
       {/* NAV */}
@@ -311,7 +311,7 @@ export default function OnlineTailorClient({
             <a href="#services" className="obtn obtn-ghost">See Our Services ↓</a>
           </div>
           <div className="ohero-stats">
-            {([['20','Years of Experience'],['5.0★','Google Rating'],['4','Languages Spoken'],['1–2 h','Urgent repairs']] as [string,string][]).map(([n,l])=>(
+            {([['20','Years of Experience'],['5.0★','Google Rating'],['10','Languages on WhatsApp'],['1–2 h','Urgent repairs']] as [string,string][]).map(([n,l])=>(
               <div key={l}><span className="ohstat-n">{n}</span><span className="ohstat-l">{l}</span></div>
             ))}
           </div>
@@ -434,7 +434,7 @@ export default function OnlineTailorClient({
               ['📐','Made to Your Measurements','Every garment is tailored exactly to your measurements.'],
               ['⚡','Fast Turnaround','Repairs ready the same day, urgent ones in 1–2 hours; custom tailoring timed by design and quantity.'],
               ['📱','Online Ordering',"Order via WhatsApp, delivered in Antalya."],
-              ['🎨','Original Design','Bring your own design or work with our expert team.'],
+              ['🎨','Original Design','Bring your own design or describe the model you want.'],
               ['🏭','Mass Production Capacity','Bulk production, quantity quoted per project.'],
               ['💰','Transparent Pricing','No hidden fees — get a clear price upfront.'],
               ['🌍','Shipping from Abroad','Overseas customers can ship their garment to us; details are clarified on WhatsApp.'],
