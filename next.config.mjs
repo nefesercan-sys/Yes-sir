@@ -62,6 +62,8 @@ const nextConfig = {
         { source: `/${slug}/:path*`, destination: '/terzi', permanent: true },
       ]),
       { source: '/terzi-talep', destination: '/terzi/iletisim', permanent: true },
+      // Kopya sayfa (30 Kasım 2026): metni %75 aynıydı, 28 günde 0 gösterim; adı verilmeyen hizmetleri (ütü/kuru temizleme) içeriyordu → Konyaaltı adrese gelen terzi sayfasına
+      { source: '/antalya-terzi-dikim-utu-kuru-temizleme-tekstil-imalat', destination: '/konyaalti-terzi-adrese-gelen-servis', permanent: true },
       // Denetim (29 Kasım 2026): eski pazaryerinin dil önekli adresleri (/tr/ilanlar, /en/kesfet…) 200 'Bulunamadı' dönüyordu → /terzi
       ...['ilan', 'ilanlar', 'kesfet', 'kayit', 'uye-ol', 'panel', 'mesajlar'].map((slug) => ({ source: `/:locale(tr|en|ru|de|es|fr|pl|uk|nl|ar)/${slug}/:path*`, destination: '/terzi', permanent: true })),
       // Eski ilçe/mahalle kök adresleri (içeriksiz 200 dönüyordu) → asıl sayfalar
@@ -126,6 +128,15 @@ const nextConfig = {
 
   async headers() {
     return [
+      // Hız (30 Kasım 2026): sayfalar kök layout'taki dil başlığı yüzünden her istekte yeniden üretiliyordu (Cache-Control: private).
+      // İçerik yalnız adrese bağlı (çerez/oturum yok), bu yüzden Vercel CDN'de 1 saat önbelleğe alınır; her yeni yayında Vercel önbelleği temizler.
+      // Bu başlık yalnız Vercel CDN'i etkiler; tarayıcıya giden Cache-Control değişmez.
+      {
+        source: '/((?!api/|_next/).*)',
+        headers: [
+          { key: 'Vercel-CDN-Cache-Control', value: 'max-age=3600, stale-while-revalidate=86400' },
+        ],
+      },
       // Global güvenlik başlıkları
       {
         source: '/(.*)',

@@ -7,6 +7,7 @@ import IsOzelBlok from '@/components/terzi/IsOzelBlok';
 import { KARGO_KISA_HZ, type KargoKisaHz } from '@/lib/kargo-kisa';
 import KargoFermuarKutusu from '@/components/terzi/KargoFermuarKutusu';
 import OrnekGorselSeridi from '@/components/terzi/OrnekGorselSeridi';
+import type { GorselAnahtar } from '@/lib/ornek-gorseller';
 import Link from 'next/link';
 import { PHONE, PHONE_TEL, MAPS, SITE, BUSINESS_ID } from '@/lib/seo-data';
 import { INTL, iUrl, type ILang } from '@/lib/intl';
@@ -49,6 +50,23 @@ export function konuJsonLd(lang: ILang, t: KonuId | HzId, isHz = false) {
   };
 }
 
+// Denetim (30 Kasım 2026): rehber sayfaları aynı 6 görseli ve aynı link listelerini taşıdığı için birbirine %70–77 benziyordu.
+// Görseller ve "diğer rehberler" listesi artık sayfanın konusuna göre seçilir.
+const KONU_GORSEL: Record<KonuId, GorselAnahtar[]> = {
+  tamir: ['yun-pantolon-metre', 'pilili-etek', 'palto-yaka-detay'],
+  ozel: ['erkek-takim-olcu', 'abiye-elbise-atolye', 'manken-bej-ceket'],
+  keten: ['keten-erkek-gomlek', 'keten-kadin-evde', 'keten-blazer-atolye'],
+  tekstil: ['hazir-giyim-atolye', 'sef-mutfak-uniforma', 'atolye-kesim-masasi'],
+};
+const HZ_GORSEL: Partial<Record<HzId, GorselAnahtar[]>> = {
+  paca: ['paca-kisaltma', 'yun-pantolon-metre'], kot: ['keten-pantolon-katli', 'paca-kisaltma'], pantolon: ['yun-pantolon-metre', 'keten-pantolon-katli'],
+  bel: ['bel-daraltma-manken', 'pilili-etek'], beden: ['bel-daraltma-manken', 'beyaz-gomlek-katli'], fermuar: ['fermuar-degisimi', 'polar-yelek'],
+  elbise: ['abiye-elbise-atolye', 'bel-daraltma-manken'], gelinlik: ['gelinlik-abiye', 'abiye-askida'], abiye: ['abiye-askida', 'abiye-elbise-atolye'],
+  kol: ['beyaz-gomlek-katli', 'erkek-takim-olcu'], takim: ['erkek-takim-olcu', 'manken-palto-takim'], mont: ['erkek-palto-atolye', 'kadin-trenckot-atolye'],
+  deri: ['palto-yaka-detay', 'erkek-palto-atolye'], tamir: ['sweatshirt-katli', 'erkek-gomlek-atolye'],
+};
+const gorselFor = (topic?: KonuId, hz?: HzId): GorselAnahtar[] => (hz ? HZ_GORSEL[hz] : topic ? KONU_GORSEL[topic] : undefined) ?? ['erkek-takim-olcu', 'yun-pantolon-metre'];
+
 export default function KonuGuideLanding({ lang, topic, hz }: { lang: ILang; topic?: KonuId; hz?: HzId }) {
   const g = INTL[lang]; const c = hz ? HZ[lang][hz] : KONU[lang][topic as KonuId]; const ui = hz ? { ...KONU_UI[lang], ...HZ_UI[lang] } : KONU_UI[lang];
   return (
@@ -85,7 +103,7 @@ export default function KonuGuideLanding({ lang, topic, hz }: { lang: ILang; top
         {hz && ['fermuar', 'abiye', 'gelinlik', 'mont'].includes(hz) && <KargoFermuarKutusu lang={lang} />}
         {hz && hz in KARGO_KISA_HZ && <KargoKisaNot lang={lang} job={KARGO_KISA_HZ[hz as KargoKisaHz][lang]} />}
 
-        <OrnekGorselSeridi konu={'hizmetFp'} lang={lang} tema="acik" anahtarlar={['erkek-takim-olcu', 'abiye-elbise-atolye', 'yun-pantolon-metre', 'beyaz-gomlek-katli', 'palto-yaka-detay', 'pilili-etek']} sayfaUrl={`${SITE}${hz ? hzUrl(lang, hz) : konuUrl(lang, topic as KonuId)}`} base={SITE} />
+        <OrnekGorselSeridi konu={'hizmetFp'} lang={lang} tema="acik" anahtarlar={gorselFor(topic, hz)} sayfaUrl={`${SITE}${hz ? hzUrl(lang, hz) : konuUrl(lang, topic as KonuId)}`} base={SITE} />
 
         <section style={{ background: C.sand, borderRadius: 8, padding: '1.3rem' }}>
           <p style={{ margin: '0 0 1rem' }}>
@@ -98,10 +116,10 @@ export default function KonuGuideLanding({ lang, topic, hz }: { lang: ILang; top
             <Link href={svcgUrl(lang)} style={{ color: C.green }}>{SVCG[lang].h1}</Link>
             {KONU_IDS.filter((x) => x !== topic).map((x) => <span key={x}>{' · '}<Link href={konuUrl(lang, x)} style={{ color: C.green }}>{KONU[lang][x].h1}</Link></span>)}
           </p>
-          {/* Aynı dildeki tüm iş rehberleri (bu sayfalara başka iç bağlantı yoktu) */}
-          <p style={{ margin: '0 0 .8rem', fontSize: '.88rem' }}><strong>{HZ_UI[lang].more}:</strong>{' '}
+          {/* Aynı dildeki iş rehberleri: yalnız iş sayfalarında ve tamir rehberinde (her iş sayfası en az iki yerden bağlantı alır) */}
+          {(hz || topic === 'tamir') && <p style={{ margin: '0 0 .8rem', fontSize: '.88rem' }}><strong>{HZ_UI[lang].more}:</strong>{' '}
             {HZ_IDS.filter((x) => x !== hz).map((x, i) => <span key={x}>{i > 0 && ' · '}<Link href={hzUrl(lang, x)} style={{ color: C.green }}>{HZ[lang][x].h1}</Link></span>)}
-          </p>
+          </p>}
           <p style={{ margin: 0, fontSize: '.92rem' }}>
             <a href={`tel:${PHONE_TEL}`} style={{ color: C.green }} dir="ltr">☎ {g.call}: {PHONE}</a>
             {' · '}<a href={MAPS} target="_blank" rel="noopener noreferrer" style={{ color: C.green }}>{g.mapLabel}</a>
