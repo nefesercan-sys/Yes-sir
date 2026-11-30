@@ -58,7 +58,7 @@ const slugify = (str: string) =>
 // Yapay zekâ ile üretilmiş örnek görseller (gerçek iş fotoğrafı değildir); /public/gorseller altında.
 const HERO_IMAGES = [
   { src: '/gorseller/antalya-terzi-paca-kisaltma.webp', alt: 'Terzi paça için ölçü işaretliyor – Antalya terzi: dikim, tamir, tadilat (örnek görsel)' },
-  { src: '/gorseller/antalya-terzi-dikim-tamir-dikis-makinesi.webp', alt: 'Dikiş makinesinde çalışan eller – Antalya terzi: dikim, tamir, tadilat (örnek görsel)' },
+  { src: '/gorseller/antalya-terzi-dikim-tamir-elbise-tadilati.webp', alt: 'Dikiş makinesinde çalışan eller – Antalya terzi: dikim, tamir, tadilat (örnek görsel)' },
   { src: '/gorseller/antalya-terzi-gelinlik-tadilati.webp', alt: 'Askıda dantelli gelinlik – Antalya terzi: dikim, tamir, tadilat (örnek görsel)' },
   { src: '/gorseller/antalya-tekstil-tisort-seri-uretim.webp', alt: 'Tekstil atölyesinde katlanmış hazır giyim – Antalya terzi: dikim, tamir, tadilat (örnek görsel)' },
 ];
@@ -70,7 +70,7 @@ const FILM_STRIP = [
   '/gorseller/antalya-terzi-gelinlik-tadilati.webp',
   '/gorseller/antalya-uniforma-dikim-uretim.webp',
   '/gorseller/antalya-tekstil-tisort-seri-uretim.webp',
-  '/gorseller/antalya-terzi-dikim-tamir-dikis-makinesi.webp',
+  '/gorseller/antalya-terzi-dikim-tamir-elbise-tadilati.webp',
 ];
 
 const SERVICES = [
@@ -103,7 +103,7 @@ const SERVICES = [
     ru: { n: 'Свадьба · Вечер · Торжество', d: 'Пошив вечерних платьев по меркам и их подгонка · подгонка свадебных платьев (свадебные платья не шьём) · платья на помолвку.', p: 'По фото / объёму работ' },
     de: { n: 'Hochzeit · Abend · Anlass', d: 'Abendkleider nach Maß nähen und ändern · Brautkleid-ÄNDERUNG (wir nähen keine Brautkleider) · Verlobungskleid ändern.', p: 'Nach Foto / Aufwand' } },
   { icon: '🪟', id: 'perde',
-    img: '/gorseller/antalya-terzi-dikim-tamir-dikis-makinesi.webp',
+    img: '/gorseller/antalya-terzi-dikim-tamir-elbise-tadilati.webp',
     alt: 'Perde dikimi ve perde kısaltma Antalya, dikiş makinesi — Terzi Can (örnek görsel)',
     tr: { n: 'Perde Dikimi · Kısaltma', d: 'Tül ve fon perde dikimi · perde boyu kısaltma · perde etek dikişi. Perdenin fotoğrafını ve istediğiniz boyu gönderin.', p: 'Kumaş ve metreye göre' },
     en: { n: 'Curtains', d: 'Sheer and lined curtains sewn · curtains shortened · hems redone. Send a photo and the length you want.', p: 'By fabric and metres' },
@@ -124,7 +124,7 @@ const SERVICES = [
     ru: { n: 'Производство текстиля', d: 'Футболки · худи · брюки · рубашки · куртки серийно. Лекала · образцы · прототип.', p: 'Запрос' },
     de: { n: 'Textilproduktion', d: 'T-Shirts · Sweatshirts · Hosen · Hemden · Mäntel Serienproduktion. Schnittmuster · Muster · Prototyp.', p: 'Angebot' } },
   { icon: '🪡', id: 'nakis',
-    img: '/gorseller/antalya-terzi-dikim-tamir-dikis-makinesi.webp',
+    img: '/gorseller/antalya-terzi-dikim-tamir-elbise-tadilati.webp',
     alt: 'Nakış logo baskı tişört sweatshirt dikimi Antalya — Terzi Can (örnek görsel)',
     tr: { n: 'Nakış · Baskı · Özel Dikim', d: 'Logo nakışı · isim nakışı · dijital baskı · serigrafi. Sweatshirt · tişört · eşofman · kapüşonlu · polo seri dikimi.', p: 'Fotoğrafa göre' },
     en: { n: 'Embroidery · Print · Custom', d: 'Logo embroidery · digital print · screen print. Sweatshirt · t-shirt · tracksuit · hoodie · polo production.', p: 'By photo' },

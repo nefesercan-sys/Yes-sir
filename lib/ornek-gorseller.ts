@@ -47,7 +47,7 @@ export const GORSELLER = {
   'fermuar-degisimi': { ...S('antalya-terzi-fermuar-degisimi-tamiri'),
     baslik: { tr: 'Fermuar değişimi ve tamiri', en: 'Zipper replacement and repair', de: 'Reißverschluss wechseln und reparieren', ru: 'Замена и ремонт молнии' },
     aciklama: { tr: 'Mont, pantolon, etek ve çanta fermuarı; bozuk fermuar sökülüp yenisi dikilir.', en: 'Coat, trouser, skirt and bag zippers; the broken zipper is removed and a new one sewn in.', de: 'Reißverschlüsse an Jacken, Hosen, Röcken und Taschen: der defekte wird ersetzt.', ru: 'Молнии на куртках, брюках, юбках и сумках: старую снимаем, новую вшиваем.' } },
-  'dikis-makinesi': { ...S('antalya-terzi-dikim-tamir-dikis-makinesi'),
+  'dikis-makinesi': { ...S('antalya-terzi-dikim-tamir-elbise-tadilati'),
     baslik: { tr: 'Dikiş makinesinde dikim ve tamir', en: 'Sewing and repairs on the machine', de: 'Nähen und Reparieren an der Maschine', ru: 'Пошив и ремонт на машине' },
     aciklama: { tr: 'Sökük, yırtık ve tadilat dikişleri makinede sağlam şekilde yapılır.', en: 'Open seams, tears and alteration seams are stitched firmly on the machine.', de: 'Offene Nähte, Risse und Änderungsnähte werden fest an der Maschine genäht.', ru: 'Распоровшиеся швы, разрывы и швы подгонки прочно прошиваем на машине.' } },
   'bel-daraltma-manken': { ...S('antalya-terzi-elbise-bel-daraltma'),
