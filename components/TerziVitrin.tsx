@@ -397,6 +397,10 @@ export default function TerziVitrin() {
             otel konuğuysanız <Link href="/terzi/eve-gelen-terzi-antalya">eve ve otele gelen terzi</Link> sayfasına bakın.
             Telefon ve WhatsApp: {PHONE_DISPLAY}.
           </p>
+          <p>
+            swaphubs.com, Konyaaltı Hurma&apos;daki Terzi Can&apos;ın resmi sitesidir (2006&apos;dan beri).
+            Eski adı SwapHubs olan bu site artık yalnızca Terzi Can hizmetlerini yayınlar.
+          </p>
           <div className="tv-groups">
             {LINK_GROUPS.map((g) => (
               <nav key={g.title} aria-label={g.title}>

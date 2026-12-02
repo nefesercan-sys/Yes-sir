@@ -37,12 +37,12 @@ const HOTELS = [
 
 // SSS: görünür liste ve FAQPage şeması bu tek diziden beslenir.
 const FAQ: [string, string][] = [
-  ['Есть ли выездной портной в Анталье?', `Да! Портной Кан приедет по любому адресу в Анталье. Напишите адрес или отель в WhatsApp. WhatsApp: ${PHONE}`],
+  ['Есть ли выездной портной в Анталье?', `Да! Terzi Can приедет по любому адресу в Анталье. Напишите адрес или отель в WhatsApp. WhatsApp: ${PHONE}`],
   ['Выезжает ли портной в отель?', 'Да, выезжаем в отели во всех отельных районах, где мы работаем; детали уточняются в WhatsApp. Подшив брюк, ушив платья.'],
   ['Вы обслуживаете отели Белека?', `Да! Мы приезжаем во все отели Белека, включая Regnum, Rixos, Kaya Palazzo, Gloria, Delphin, Calista, Maxx Royal и Cornelia. WhatsApp: ${PHONE}`],
   ['Вы обслуживаете отели Лары?', `Да! Мы обслуживаем все отели Лары, включая Titanic Mardan, Delphin Diva, Fame Residence, Akra и Lara Barut Collection. WhatsApp: ${PHONE}`],
   ['Как быстро приезжает портной?', 'Мы согласуем время в WhatsApp в часы работы (ежедневно 08:00–23:00). Время приезда зависит от вашего адреса и нашего графика.'],
-  ['Do you come to hotels in Antalya?', `Yes! Tailor Can serves hotels in Belek, Lara, Kemer and Side — Belek, Lara, Kemer. English-speaking tailor service. WhatsApp: ${PHONE}`],
+  ['Do you come to hotels in Antalya?', `Yes! Terzi Can serves hotels in Belek, Lara, Kemer and Side — Belek, Lara, Kemer. English-speaking tailor service. WhatsApp: ${PHONE}`],
   ['В какие отели Белека и Лары вы приезжаете?', `Мы обслуживаем все крупные отели — Rixos, Regnum, Maxx Royal, Kaya Palazzo, Delphin, Calista, Gloria, Titanic. ${HOTEL_NOTE.ru} WhatsApp: ${PHONE}`],
   ['Можно ли сделать срочный ремонт перед мероприятием?', `Да. Напишите дату мероприятия в WhatsApp — скажем, что возможно; обычная подгонка готова в тот же день, срочная — за 1–2 часа. Работаем по всей Анталье, включая отели Белека, Лары, Кемера и Аланьи. WhatsApp: ${PHONE}`],
   ['Вы говорите по-русски?', `Да — напишите нам в WhatsApp на своём языке, и мы ответим. WhatsApp: ${PHONE}`],

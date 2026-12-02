@@ -81,7 +81,7 @@ const FAQS: [string, string][] = [
   ['Fermuar değişimi kaç lira?', `₺300'den başlar. Mont, ceket, pantolon fermuarı; normal işler aynı gün, acil işler 1–2 saatte hazırdır. WhatsApp: ${PHONE_DISPLAY}`],
   ['Elbise dikimi fiyatı?', `Elbise, abiye, takım ve çocuk kıyafeti dikiminde fiyat fotoğrafa ve istediğiniz modele göre belirlenir; fotoğraf gönderin. Gelinlik dikimi yapılmaz, yalnızca gelinlik ve abiye tadilatı yapılır. WhatsApp: ${PHONE_DISPLAY}`],
   ['Terzi çağır, adrese gelir mi?', `Evet! WhatsApp'tan randevu alın, terzimiz Hurma, Liman, Uncalı, Sarısu ve tüm Konyaaltı mahallelerine gelir. WhatsApp: ${PHONE_DISPLAY}`],
-  ['Is there an English-speaking tailor in Konyaaltı Antalya?', `Yes! Tailor Can in Konyaaltı offers English-speaking tailoring, alterations and hotel pickup. WhatsApp: ${PHONE_DISPLAY}`],
+  ['Is there an English-speaking tailor in Konyaaltı Antalya?', `Yes! Terzi Can in Konyaaltı offers English-speaking tailoring, alterations and hotel pickup. WhatsApp: ${PHONE_DISPLAY}`],
 ];
 
 // ─── JSON-LD ──────────────────────────────────────────────────────────────────
@@ -481,9 +481,9 @@ export default function KonyaaltiTerziPage() {
           </h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(240px,1fr))', gap: 12 }}>
             {[
-              { flag: '🇬🇧', lang: 'English', title: 'Professional Tailor in Konyaaltı', body: `Tailor Can offers English-speaking tailoring, alterations and hotel pickup. WhatsApp: ${PHONE_DISPLAY}`, wa: 'Hello, I need tailoring service in Konyaalti Antalya.' },
-              { flag: '🇷🇺', lang: 'Русский', title: 'Портной в Коньяалты Анталья', body: `Портной Кан — пошив и подгонка одежды. WhatsApp на вашем языке. WhatsApp: ${PHONE_DISPLAY}`, wa: 'Здравствуйте, мне нужен портной в Коньяалты Анталья.' },
-              { flag: '🇩🇪', lang: 'Deutsch', title: 'Schneider in Konyaalti Antalya', body: `Schneider Can bietet Maßschneiderei, Änderungsservice und Reparaturen. WhatsApp: ${PHONE_DISPLAY}`, wa: 'Hallo, ich brauche einen Schneider in Konyaalti Antalya.' },
+              { flag: '🇬🇧', lang: 'English', title: 'Professional Tailor in Konyaaltı', body: `Terzi Can offers English-speaking tailoring, alterations and hotel pickup. WhatsApp: ${PHONE_DISPLAY}`, wa: 'Hello, I need tailoring service in Konyaalti Antalya.' },
+              { flag: '🇷🇺', lang: 'Русский', title: 'Портной в Коньяалты Анталья', body: `Terzi Can — пошив и подгонка одежды. WhatsApp на вашем языке. WhatsApp: ${PHONE_DISPLAY}`, wa: 'Здравствуйте, мне нужен портной в Коньяалты Анталья.' },
+              { flag: '🇩🇪', lang: 'Deutsch', title: 'Schneider in Konyaalti Antalya', body: `Terzi Can bietet Maßschneiderei, Änderungsservice und Reparaturen. WhatsApp: ${PHONE_DISPLAY}`, wa: 'Hallo, ich brauche einen Schneider in Konyaalti Antalya.' },
             ].map(({ flag, lang, title, body, wa: waMsg }) => (
               <div key={lang} style={{ background: '#fff', border: `1px solid ${D.border}`, borderRadius: 12, padding: '1.3rem', borderLeft: `4px solid ${D.gold}` }}>
                 <div style={{ fontSize: '.65rem', letterSpacing: '.2em', textTransform: 'uppercase', color: D.gold, marginBottom: 6, fontWeight: 700 }}>{flag} {lang}</div>
@@ -519,7 +519,7 @@ export default function KonyaaltiTerziPage() {
         {/* ─── FOOTER ──────────────────────────────────────────────────────── */}
         <footer style={{ background: D.ink2, padding: '2rem 1.2rem', textAlign: 'center' }}>
           <div style={{ fontFamily: 'var(--font-unbounded,Georgia,serif)', fontSize: '.95rem', color: D.gold2, marginBottom: 6 }}>
-            Terzi Can · Tailor Can · Портной Кан · Schneider Can
+            Terzi Can
           </div>
           <p style={{ fontSize: '.7rem', color: 'rgba(255,255,255,.25)', margin: '0 0 .6rem' }}>
             © {new Date().getFullYear()} Terzi Can · {PHONE_DISPLAY} · Konyaaltı, Antalya

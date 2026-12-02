@@ -139,7 +139,7 @@ export default function HotelTailorAntalyaPage() {
                 <span style={{ color: '#D4B07A', fontStyle: 'italic' }}>We Come to Your Hotel</span>
               </h1>
               <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,.8)', lineHeight: 1.8, maxWidth: '600px', marginBottom: '1.5rem' }}>
-                <strong style={{ color: '#fff' }}>Tailor Can</strong> comes directly to your hotel room or lobby across <strong style={{ color: '#D4B07A' }}>Belek, Lara, Kemer, and Side</strong>. 
+                <strong style={{ color: '#fff' }}>Terzi Can</strong> comes directly to your hotel room or lobby across <strong style={{ color: '#D4B07A' }}>Belek, Lara, Kemer, and Side</strong>. 
                 Professional measurement, emergency dress alterations, suit repairs, and delivery back to your room. 
                 <span style={{ display: 'block', marginTop: '.5rem', color: '#D4B07A', fontSize: '.9rem' }}>💳 Payment in any currency — cash or card.</span>
               </p>

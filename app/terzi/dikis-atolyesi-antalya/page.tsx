@@ -21,12 +21,12 @@ const FAQ: [string, string][] = [
   ['Sweatshirt ve eşofman üretimi yapılıyor mu?', `Evet! Nakış ve baskı dahil. Adet projeye göre belirlenir, proje bazında teklif. WhatsApp: ${PHONE}`],
   ['E-ticaret için ürün üretimi yapılıyor mu?', `Evet! Trendyol, Amazon, Hepsiburada satıcıları için etiketli + paketlenmiş üretim. WhatsApp: ${PHONE}`],
   ['Teslimat süresi ne kadar?', 'Süre model ve adede göre belirlenir; numune onayından sonra proje planı birlikte yapılır.'],
-  ['Do you offer garment manufacturing in Antalya in English?', `Yes! Tailor Can sewing workshop offers production for international brands. Quantity and price are agreed per project. WhatsApp: ${PHONE}`],
+  ['Do you offer garment manufacturing in Antalya in English?', `Yes! Terzi Can sewing workshop offers production for international brands. Quantity and price are agreed per project. WhatsApp: ${PHONE}`],
   ['Dikiş atölyesi Antalya fiyatı ne kadar 2026?', `Kalıp çıkarma, numune ve fason üretim fiyatları proje bazlıdır. Adet, model ve kumaşa göre teklif verilir. WhatsApp: ${PHONE}`],
   ['Marka için kıyafet üretimi Antalya yapılıyor mu?', `Evet! Markalar, butikler ve e-ticaret firmaları için kalıp + numune + seri üretim paketi. WhatsApp: ${PHONE}`],
   ['Sweatshirt ve eşofman üretimi Antalya?', `Evet! Sweatshirt, eşofman, hırka, polo yaka üretimi + nakış/baskı. WhatsApp: ${PHONE}`],
   ['E-ticaret için kıyafet üretimi yapılıyor mu?', `Evet! Trendyol, Amazon, Hepsiburada satıcıları için etiketli + paketlenmiş üretim yapıyoruz. WhatsApp: ${PHONE}`],
-  ['Sewing workshop Antalya — minimum order?', `Tailor Can sewing workshop in Antalya quotes each project separately; there is no minimum order quantity, from a single sample to serial production. WhatsApp: ${PHONE}`],
+  ['Sewing workshop Antalya — minimum order?', `Terzi Can sewing workshop in Antalya quotes each project separately; there is no minimum order quantity, from a single sample to serial production. WhatsApp: ${PHONE}`],
 ];
 
 const jsonLd = {

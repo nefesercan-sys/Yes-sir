@@ -36,7 +36,7 @@ const FAQ: [string, string][] = [
               ['Belek otellerine terzi servisi var mı?', `Evet! Regnum, Rixos, Kaya Palazzo, Gloria, Delphin, Calista, Maxx Royal, Cornelia dahil tüm Belek otellerine terzi servisimizle geliyoruz. ${HOTEL_NOTE.tr} WhatsApp: ${PHONE}`],
               ['Lara otellerinde terzi hizmeti var mı?', `Evet! Titanic Mardan, Delphin Diva, Fame Residence, Akra, Lara Barut Collection dahil tüm Lara otellerine terzi servisi. WhatsApp: ${PHONE}`],
               ['Kaç saatte terzi geliyor?', 'WhatsApp\'tan yazdıktan sonra randevu saati birlikte belirlenir. Terzinin gelişi o günkü yoğunluğa göre değişir; net saat mesajda yazılır.'],
-              ['Do you come to hotels in Antalya?', `Yes! Tailor Can serves hotels in Belek, Lara, Kemer and Side — Belek, Lara, Kemer. English-speaking tailor service. WhatsApp: ${PHONE}`],
+              ['Do you come to hotels in Antalya?', `Yes! Terzi Can serves hotels in Belek, Lara, Kemer and Side — Belek, Lara, Kemer. English-speaking tailor service. WhatsApp: ${PHONE}`],
             ];
 
 const jsonLd = {
@@ -319,7 +319,7 @@ export default function EveGelenTerziPage() {
               For Tourists — Hotel Tailor Service Antalya
             </h2>
             <p style={{ color: 'rgba(255,255,255,.7)', fontSize: '.9rem', lineHeight: 1.8, marginBottom: '1.5rem' }}>
-              Visiting Antalya for a gala dinner, business meeting or wedding? Tailor Can's mobile tailor service
+              Visiting Antalya for a gala dinner, business meeting or wedding? Terzi Can's mobile tailor service
               delivers <strong style={{ color: '#fff' }}>alterations</strong> directly to your hotel room, with timing confirmed on WhatsApp.
               Message us on <strong style={{ color: '#D4B07A' }}>WhatsApp in your own language</strong>.
             </p>
@@ -348,7 +348,7 @@ export default function EveGelenTerziPage() {
                 Выездной портной Анталья — Обслуживание в отеле
               </h3>
               <p style={{ color: 'rgba(255,255,255,.65)', fontSize: '.85rem', lineHeight: 1.8, marginBottom: '1rem' }}>
-                Портной Кан приедет в ваш отель в Белеке, Ларе, Кемере или Аланье.
+                Terzi Can приедет в ваш отель в Белеке, Ларе, Кемере или Аланье.
                 Снимем мерки, сделаем работу в ателье и доставим обратно: обычно в тот же день, срочно — за 1–2 часа.
                 WhatsApp на вашем языке.
               </p>
