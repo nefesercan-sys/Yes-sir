@@ -143,6 +143,8 @@ const DISTRICTS = [
   {name:'Göynük', time:'Hotelabholung', desc:'Hotels in Göynük', slug:'goynuk', href:'/de/schneider-service-hotel-antalya/goynuk'},
   {name:'Beldibi', time:'Hotelabholung', desc:'Hotels in Beldibi', slug:'beldibi', href:'/de/schneider-antalya/beldibi'},
   {name:'Serik / Döşemealtı', time:'Hotelabholung', desc:'Serik Zentrum und umliegende Dörfer', slug:'serik', href:'/de/schneider-antalya/serik'},
+  {name:'Hurma', time:'Abholung', desc:'Hurma, Konyaaltı: im Viertel der Werkstatt von Terzi Can', slug:'hurma', href:'/de/schneider-antalya/hurma'},
+  {name:'Liman', time:'Abholung', desc:'Liman, Konyaaltı: Wohnungen und Hotels', slug:'liman', href:'/de/schneider-antalya/liman'},
 ];
 
 export default function SchneiderServiceHotelAntalyaPage() {
@@ -361,6 +363,8 @@ export default function SchneiderServiceHotelAntalyaPage() {
                 ['Русский — Выездной портной', '/ru/vyezdnoy-portnoy-antalya'],
                 ['Türkçe — Eve Gelen Terzi', '/terzi/eve-gelen-terzi-antalya'],
                 ['Schneider in Kemer', '/de/schneider-service-hotel-antalya/kemer'],
+                ['Schneider in Hurma', '/de/schneider-antalya/hurma'],
+                ['Schneider in Liman', '/de/schneider-antalya/liman'],
                 ['Schneider in Muratpaşa', '/de/schneider-service-hotel-antalya/muratpasa'],
                 ['Schneider in Lara', '/de/schneider-service-hotel-antalya/lara'],
                 ['Schneider in Güzeloba', '/de/schneider-service-hotel-antalya/guzeloba'],

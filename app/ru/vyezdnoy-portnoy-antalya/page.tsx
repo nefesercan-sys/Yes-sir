@@ -143,6 +143,8 @@ const DISTRICTS = [
   {name:'Гёйнюк', time:'Забор из отеля', desc:'Отели Гёйнюка', slug:'goynuk', href:'/ru/vyezdnoy-portnoy-antalya/goynuk'},
   {name:'Бельдиби', time:'Забор из отеля', desc:'Отели Бельдиби', slug:'beldibi', href:'/ru/portnoy-antalya/beldibi'},
   {name:'Серик / Дёшемеалты', time:'Забор из отеля', desc:'Центр Серика и окрестные деревни', slug:'serik', href:'/ru/portnoy-antalya/serik'},
+  {name:'Хурма', time:'Забор вещей', desc:'Хурма, Коньяалты: район мастерской Terzi Can', slug:'hurma', href:'/ru/portnoy-antalya/hurma'},
+  {name:'Лиман', time:'Забор вещей', desc:'Лиман, Коньяалты: квартиры и отели', slug:'liman', href:'/ru/portnoy-antalya/liman'},
 ];
 
 export default function VyezdnoyPortnoyAntalyaPage() {
@@ -361,6 +363,8 @@ export default function VyezdnoyPortnoyAntalyaPage() {
                 ['Deutsch — Schneider Service', '/de/schneider-service-hotel-antalya'],
                 ['Türkçe — Eve Gelen Terzi', '/terzi/eve-gelen-terzi-antalya'],
                 ['Портной: Кемер', '/ru/vyezdnoy-portnoy-antalya/kemer'],
+                ['Портной: Хурма', '/ru/portnoy-antalya/hurma'],
+                ['Портной: Лиман', '/ru/portnoy-antalya/liman'],
                 ['Портной: Муратпаша', '/ru/vyezdnoy-portnoy-antalya/muratpasa'],
                 ['Портной: Лара', '/ru/vyezdnoy-portnoy-antalya/lara'],
                 ['Портной: Гюзельоба', '/ru/vyezdnoy-portnoy-antalya/guzeloba'],

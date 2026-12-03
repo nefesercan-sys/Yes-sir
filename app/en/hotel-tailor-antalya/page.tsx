@@ -102,6 +102,8 @@ const DISTRICTS = [
   {name:'Göynük', time:'Hotel pick-up', desc:'Hotels in Göynük', slug:'goynuk', href:'/en/hotel-tailor-antalya/goynuk'},
   {name:'Beldibi', time:'Hotel pick-up', desc:'Hotels in Beldibi', slug:'beldibi', href:'/en/tailor-antalya/beldibi'},
   {name:'Serik / Döşemealtı', time:'Hotel pick-up', desc:'Serik center and surrounding villages', slug:'serik', href:'/en/tailor-antalya/serik'},
+  {name:'Hurma', time:'Home & hotel pick-up', desc:'Hurma, Konyaaltı: the Terzi Can workshop neighbourhood', slug:'hurma', href:'/en/tailor-antalya/hurma'},
+  {name:'Liman', time:'Home & hotel pick-up', desc:'Liman, Konyaaltı: homes, apartments and hotels', slug:'liman', href:'/en/tailor-antalya/liman'},
 ];
 
 export default function HotelTailorAntalyaPage() {
@@ -357,6 +359,8 @@ export default function HotelTailorAntalyaPage() {
                 ['Deutsch — Schneider Service', '/de/schneider-service-hotel-antalya'],
                 ['Türkçe — Eve Gelen Terzi', '/terzi/eve-gelen-terzi-antalya'],
                 ['Kemer Hotel Tailor', '/en/hotel-tailor-antalya/kemer'],
+                ['Tailor in Hurma', '/en/tailor-antalya/hurma'],
+                ['Tailor in Liman', '/en/tailor-antalya/liman'],
                 ['Muratpaşa Hotel Tailor', '/en/hotel-tailor-antalya/muratpasa'],
                 ['Lara Hotel Tailor', '/en/hotel-tailor-antalya/lara'],
                 ['Güzeloba Hotel Tailor', '/en/hotel-tailor-antalya/guzeloba'],

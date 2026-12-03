@@ -28,7 +28,7 @@ export const BUSINESS_ID = `${SITE_URL}/terzi#business`;
 export const waUrl = (text?: string) => `https://wa.me/${WA_NUMBER}${text ? `?text=${encodeURIComponent(text)}` : ''}`;
 
 /** Hizmet verilen bölgeler (schema.org areaServed ve metinler için tek liste). */
-export const AREA_SERVED = ['Konyaaltı', 'Kemer', 'Muratpaşa', 'Lara', 'Güzeloba', 'Kundu', 'Belek', 'Side', 'Manavgat', 'Göynük', 'Beldibi', 'Kepez', 'Aksu', 'Döşemealtı', 'Serik', 'Antalya'] as const;
+export const AREA_SERVED = ['Konyaaltı', 'Kemer', 'Hurma', 'Liman', 'Muratpaşa', 'Lara', 'Güzeloba', 'Kundu', 'Belek', 'Side', 'Manavgat', 'Göynük', 'Beldibi', 'Kepez', 'Aksu', 'Döşemealtı', 'Serik', 'Antalya'] as const;
 
 export const BUSINESS = {
   id: BUSINESS_ID,
