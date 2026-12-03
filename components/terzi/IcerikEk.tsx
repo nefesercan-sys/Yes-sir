@@ -11,20 +11,31 @@ const DATA = {
     ],
     h2: 'Если вы отдыхаете в отеле',
     p: 'Пришлите в WhatsApp фото платья, место, которое нужно исправить, и название отеля. Мы назовём цену, заберём вещь в отеле и вернём после работы. Ежедневно 08:00–23:00. Если результат не понравится, переделаем бесплатно. Пошивом свадебных платьев мы не занимаемся, но выполняем их подгонку.',
-    imgs: [['keten-elbise-manken', 760, 1018, 'Льняное платье на манекене'], ['dikis-makinesinde-keten', 1264, 848, 'Работа со льном на швейной машине'], ['kiyafet-kilifi-mezura', 1264, 848, 'Чехол для одежды и сантиметровая лента']],
+    imgs: [['antalya-terzi-can-atele-poshiv-i-remont-odezhdy', 1024, 1024, 'Terzi Can, Портной Цан: пошив и ремонт одежды в Анталии'], ['antalya-terzi-can-keten-elbise-dikimi-tadilati', 760, 1018, 'Ателье в Анталии: ремонт и подгонка льняного платья'], ['antalya-terzi-dikim-tamir-tadilat-dikis-makinesi', 1264, 848, 'Пошив и ремонт одежды на швейной машине, Анталия'], ['antalya-otele-gelen-terzi-kiyafet-teslim', 1264, 848, 'Портной в отель в Анталии: забор и доставка одежды']],
   },
   'tr-fermuar': {
     lang: 'tr', label: 'Örnek görsel',
     h: 'Fermuar arızasına göre ne yapılır?',
     items: [
-      ['Fermuar kapanıyor ama arkadan açılıyor', 'Çoğunlukla sürgü gevşemiş ya da aşınmıştır. Dişler sağlamsa sürgü değişimi yeterli olabilir.'],
+      ['Fermuar kapanıyor ama arkadan açılıyor', 'Çoğunlukla sürgü gevşemiş ya da aşınmıştır. Fotoğrafını ve mümkünse kısa videosunu gönderin.'],
       ['Diş kopmuş veya eksik', 'Bu durumda genellikle fermuarın tamamı değiştirilir.'],
       ['Kumaş sürgüye sıkışmış', 'Zorlayıp çekmeyin; kumaş yırtılabilir. Fotoğrafını gönderin.'],
       ['Mont ve kaban fermuarı', 'Fermuarın boyu ve tipi fiyatı etkiler. Montun tamamını ve fermuarı yakından gösteren iki fotoğraf gönderin.'],
     ],
     h2: 'Fotoğraf gönderirken',
     p: 'Kıyafetin tamamını, bozuk yeri yakından ve sürgünün üzerindeki numarayı (varsa) çekin. Fiyatı WhatsApp üzerinden netleştiririz. Konyaaltı ve otel bölgelerinde alım-teslim yapılır; her gün 08:00–23:00.',
-    imgs: [['mont-takim-atolye', 1264, 848, 'Atölyede mankende kaban ve takım'], ['dikis-makinesinde-keten', 1264, 848, 'Dikiş makinesinde kumaş işleme']],
+    imgs: [['antalya-terzi-mont-kaban-takim-elbise-tadilati', 1264, 848, 'Antalya terzi: mont, kaban ve takım elbise tadilatı'], ['antalya-terzi-dikim-tamir-tadilat-dikis-makinesi', 1264, 848, 'Antalya terzi dikim, tamir ve tadilat']],
+  },
+  'tr-paca': {
+    lang: 'tr', label: 'Örnek görsel',
+    h: 'Paça kısaltmada ölçü nasıl alınır?',
+    items: [
+      ['Ayakkabınızla deneyin', 'Pantolonu en çok giyeceğiniz ayakkabıyla deneyin; paça boyu ayakkabıya göre değişir.'],
+      ['Fotoğraf gönderin', 'Pantolonun tamamını ve paçayı yakından gösteren fotoğrafı WhatsApp\'tan gönderin; fiyatı netleştirelim.'],
+    ],
+    h2: 'Alım-teslim',
+    p: 'Konyaaltı ve otel bölgelerinde alım-teslim yapılır; her gün 08:00–23:00.',
+    imgs: [['antalya-terzi-pantolon-paca-kisaltma', 1264, 848, 'Antalya terzi: pantolon paça kısaltma ölçüsü']],
   },
 } as const;
 
@@ -45,7 +56,7 @@ export default function IcerikEk({ id }: { id: keyof typeof DATA }) {
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(240px,1fr))', gap: '1rem' }}>
           {d.imgs.map(([n, w, h, alt]) => (
             <figure key={n} style={{ margin: 0 }}>
-              <img src={`/images/icerik/${n}.webp`} width={w} height={h} loading="lazy" alt={`${alt} (${d.label.toLowerCase()})`} style={{ width: '100%', height: 'auto', aspectRatio: '3 / 2', objectFit: 'cover', borderRadius: 8, display: 'block' }} />
+              <img src={`/images/icerik/${n}.webp`} width={w} height={h} loading="lazy" alt={`${alt} (${d.label.toLowerCase()})`} style={{ width: '100%', height: 'auto', borderRadius: 8, display: 'block' }} />
               <figcaption style={{ fontSize: '.8rem', color: '#6B5F53' }}>{alt}. {d.label}.</figcaption>
             </figure>
           ))}

@@ -1,3 +1,4 @@
+import IcerikEk from '@/components/terzi/IcerikEk';
 import KargoKisaNot from '@/components/terzi/KargoKisaNot';
 import { OG_IMAGES, OG_IMAGE_URL } from '@/lib/business';
 import type { Metadata } from 'next';
@@ -367,6 +368,7 @@ export default function PacaKisaltmaPage() {
           </div>
         </section>
       <KargoKisaNot lang="tr" job="Paça kısaltma" />
+      <IcerikEk id="tr-paca" />
       <ReviewsBlock lang="tr" schema />
     </main>
     </>
