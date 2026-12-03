@@ -1,4 +1,5 @@
 // swaphubs.com — Otel bölgesi derinlik sayfası (ES/FR/PL/UK/NL/AR). Veri: lib/intl-zones.ts. Sunucu bileşeni, stil inline.
+import YakinTerziBlok from '@/components/terzi/YakinTerziBlok';
 import QuickActionBanner from '@/components/QuickActionBanner';
 import { lastMod } from '@/lib/lastmod';
 import { ZONE_H1, zoneH1Index } from '@/lib/zone-h1';
@@ -134,6 +135,7 @@ export default function ZoneLanding({ lang, zone }: { lang: ILang; zone: ZoneSlu
           </p>
         </section>
       </article>
+      <YakinTerziBlok lang={lang} />
       <ReviewsBlock lang={lang} schema />
       <QuickActionBanner lang={lang} />
     </main>

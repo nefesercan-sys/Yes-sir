@@ -1,3 +1,4 @@
+import YakinTerziBlok from '@/components/terzi/YakinTerziBlok';
 import type { Metadata } from 'next';
 import { lastMod } from '@/lib/lastmod';
 import OrnekGorselSeridi from '@/components/terzi/OrnekGorselSeridi';
@@ -231,6 +232,7 @@ export default function SchneiderServiceHotelAntalyaPage() {
           </div>
         </section>
 
+        <YakinTerziBlok lang="de" variant="hedef" />
         <section style={{ background: '#F2EDE4', padding: '4rem 1.5rem' }}>
           <div style={{ maxWidth: '1000px', margin: '0 auto' }}>
             <h2 style={{ fontFamily: 'Georgia,serif', fontSize: '1.9rem', color: '#1C1814', marginBottom: '.5rem' }}>
