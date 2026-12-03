@@ -49,7 +49,7 @@ const jsonLd = {
       // aynı resmi ad + alternateName kullanılıyor — NAP tutarlılığı için kritik
       name: 'TERZİ Can - Antalya Tailor Service',
       alternateName: ['Terzi Can', 'Terzi Can Konyaaltı', 'Tailor Can Antalya', 'Портной Кан Анталья', 'Schneider Can Antalya', 'Konyaaltı Terzi'],
-      description: "Antalya Konyaaltı'nda profesyonel terzi, dikiş atölyesi. Hurma, Liman, Uncalı, Gürsu, Sarısu, Çakırlar, Meltem, Göbi, Öğretmenevleri başta olmak üzere Konyaaltı ve çevresi'ya adrese servis. Kıyafet dikimi, paça kısaltma, fermuar değişimi.",
+      description: "Antalya Konyaaltı'nda profesyonel terzi, dikiş atölyesi. Hurma, Liman, Uncalı, Gürsu, Sarısu, Çakırlar, Meltem, Göbi, Öğretmenevleri başta olmak üzere Konyaaltı ve çevresine adrese servis. Kıyafet dikimi, paça kısaltma, fermuar değişimi.",
       url: TERZI_URL,
       telephone: PHONE_E,
       priceRange: '₺₺',

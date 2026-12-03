@@ -2,6 +2,8 @@ import Link from "next/link";
 import QuickActionBanner from "@/components/QuickActionBanner";
 import { AREA_SERVED, PHONE_E164, PHONE_DISPLAY, waUrl } from "@/lib/business";
 import { ONLINE_ALL, ONLINE_PATH } from "@/lib/intl-online";
+import { HOTEL_BASE } from "@/lib/seo-data";
+import { zoneUrl } from "@/lib/intl-zones";
 import { OZEL_ALL, OZEL_PATH, OZEL_META } from "@/lib/ozel-dikim";
 import { GOOGLE_REVIEWS, GOOGLE_PROFILE_URL, reviewStats } from "@/lib/reviews";
 
@@ -240,7 +242,7 @@ export default function TerziVitrin() {
           <nav className="tv-langs" aria-label="Languages / Diller">
             <ul>
               {ONLINE_ALL.filter((l) => l !== "tr").map((l) => (
-                <li key={l}><a href={ONLINE_PATH[l]} hrefLang={OZEL_META[l].hreflang} lang={OZEL_META[l].hreflang}>{OZEL_META[l].name}</a></li>
+                <li key={l}><a href={l === "en" || l === "de" || l === "ru" ? HOTEL_BASE[l] : zoneUrl(l as Exclude<typeof l, "tr" | "en" | "de" | "ru">, "antalya")} hrefLang={OZEL_META[l].hreflang} lang={OZEL_META[l].hreflang}>{OZEL_META[l].name}</a></li>
               ))}
             </ul>
           </nav>

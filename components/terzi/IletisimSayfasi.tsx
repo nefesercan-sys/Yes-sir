@@ -123,7 +123,7 @@ const T = {
       ['How do I find out the price in advance?', 'Send a photo of the garment on WhatsApp. We give the exact price and time from the photo.'],
       ['Do you collect from my hotel or home?', 'Yes. We offer pick-up and delivery to homes and hotels in the areas we serve; details are confirmed on WhatsApp.'],
       ['Where exactly is the workshop?', 'Hurma Mahallesi, Konyaaltı. Use the "Open in Maps" button for directions.'],
-      ['Do you serve foreign visitors?', 'Yes. Besides Turkish message us on WhatsApp in your language.'],
+      ['Do you serve foreign visitors?', 'Yes. Besides Turkish, you can message us on WhatsApp in your own language.'],
     ] as [string, string][],
     moreH: 'Also see',
     more: { prices: 'Services and prices', services: 'All services', hotel: 'Tailor to your hotel', home: 'Terzi Can home' },
