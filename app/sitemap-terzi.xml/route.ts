@@ -12,7 +12,7 @@ import { KONU_IDS, konuUrl, konuLanguages, sixAlt } from '@/lib/intl-konu'
 import { HZ_IDS, hzUrl, hzLanguages, hzSixForService } from '@/lib/intl-hz'
 import { PROMO_ALL } from '@/lib/intl-promo'
 import { OZEL_ALL, OZEL_PATH, ozelLanguages } from '@/lib/ozel-dikim'
-import { DISTRICTS, SERVICES, LANGS, SERVICE_BASE, districtUrl, serviceUrl, isIndexable, type Lang } from '@/lib/seo-data'
+import { DISTRICTS, SERVICES, LANGS, SERVICE_BASE, districtUrl, serviceUrl, isIndexable, isFocus, type Lang } from '@/lib/seo-data'
 import { crossCanonical, thTrDistrictUrl } from '@/lib/cross-canonical'
 
 export const revalidate = 86400
@@ -145,7 +145,7 @@ export async function GET() {
       // Kümede yer almayan sayfaya (ör. swaphubs'a özgü /terzi/konyaalti/hurma) bu küme verilmez
       return LANGS.filter((l) => isIndexable(l, d.slug)).map((l) => {
         const url = `${BASE_URL}${districtUrl(l, d)}`
-        return { url, priority: '0.76', freq: 'monthly', ...(Object.values(alt).includes(url) ? { alt } : {}) }
+        return { url, priority: isFocus(d.slug) ? '0.85' : '0.55', freq: 'monthly', ...(Object.values(alt).includes(url) ? { alt } : {}) }
       })
     }),
     // 📞 İletişim sayfası (TR; EN/RU/DE karşılıkları terzihizmeti.com.tr'de)
