@@ -131,14 +131,24 @@ export const metadata: Metadata = {
 };
 
 const DISTRICTS = [
-  {name:'Belek', time:'Hotelabholung', desc:'Alle Hotels in Belek — Rixos, Regnum, Kaya Palazzo, Gloria, Delphin, Calista, Cornelia, Maxx Royal', slug:'belek'},
-  {name:'Lara', time:'Hotelabholung', desc:'Alle Hotels in Lara — Delphin Diva, Titanic Mardan, Fame Residence, Akra, Lara Barut Collection', slug:'lara'},
-  {name:'Güzeloba', time:'Hotelabholung', desc:'Sherwood, Delphin Imperial, Adalya Elite und weitere Strandhotels in Güzeloba', slug:'guzeloba'},
-  {name:'Kemer', time:'Hotelabholung', desc:'Alle Hotels in Kemer — Maxx Royal Kemer, Club Med Palmiye, Rixos Sungate, Sentido Perissia', slug:'kemer'},
-  {name:'Muratpaşa / Liman', time:'Hotelabholung', desc:'Stadtzentrum, Kaleiçi, Şirinyalı, Fener'},
-  {name:'Konyaaltı', time:'Werkstattgebiet', desc:'Werkstatt von Terzi Can — Hurma, Uncalı, Arapsuyu, Sarısu'},
-  {name:'Side', time:'Hotelabholung', desc:'Hotels in Side, Sorgun, Kumköy, Evrenseki', slug:'side'},
-  {name:'Serik / Döşemealtı', time:'Hotelabholung', desc:'Serik Zentrum und umliegende Dörfer'},
+  {name:'Konyaaltı', time:'Werkstattgebiet', desc:'Werkstattgebiet von Terzi Can: Hurma, Liman, Uluç, Uncalı, Gürsu, Öğretmenevleri, Arapsuyu', slug:'konyaalti', href:'/de/schneider-antalya/konyaalti'},
+  {name:'Kemer', time:'Hotelabholung', desc:'Alle Hotels in Kemer — Maxx Royal Kemer, Club Med Palmiye, Rixos Sungate, Sentido Perissia', slug:'kemer', href:'/de/schneider-service-hotel-antalya/kemer'},
+  {name:'Muratpaşa', time:'Hotelabholung', desc:'Stadtzentrum, Kaleiçi, Meltem, Şirinyalı, Fener', slug:'muratpasa', href:'/de/schneider-service-hotel-antalya/muratpasa'},
+  {name:'Lara', time:'Hotelabholung', desc:'Alle Hotels in Lara — Delphin Diva, Titanic Mardan, Fame Residence, Akra, Lara Barut Collection', slug:'lara', href:'/de/schneider-service-hotel-antalya/lara'},
+  {name:'Güzeloba', time:'Hotelabholung', desc:'Sherwood, Delphin Imperial, Adalya Elite und weitere Strandhotels in Güzeloba', slug:'guzeloba', href:'/de/schneider-service-hotel-antalya/guzeloba'},
+  {name:'Kundu', time:'Hotelabholung', desc:'Hotels in Kundu', slug:'kundu', href:'/de/schneider-service-hotel-antalya/kundu'},
+  {name:'Belek', time:'Hotelabholung', desc:'Alle Hotels in Belek — Rixos, Regnum, Kaya Palazzo, Gloria, Delphin, Calista, Cornelia, Maxx Royal', slug:'belek', href:'/de/schneider-service-hotel-antalya/belek'},
+  {name:'Side', time:'Hotelabholung', desc:'Hotels in Side, Sorgun, Kumköy, Evrenseki', slug:'side', href:'/de/schneider-service-hotel-antalya/side'},
+  {name:'Manavgat', time:'Hotelabholung', desc:'Manavgat und seine Ferienorte', slug:'manavgat', href:'/de/schneider-antalya/manavgat'},
+  {name:'Göynük', time:'Hotelabholung', desc:'Hotels in Göynük', slug:'goynuk', href:'/de/schneider-service-hotel-antalya/goynuk'},
+  {name:'Beldibi', time:'Hotelabholung', desc:'Hotels in Beldibi', slug:'beldibi', href:'/de/schneider-antalya/beldibi'},
+  {name:'Serik / Döşemealtı', time:'Hotelabholung', desc:'Serik Zentrum und umliegende Dörfer', slug:'serik', href:'/de/schneider-antalya/serik'},
+  {name:'Hurma', time:'Abholung', desc:'Hurma, Konyaaltı: im Viertel der Werkstatt von Terzi Can', slug:'hurma', href:'/de/schneider-antalya/hurma'},
+  {name:'Liman', time:'Abholung', desc:'Liman, Konyaaltı: Wohnungen und Hotels', slug:'liman', href:'/de/schneider-antalya/liman'},
+  {name:'Sarısu', time:'Abholung', desc:'Sarısu, Konyaaltı: Wohnungen und Hotels', slug:'sarisu', href:'/de/schneider-antalya/sarisu'},
+  {name:'Altınkum', time:'Abholung', desc:'Altınkum, Konyaaltı: Wohnungen und Hotels', slug:'altinkum', href:'/de/schneider-antalya/altinkum'},
+  {name:'Siteler', time:'Abholung', desc:'Siteler, Konyaaltı: Wohnungen und Hotels', slug:'siteler', href:'/de/schneider-antalya/siteler'},
+  {name:'Toros', time:'Abholung', desc:'Toros, Konyaaltı: Wohnungen und Hotels', slug:'toros', href:'/de/schneider-antalya/toros'},
 ];
 
 export default function SchneiderServiceHotelAntalyaPage() {
@@ -228,18 +238,16 @@ export default function SchneiderServiceHotelAntalyaPage() {
             </h2>
             <p style={{ color: '#6B5F53', fontSize: '.88rem', marginBottom: '2.5rem' }}>Von unserer Werkstatt in Konyaaltı in jeden Bezirk von Antalya</p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(280px,1fr))', gap: '1rem' }}>
-              {byPriority(DISTRICTS).map(({name, time, desc, slug}) => {
-                const CardTag: any = slug ? Link : 'div';
-                const cardProps = slug ? { href: `/de/schneider-service-hotel-antalya/${slug}` } : {};
+              {byPriority(DISTRICTS).map(({name, time, desc, href}) => {
                 return (
-                  <CardTag key={name} {...cardProps} style={{ background: '#fff', border: '1px solid rgba(184,151,90,.15)', borderRadius: '2px', padding: '1.4rem', borderLeft: '3px solid #B8975A', textDecoration: 'none', color: 'inherit', display: 'block' }}>
+                  <Link key={name} href={href} style={{ background: '#fff', border: '1px solid rgba(184,151,90,.15)', borderRadius: '2px', padding: '1.4rem', borderLeft: '3px solid #B8975A', textDecoration: 'none', color: 'inherit', display: 'block' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '.5rem' }}>
                       <strong style={{ fontFamily: 'Georgia,serif', fontSize: '1.1rem', color: '#1C1814' }}>📍 {name}</strong>
                       <span style={{ fontSize: '.7rem', color: '#B8975A', fontWeight: 600, letterSpacing: '.08em' }}>{time}</span>
                     </div>
                     <p style={{ fontSize: '.78rem', color: '#6B5F53', lineHeight: 1.6 }}>{desc}</p>
-                    {slug && <p style={{ fontSize: '.72rem', color: '#B8975A', fontWeight: 600, marginTop: '.5rem' }}>Hotelliste {name} ansehen →</p>}
-                  </CardTag>
+                    <p style={{ fontSize: '.72rem', color: '#B8975A', fontWeight: 600, marginTop: '.5rem' }}>{name} ansehen →</p>
+                  </Link>
                 );
               })}
             </div>
@@ -358,11 +366,20 @@ export default function SchneiderServiceHotelAntalyaPage() {
                 ['English — Mobile Tailor', '/en/hotel-tailor-antalya'],
                 ['Русский — Выездной портной', '/ru/vyezdnoy-portnoy-antalya'],
                 ['Türkçe — Eve Gelen Terzi', '/terzi/eve-gelen-terzi-antalya'],
-                ['Schneider in Belek', '/de/schneider-service-hotel-antalya/belek'],
+                ['Schneider in Kemer', '/de/schneider-service-hotel-antalya/kemer'],
+                ['Schneider in Hurma', '/de/schneider-antalya/hurma'],
+                ['Schneider in Liman', '/de/schneider-antalya/liman'],
+                ['Schneider in Sarısu', '/de/schneider-antalya/sarisu'],
+                ['Schneider in Altınkum', '/de/schneider-antalya/altinkum'],
+                ['Schneider in Siteler', '/de/schneider-antalya/siteler'],
+                ['Schneider in Toros', '/de/schneider-antalya/toros'],
+                ['Schneider in Muratpaşa', '/de/schneider-service-hotel-antalya/muratpasa'],
                 ['Schneider in Lara', '/de/schneider-service-hotel-antalya/lara'],
                 ['Schneider in Güzeloba', '/de/schneider-service-hotel-antalya/guzeloba'],
-                ['Schneider in Kemer', '/de/schneider-service-hotel-antalya/kemer'],
+                ['Schneider in Kundu', '/de/schneider-service-hotel-antalya/kundu'],
+                ['Schneider in Belek', '/de/schneider-service-hotel-antalya/belek'],
                 ['Schneider in Side', '/de/schneider-service-hotel-antalya/side'],
+                ['Schneider in Göynük', '/de/schneider-service-hotel-antalya/goynuk'],
                 ['← Alle Leistungen', '/terzi'],
               ].map(([label, href]) => (
                 <Link key={label} href={href}

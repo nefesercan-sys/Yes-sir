@@ -58,12 +58,12 @@ const OTHER_LANG_HUBS: MapLink[] = [
 ];
 
 // ── Turistik bölgeler (en / de / ru alt sayfaları) ─────────────────────────
-const REGIONS = ['belek', 'lara', 'guzeloba', 'side', 'kemer'] as const; // lib/otel-bolgeleri.ts ile aynı olmalı (Kundu sayfası yok)
+const REGIONS = ['kemer', 'muratpasa', 'lara', 'guzeloba', 'kundu', 'belek', 'side', 'goynuk'] as const; // lib/otel-bolgeleri.ts ile aynı olmalı
 const REGION_NAME: Record<CoreLang, Record<string, string>> = {
-  tr: { belek: 'Belek', lara: 'Lara', guzeloba: 'Güzeloba', side: 'Side', kemer: 'Kemer' },
-  en: { belek: 'Belek', lara: 'Lara', guzeloba: 'Güzeloba', side: 'Side', kemer: 'Kemer' },
-  de: { belek: 'Belek', lara: 'Lara', guzeloba: 'Güzeloba', side: 'Side', kemer: 'Kemer' },
-  ru: { belek: 'Белек', lara: 'Лара', guzeloba: 'Гюзельоба', side: 'Сиде', kemer: 'Кемер' },
+  tr: { belek: 'Belek', lara: 'Lara', guzeloba: 'Güzeloba', side: 'Side', kemer: 'Kemer', kundu: 'Kundu', muratpasa: 'Muratpaşa', goynuk: 'Göynük' },
+  en: { belek: 'Belek', lara: 'Lara', guzeloba: 'Güzeloba', side: 'Side', kemer: 'Kemer', kundu: 'Kundu', muratpasa: 'Muratpaşa', goynuk: 'Göynük' },
+  de: { belek: 'Belek', lara: 'Lara', guzeloba: 'Güzeloba', side: 'Side', kemer: 'Kemer', kundu: 'Kundu', muratpasa: 'Muratpaşa', goynuk: 'Göynük' },
+  ru: { belek: 'Белек', lara: 'Лара', guzeloba: 'Гюзельоба', side: 'Сиде', kemer: 'Кемер', kundu: 'Кунду', muratpasa: 'Муратпаша', goynuk: 'Гёйнюк' },
 };
 
 const EN_BASE = '/en/hotel-tailor-antalya';
@@ -77,7 +77,7 @@ const RU_BASE = '/ru/vyezdnoy-portnoy-antalya';
 type ExtraLang = 'es' | 'fr' | 'pl' | 'uk' | 'nl' | 'ar';
 const EXTRA_LANGS: ExtraLang[] = ['es', 'fr', 'pl', 'uk', 'nl', 'ar'];
 const isExtra = (l: Lang): l is ExtraLang => (EXTRA_LANGS as string[]).includes(l);
-const EXTRA_ZONES = ['antalya', 'belek', 'lara', 'guzeloba', 'side', 'kemer', 'konyaalti', 'kundu', 'muratpasa', 'goynuk'] as const;
+const EXTRA_ZONES = ['antalya', 'konyaalti', 'kemer', 'muratpasa', 'lara', 'guzeloba', 'kundu', 'belek', 'side', 'goynuk'] as const;
 const LATIN_ZONES: Record<string, string> = { antalya: 'Antalya', belek: 'Belek', lara: 'Lara', guzeloba: 'Güzeloba', side: 'Side', kemer: 'Kemer', konyaalti: 'Konyaaltı', kundu: 'Kundu', muratpasa: 'Muratpaşa', goynuk: 'Göynük' };
 const EXTRA: Record<ExtraLang, {
   heading: string; sTitle: string; zTitle: string; zonePrefix: string;
