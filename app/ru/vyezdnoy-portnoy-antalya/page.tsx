@@ -145,6 +145,10 @@ const DISTRICTS = [
   {name:'Серик / Дёшемеалты', time:'Забор из отеля', desc:'Центр Серика и окрестные деревни', slug:'serik', href:'/ru/portnoy-antalya/serik'},
   {name:'Хурма', time:'Забор вещей', desc:'Хурма, Коньяалты: район мастерской Terzi Can', slug:'hurma', href:'/ru/portnoy-antalya/hurma'},
   {name:'Лиман', time:'Забор вещей', desc:'Лиман, Коньяалты: квартиры и отели', slug:'liman', href:'/ru/portnoy-antalya/liman'},
+  {name:'Сарысу', time:'Забор вещей', desc:'Сарысу, Коньяалты: квартиры и отели', slug:'sarisu', href:'/ru/portnoy-antalya/sarisu'},
+  {name:'Алтынкум', time:'Забор вещей', desc:'Алтынкум, Коньяалты: квартиры и отели', slug:'altinkum', href:'/ru/portnoy-antalya/altinkum'},
+  {name:'Ситлер', time:'Забор вещей', desc:'Ситлер, Коньяалты: квартиры и отели', slug:'siteler', href:'/ru/portnoy-antalya/siteler'},
+  {name:'Торос', time:'Забор вещей', desc:'Торос, Коньяалты: квартиры и отели', slug:'toros', href:'/ru/portnoy-antalya/toros'},
 ];
 
 export default function VyezdnoyPortnoyAntalyaPage() {
@@ -365,6 +369,10 @@ export default function VyezdnoyPortnoyAntalyaPage() {
                 ['Портной: Кемер', '/ru/vyezdnoy-portnoy-antalya/kemer'],
                 ['Портной: Хурма', '/ru/portnoy-antalya/hurma'],
                 ['Портной: Лиман', '/ru/portnoy-antalya/liman'],
+                ['Портной: Сарысу', '/ru/portnoy-antalya/sarisu'],
+                ['Портной: Алтынкум', '/ru/portnoy-antalya/altinkum'],
+                ['Портной: Ситлер', '/ru/portnoy-antalya/siteler'],
+                ['Портной: Торос', '/ru/portnoy-antalya/toros'],
                 ['Портной: Муратпаша', '/ru/vyezdnoy-portnoy-antalya/muratpasa'],
                 ['Портной: Лара', '/ru/vyezdnoy-portnoy-antalya/lara'],
                 ['Портной: Гюзельоба', '/ru/vyezdnoy-portnoy-antalya/guzeloba'],

@@ -104,6 +104,10 @@ const DISTRICTS = [
   {name:'Serik / Döşemealtı', time:'Hotel pick-up', desc:'Serik center and surrounding villages', slug:'serik', href:'/en/tailor-antalya/serik'},
   {name:'Hurma', time:'Home & hotel pick-up', desc:'Hurma, Konyaaltı: the Terzi Can workshop neighbourhood', slug:'hurma', href:'/en/tailor-antalya/hurma'},
   {name:'Liman', time:'Home & hotel pick-up', desc:'Liman, Konyaaltı: homes, apartments and hotels', slug:'liman', href:'/en/tailor-antalya/liman'},
+  {name:'Sarısu', time:'Local pick-up', desc:'Sarısu, Konyaaltı: homes, apartments and hotels', slug:'sarisu', href:'/en/tailor-antalya/sarisu'},
+  {name:'Altınkum', time:'Local pick-up', desc:'Altınkum, Konyaaltı: homes, apartments and hotels', slug:'altinkum', href:'/en/tailor-antalya/altinkum'},
+  {name:'Siteler', time:'Local pick-up', desc:'Siteler, Konyaaltı: homes, apartments and hotels', slug:'siteler', href:'/en/tailor-antalya/siteler'},
+  {name:'Toros', time:'Local pick-up', desc:'Toros, Konyaaltı: homes, apartments and hotels', slug:'toros', href:'/en/tailor-antalya/toros'},
 ];
 
 export default function HotelTailorAntalyaPage() {
@@ -361,6 +365,10 @@ export default function HotelTailorAntalyaPage() {
                 ['Kemer Hotel Tailor', '/en/hotel-tailor-antalya/kemer'],
                 ['Tailor in Hurma', '/en/tailor-antalya/hurma'],
                 ['Tailor in Liman', '/en/tailor-antalya/liman'],
+                ['Tailor in Sarısu', '/en/tailor-antalya/sarisu'],
+                ['Tailor in Altınkum', '/en/tailor-antalya/altinkum'],
+                ['Tailor in Siteler', '/en/tailor-antalya/siteler'],
+                ['Tailor in Toros', '/en/tailor-antalya/toros'],
                 ['Muratpaşa Hotel Tailor', '/en/hotel-tailor-antalya/muratpasa'],
                 ['Lara Hotel Tailor', '/en/hotel-tailor-antalya/lara'],
                 ['Güzeloba Hotel Tailor', '/en/hotel-tailor-antalya/guzeloba'],

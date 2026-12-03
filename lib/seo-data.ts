@@ -588,13 +588,13 @@ export const abs = (p: string) => `${SITE}${p}`;
 // Öncelikli turist bölgeleri (yabancı dil ve turist trafiği) listelerde ve bağlantılarda önce gelir; geri kalanlar arkadadır.
 // DISTRICTS dizisinin kendi sırası DEĞİŞTİRİLMEZ (başlık havuzları dizindeki sıraya göre seçiliyor); sıralama yalnız görüntüde.
 export const TOURIST_PRIORITY: readonly string[] = [
-  'konyaalti', 'kemer', 'hurma', 'liman', 'uluc', 'uncali', 'gursu', 'ogretmenevleri', 'arapsuyu', 'meltem',
+  'konyaalti', 'kemer', 'hurma', 'liman', 'uluc', 'uncali', 'gursu', 'ogretmenevleri', 'arapsuyu', 'sarisu', 'altinkum', 'siteler', 'toros', 'meltem',
   'muratpasa', 'lara', 'guzeloba', 'kundu', 'belek', 'side', 'manavgat', 'goynuk', 'beldibi',
 ];
 export const isTouristPriority = (slug: string): boolean => TOURIST_PRIORITY.includes(slug);
 export const DISTRICT_PRIORITY: readonly string[] = [
   ...TOURIST_PRIORITY,
-  'sarisu', 'altinkum', 'siteler', 'fener', 'sirinyali', 'toros',
+  'fener', 'sirinyali',
   'kepez', 'aksu', 'dosemealti', 'serik',
 ];
 export const FAR_SLUGS: readonly string[] = ['dosemealti', 'serik'];

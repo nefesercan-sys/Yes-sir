@@ -145,6 +145,10 @@ const DISTRICTS = [
   {name:'Serik / Döşemealtı', time:'Hotelabholung', desc:'Serik Zentrum und umliegende Dörfer', slug:'serik', href:'/de/schneider-antalya/serik'},
   {name:'Hurma', time:'Abholung', desc:'Hurma, Konyaaltı: im Viertel der Werkstatt von Terzi Can', slug:'hurma', href:'/de/schneider-antalya/hurma'},
   {name:'Liman', time:'Abholung', desc:'Liman, Konyaaltı: Wohnungen und Hotels', slug:'liman', href:'/de/schneider-antalya/liman'},
+  {name:'Sarısu', time:'Abholung', desc:'Sarısu, Konyaaltı: Wohnungen und Hotels', slug:'sarisu', href:'/de/schneider-antalya/sarisu'},
+  {name:'Altınkum', time:'Abholung', desc:'Altınkum, Konyaaltı: Wohnungen und Hotels', slug:'altinkum', href:'/de/schneider-antalya/altinkum'},
+  {name:'Siteler', time:'Abholung', desc:'Siteler, Konyaaltı: Wohnungen und Hotels', slug:'siteler', href:'/de/schneider-antalya/siteler'},
+  {name:'Toros', time:'Abholung', desc:'Toros, Konyaaltı: Wohnungen und Hotels', slug:'toros', href:'/de/schneider-antalya/toros'},
 ];
 
 export default function SchneiderServiceHotelAntalyaPage() {
@@ -365,6 +369,10 @@ export default function SchneiderServiceHotelAntalyaPage() {
                 ['Schneider in Kemer', '/de/schneider-service-hotel-antalya/kemer'],
                 ['Schneider in Hurma', '/de/schneider-antalya/hurma'],
                 ['Schneider in Liman', '/de/schneider-antalya/liman'],
+                ['Schneider in Sarısu', '/de/schneider-antalya/sarisu'],
+                ['Schneider in Altınkum', '/de/schneider-antalya/altinkum'],
+                ['Schneider in Siteler', '/de/schneider-antalya/siteler'],
+                ['Schneider in Toros', '/de/schneider-antalya/toros'],
                 ['Schneider in Muratpaşa', '/de/schneider-service-hotel-antalya/muratpasa'],
                 ['Schneider in Lara', '/de/schneider-service-hotel-antalya/lara'],
                 ['Schneider in Güzeloba', '/de/schneider-service-hotel-antalya/guzeloba'],
