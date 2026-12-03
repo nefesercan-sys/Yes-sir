@@ -20,6 +20,8 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: BASE,
+    // Ana sayfa 4 dilde: tr (/), en, ru, de. x-default = İngilizce (uluslararası turist varsayılanı)
+    languages: { tr: BASE, en: `${BASE}/en`, ru: `${BASE}/ru`, de: `${BASE}/de`, 'x-default': `${BASE}/en` },
   },
 };
 

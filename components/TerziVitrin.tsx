@@ -240,7 +240,7 @@ export default function TerziVitrin() {
           <nav className="tv-langs" aria-label="Languages / Diller">
             <ul>
               {ONLINE_ALL.filter((l) => l !== "tr").map((l) => (
-                <li key={l}><a href={ONLINE_PATH[l]} hrefLang={OZEL_META[l].hreflang} lang={OZEL_META[l].hreflang}>{OZEL_META[l].name}</a></li>
+                <li key={l}><a href={l === "en" || l === "ru" || l === "de" ? `/${l}` : ONLINE_PATH[l]} hrefLang={OZEL_META[l].hreflang} lang={OZEL_META[l].hreflang}>{OZEL_META[l].name}</a></li>
               ))}
             </ul>
           </nav>
