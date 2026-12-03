@@ -77,12 +77,12 @@ export async function GET() {
     { url: `${BASE_URL}/terzi/kot-etek-kisaltma-daraltma-antalya`, priority: '0.85', freq: 'weekly' },
 
     // 🌐 4. ÇOK DİLLİ (B2B & OTEL) SAYFALAR (Priority: 0.90)
-    { url: `${BASE_URL}/en/hotel-tailor-antalya`,             priority: '0.90', freq: 'weekly', alt: zoneAltMap('antalya') },
+    { url: `${BASE_URL}/en/hotel-tailor-antalya`,             priority: '1.0', freq: 'weekly', alt: zoneAltMap('antalya') },
     { url: `${BASE_URL}/de/online-schneiderservice-antalya`,  priority: '0.90', freq: 'weekly' },
-    { url: `${BASE_URL}/de/schneider-service-hotel-antalya`,  priority: '0.90', freq: 'weekly', alt: zoneAltMap('antalya') },
-    { url: `${BASE_URL}/ru/atelie-antalya`,                   priority: '0.90', freq: 'weekly' },
+    { url: `${BASE_URL}/de/schneider-service-hotel-antalya`,  priority: '1.0', freq: 'weekly', alt: zoneAltMap('antalya') },
+    { url: `${BASE_URL}/ru/atelie-antalya`,                   priority: '1.0', freq: 'weekly' },
     { url: `${BASE_URL}/ru/atelie-antalya-online`,            priority: '0.90', freq: 'weekly' },
-    { url: `${BASE_URL}/ru/vyezdnoy-portnoy-antalya`,         priority: '0.90', freq: 'weekly', alt: zoneAltMap('antalya') },
+    { url: `${BASE_URL}/ru/vyezdnoy-portnoy-antalya`,         priority: '1.0', freq: 'weekly', alt: zoneAltMap('antalya') },
 
     // 👕 6. ATÖLYE, FASON VE KUMAŞ (Priority: 0.75)
     { url: `${BASE_URL}/terzi/uniforma-uretimi-antalya`, priority: '0.75', freq: 'weekly' },
@@ -109,9 +109,9 @@ export async function GET() {
   // Yalnızca gerçekten sayfası olan bölgeler (lib/otel-bolgeleri.ts). Kundu için sayfa yok → eklenirse buraya da ekle.
   const turistik = ['belek', 'lara', 'guzeloba', 'side', 'kemer', 'kundu', 'muratpasa', 'goynuk']
   turistik.forEach(slug => {
-    terziSayfalar.push({ url: `${BASE_URL}/en/hotel-tailor-antalya/${slug}`, priority: '0.80', freq: 'weekly', alt: zoneAltMap(slug as (typeof ZONE_SLUGS)[number]) })
-    terziSayfalar.push({ url: `${BASE_URL}/ru/vyezdnoy-portnoy-antalya/${slug}`, priority: '0.80', freq: 'weekly', alt: zoneAltMap(slug as (typeof ZONE_SLUGS)[number]) })
-    terziSayfalar.push({ url: `${BASE_URL}/de/schneider-service-hotel-antalya/${slug}`, priority: '0.80', freq: 'weekly', alt: zoneAltMap(slug as (typeof ZONE_SLUGS)[number]) })
+    terziSayfalar.push({ url: `${BASE_URL}/en/hotel-tailor-antalya/${slug}`, priority: '0.95', freq: 'weekly', alt: zoneAltMap(slug as (typeof ZONE_SLUGS)[number]) })
+    terziSayfalar.push({ url: `${BASE_URL}/ru/vyezdnoy-portnoy-antalya/${slug}`, priority: '0.95', freq: 'weekly', alt: zoneAltMap(slug as (typeof ZONE_SLUGS)[number]) })
+    terziSayfalar.push({ url: `${BASE_URL}/de/schneider-service-hotel-antalya/${slug}`, priority: '0.95', freq: 'weekly', alt: zoneAltMap(slug as (typeof ZONE_SLUGS)[number]) })
   })
 
   // 🔎 Bölge × hizmet SEO sayfaları. EN/RU/DE karşılıkları terzihizmeti.com.tr'ye canonical'landığı için yalnız TR'ler listelenir
