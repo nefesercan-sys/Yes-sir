@@ -594,14 +594,13 @@ export const abs = (p: string) => `${SITE}${p}`;
 export const FOCUS_SLUGS: readonly string[] = [
   'konyaalti', 'manavgat', 'liman', 'hurma', 'gursu', 'uncali', 'ogretmenevleri',
   'kemer', 'side', 'belek', 'kundu', 'lara', 'guzeloba', 'beldibi',
+  'sarisu', 'muratpasa', 'meltem', 'fener', 'sirinyali', 'aksu', 'serik', // turistlerin geldiği diğer bölgeler (sahibin düzeltmesi)
 ];
 export const isFocus = (slug: string): boolean => FOCUS_SLUGS.includes(slug);
 // Listelerde sıra: ana odak bölgeleri (yukarıdaki sırayla), sonra diğer bölgeler.
 export const DISTRICT_PRIORITY: readonly string[] = [
   ...FOCUS_SLUGS,
-  'sarisu', 'muratpasa', 'arapsuyu', 'uluc', 'altinkum', 'siteler',
-  'meltem', 'fener', 'sirinyali', 'toros', 'goynuk', 'kepez', 'aksu',
-  'dosemealti', 'serik',
+  'arapsuyu', 'uluc', 'altinkum', 'siteler', 'toros', 'goynuk', 'kepez', 'dosemealti',
 ];
 export const FAR_SLUGS: readonly string[] = ['dosemealti', 'serik'];
 export const isFar = (slug: string): boolean => FAR_SLUGS.includes(slug);
