@@ -131,14 +131,18 @@ export const metadata: Metadata = {
 };
 
 const DISTRICTS = [
-  {name:'Белек', time:'Забор из отеля', desc:'Все отели Белека — Rixos, Regnum, Kaya Palazzo, Gloria, Delphin, Calista, Cornelia, Maxx Royal', slug:'belek'},
-  {name:'Лара', time:'Забор из отеля', desc:'Все отели Лары — Delphin Diva, Titanic Mardan, Fame Residence, Akra, Lara Barut Collection', slug:'lara'},
-  {name:'Гюзельоба', time:'Забор из отеля', desc:'Sherwood, Delphin Imperial, Adalya Elite и другие пляжные отели Гюзельобы', slug:'guzeloba'},
-  {name:'Кемер', time:'Забор из отеля', desc:'Все отели Кемера — Maxx Royal Kemer, Club Med Palmiye, Rixos Sungate, Sentido Perissia', slug:'kemer'},
-  {name:'Муратпаша / Лиман', time:'Забор из отеля', desc:'Центр города, Калеичи, Ширинъялы, Фенер'},
-  {name:'Коньяалты', time:'Район мастерской', desc:'Мастерская Terzi Can — Хурма, Унджалы, Арапсую, Сарысу'},
-  {name:'Сиде', time:'Забор из отеля', desc:'Отели Сиде, Соргуна, Кумкёй, Эвренсеки', slug:'side'},
-  {name:'Серик / Дёшемеалты', time:'Забор из отеля', desc:'Центр Серика и окрестные деревни'},
+  {name:'Коньяалты', time:'Район мастерской', desc:'Район мастерской Terzi Can: Хурма, Лиман, Улуч, Унджалы, Гюрсу, Огретменевлери, Арапсую', slug:'konyaalti', href:'/ru/portnoy-antalya/konyaalti'},
+  {name:'Кемер', time:'Забор из отеля', desc:'Все отели Кемера — Maxx Royal Kemer, Club Med Palmiye, Rixos Sungate, Sentido Perissia', slug:'kemer', href:'/ru/vyezdnoy-portnoy-antalya/kemer'},
+  {name:'Муратпаша', time:'Забор из отеля', desc:'Центр города, Калеичи, Мельтем, Ширинъялы, Фенер', slug:'muratpasa', href:'/ru/vyezdnoy-portnoy-antalya/muratpasa'},
+  {name:'Лара', time:'Забор из отеля', desc:'Все отели Лары — Delphin Diva, Titanic Mardan, Fame Residence, Akra, Lara Barut Collection', slug:'lara', href:'/ru/vyezdnoy-portnoy-antalya/lara'},
+  {name:'Гюзельоба', time:'Забор из отеля', desc:'Sherwood, Delphin Imperial, Adalya Elite и другие пляжные отели Гюзельобы', slug:'guzeloba', href:'/ru/vyezdnoy-portnoy-antalya/guzeloba'},
+  {name:'Кунду', time:'Забор из отеля', desc:'Отели Кунду', slug:'kundu', href:'/ru/vyezdnoy-portnoy-antalya/kundu'},
+  {name:'Белек', time:'Забор из отеля', desc:'Все отели Белека — Rixos, Regnum, Kaya Palazzo, Gloria, Delphin, Calista, Cornelia, Maxx Royal', slug:'belek', href:'/ru/vyezdnoy-portnoy-antalya/belek'},
+  {name:'Сиде', time:'Забор из отеля', desc:'Отели Сиде, Соргуна, Кумкёй, Эвренсеки', slug:'side', href:'/ru/vyezdnoy-portnoy-antalya/side'},
+  {name:'Манавгат', time:'Забор из отеля', desc:'Манавгат и курортные посёлки', slug:'manavgat', href:'/ru/portnoy-antalya/manavgat'},
+  {name:'Гёйнюк', time:'Забор из отеля', desc:'Отели Гёйнюка', slug:'goynuk', href:'/ru/vyezdnoy-portnoy-antalya/goynuk'},
+  {name:'Бельдиби', time:'Забор из отеля', desc:'Отели Бельдиби', slug:'beldibi', href:'/ru/portnoy-antalya/beldibi'},
+  {name:'Серик / Дёшемеалты', time:'Забор из отеля', desc:'Центр Серика и окрестные деревни', slug:'serik', href:'/ru/portnoy-antalya/serik'},
 ];
 
 export default function VyezdnoyPortnoyAntalyaPage() {
@@ -228,18 +232,16 @@ export default function VyezdnoyPortnoyAntalyaPage() {
             </h2>
             <p style={{ color: '#6B5F53', fontSize: '.88rem', marginBottom: '2.5rem' }}>Из нашей мастерской в Коньяалты — в ближайшие районы Антальи</p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(280px,1fr))', gap: '1rem' }}>
-              {byPriority(DISTRICTS).map(({name, time, desc, slug}) => {
-                const CardTag: any = slug ? Link : 'div';
-                const cardProps = slug ? { href: `/ru/vyezdnoy-portnoy-antalya/${slug}` } : {};
+              {byPriority(DISTRICTS).map(({name, time, desc, href}) => {
                 return (
-                  <CardTag key={name} {...cardProps} style={{ background: '#fff', border: '1px solid rgba(184,151,90,.15)', borderRadius: '2px', padding: '1.4rem', borderLeft: '3px solid #B8975A', textDecoration: 'none', color: 'inherit', display: 'block' }}>
+                  <Link key={name} href={href} style={{ background: '#fff', border: '1px solid rgba(184,151,90,.15)', borderRadius: '2px', padding: '1.4rem', borderLeft: '3px solid #B8975A', textDecoration: 'none', color: 'inherit', display: 'block' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '.5rem' }}>
                       <strong style={{ fontFamily: 'Georgia,serif', fontSize: '1.1rem', color: '#1C1814' }}>📍 {name}</strong>
                       <span style={{ fontSize: '.7rem', color: '#B8975A', fontWeight: 600, letterSpacing: '.08em' }}>{time}</span>
                     </div>
                     <p style={{ fontSize: '.78rem', color: '#6B5F53', lineHeight: 1.6 }}>{desc}</p>
-                    {slug && <p style={{ fontSize: '.72rem', color: '#B8975A', fontWeight: 600, marginTop: '.5rem' }}>Список отелей {name} →</p>}
-                  </CardTag>
+                    <p style={{ fontSize: '.72rem', color: '#B8975A', fontWeight: 600, marginTop: '.5rem' }}>Подробнее: {name} →</p>
+                  </Link>
                 );
               })}
             </div>
@@ -358,11 +360,14 @@ export default function VyezdnoyPortnoyAntalyaPage() {
                 ['English — Mobile Tailor', '/en/hotel-tailor-antalya'],
                 ['Deutsch — Schneider Service', '/de/schneider-service-hotel-antalya'],
                 ['Türkçe — Eve Gelen Terzi', '/terzi/eve-gelen-terzi-antalya'],
-                ['Портной в Белеке', '/ru/vyezdnoy-portnoy-antalya/belek'],
-                ['Портной в Ларе', '/ru/vyezdnoy-portnoy-antalya/lara'],
-                ['Портной в Гюзельобе', '/ru/vyezdnoy-portnoy-antalya/guzeloba'],
-                ['Портной в Кемере', '/ru/vyezdnoy-portnoy-antalya/kemer'],
-                ['Портной в Сиде', '/ru/vyezdnoy-portnoy-antalya/side'],
+                ['Портной: Кемер', '/ru/vyezdnoy-portnoy-antalya/kemer'],
+                ['Портной: Муратпаша', '/ru/vyezdnoy-portnoy-antalya/muratpasa'],
+                ['Портной: Лара', '/ru/vyezdnoy-portnoy-antalya/lara'],
+                ['Портной: Гюзельоба', '/ru/vyezdnoy-portnoy-antalya/guzeloba'],
+                ['Портной: Кунду', '/ru/vyezdnoy-portnoy-antalya/kundu'],
+                ['Портной: Белек', '/ru/vyezdnoy-portnoy-antalya/belek'],
+                ['Портной: Сиде', '/ru/vyezdnoy-portnoy-antalya/side'],
+                ['Портной: Гёйнюк', '/ru/vyezdnoy-portnoy-antalya/goynuk'],
                 ['← Все услуги', '/terzi'],
               ].map(([label, href]) => (
                 <Link key={label} href={href}

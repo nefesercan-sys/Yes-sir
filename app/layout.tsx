@@ -124,11 +124,6 @@ export default async function RootLayout({ children }: Props) {
       className={`${jakarta.variable} ${unbounded.variable}`}
     >
       <head>
-        <link
-          rel="preconnect"
-          href="https://res.cloudinary.com"
-          crossOrigin="anonymous"
-        />
         {/* Terzi / tekstil sayfalarında Terzi Can şemasını gizleyen Client Component (yol listesi GlobalSchema.tsx içinde) */}
         <GlobalSchema />
       </head>

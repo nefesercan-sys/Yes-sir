@@ -90,14 +90,18 @@ export const metadata: Metadata = {
 };
 
 const DISTRICTS = [
-  {name:'Belek', time:'Hotel pick-up', desc:'All Belek hotels — Rixos, Regnum, Kaya Palazzo, Gloria, Delphin, Calista, Cornelia, Maxx Royal', slug:'belek'},
-  {name:'Lara', time:'Hotel pick-up', desc:'All Lara hotels — Delphin Diva, Titanic Mardan, Fame Residence, Akra, Lara Barut Collection', slug:'lara'},
-  {name:'Güzeloba', time:'Hotel pick-up', desc:'Sherwood, Delphin Imperial, Adalya Elite and other Güzeloba beachfront hotels', slug:'guzeloba'},
-  {name:'Kemer', time:'Hotel pick-up', desc:'All Kemer hotels — Maxx Royal Kemer, Club Med Palmiye, Rixos Sungate, Sentido Perissia', slug:'kemer'},
-  {name:'Muratpaşa / Liman', time:'Hotel pick-up', desc:'City center, Kaleiçi, Şirinyalı, Fener'},
-  {name:'Konyaaltı', time:'Workshop area', desc:'Terzi Can workshop — Hurma, Uncalı, Arapsuyu, Sarısu'},
-  {name:'Side', time:'Hotel pick-up', desc:'Side, Sorgun, Kumköy, Evrenseki hotels', slug:'side'},
-  {name:'Serik / Döşemealtı', time:'Hotel pick-up', desc:'Serik center and surrounding villages'},
+  {name:'Konyaaltı', time:'Workshop area', desc:'Terzi Can workshop area: Hurma, Liman, Uluç, Uncalı, Gürsu, Öğretmenevleri, Arapsuyu', slug:'konyaalti', href:'/en/tailor-antalya/konyaalti'},
+  {name:'Kemer', time:'Hotel pick-up', desc:'All Kemer hotels — Maxx Royal Kemer, Club Med Palmiye, Rixos Sungate, Sentido Perissia', slug:'kemer', href:'/en/hotel-tailor-antalya/kemer'},
+  {name:'Muratpaşa', time:'Hotel pick-up', desc:'City centre, Kaleiçi, Meltem, Şirinyalı, Fener', slug:'muratpasa', href:'/en/hotel-tailor-antalya/muratpasa'},
+  {name:'Lara', time:'Hotel pick-up', desc:'All Lara hotels — Delphin Diva, Titanic Mardan, Fame Residence, Akra, Lara Barut Collection', slug:'lara', href:'/en/hotel-tailor-antalya/lara'},
+  {name:'Güzeloba', time:'Hotel pick-up', desc:'Sherwood, Delphin Imperial, Adalya Elite and other Güzeloba beachfront hotels', slug:'guzeloba', href:'/en/hotel-tailor-antalya/guzeloba'},
+  {name:'Kundu', time:'Hotel pick-up', desc:'Hotels in Kundu', slug:'kundu', href:'/en/hotel-tailor-antalya/kundu'},
+  {name:'Belek', time:'Hotel pick-up', desc:'All Belek hotels — Rixos, Regnum, Kaya Palazzo, Gloria, Delphin, Calista, Cornelia, Maxx Royal', slug:'belek', href:'/en/hotel-tailor-antalya/belek'},
+  {name:'Side', time:'Hotel pick-up', desc:'Side, Sorgun, Kumköy, Evrenseki hotels', slug:'side', href:'/en/hotel-tailor-antalya/side'},
+  {name:'Manavgat', time:'Hotel pick-up', desc:'Manavgat and its holiday areas', slug:'manavgat', href:'/en/tailor-antalya/manavgat'},
+  {name:'Göynük', time:'Hotel pick-up', desc:'Hotels in Göynük', slug:'goynuk', href:'/en/hotel-tailor-antalya/goynuk'},
+  {name:'Beldibi', time:'Hotel pick-up', desc:'Hotels in Beldibi', slug:'beldibi', href:'/en/tailor-antalya/beldibi'},
+  {name:'Serik / Döşemealtı', time:'Hotel pick-up', desc:'Serik center and surrounding villages', slug:'serik', href:'/en/tailor-antalya/serik'},
 ];
 
 export default function HotelTailorAntalyaPage() {
@@ -217,18 +221,16 @@ export default function HotelTailorAntalyaPage() {
             </h2>
             <p style={{ color: '#6B5F53', fontSize: '.88rem', marginBottom: '2.5rem' }}>Pick-up and delivery to every resort region we cover</p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(280px,1fr))', gap: '1rem' }}>
-              {byPriority(DISTRICTS).map(({name, time, desc, slug}) => {
-                const CardTag: any = slug ? Link : 'div';
-                const cardProps = slug ? { href: `/en/hotel-tailor-antalya/${slug}` } : {};
+              {byPriority(DISTRICTS).map(({name, time, desc, href}) => {
                 return (
-                  <CardTag key={name} {...cardProps} style={{ background: '#fff', border: '1px solid rgba(184,151,90,.15)', borderRadius: '2px', padding: '1.4rem', borderLeft: '3px solid #B8975A', textDecoration: 'none', color: 'inherit', display: 'block' }}>
+                  <Link key={name} href={href} style={{ background: '#fff', border: '1px solid rgba(184,151,90,.15)', borderRadius: '2px', padding: '1.4rem', borderLeft: '3px solid #B8975A', textDecoration: 'none', color: 'inherit', display: 'block' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '.5rem' }}>
                       <strong style={{ fontFamily: 'Georgia,serif', fontSize: '1.1rem', color: '#1C1814' }}>📍 {name}</strong>
                       <span style={{ fontSize: '.7rem', color: '#B8975A', fontWeight: 600, letterSpacing: '.08em' }}>{time}</span>
                     </div>
                     <p style={{ fontSize: '.78rem', color: '#6B5F53', lineHeight: 1.6 }}>{desc}</p>
-                    {slug && <p style={{ fontSize: '.72rem', color: '#B8975A', fontWeight: 600, marginTop: '.5rem' }}>View {name} hotel list →</p>}
-                  </CardTag>
+                    <p style={{ fontSize: '.72rem', color: '#B8975A', fontWeight: 600, marginTop: '.5rem' }}>View {name} →</p>
+                  </Link>
                 );
               })}
             </div>
@@ -354,10 +356,14 @@ export default function HotelTailorAntalyaPage() {
                 ['Русский — Выездной портной', '/ru/vyezdnoy-portnoy-antalya'],
                 ['Deutsch — Schneider Service', '/de/schneider-service-hotel-antalya'],
                 ['Türkçe — Eve Gelen Terzi', '/terzi/eve-gelen-terzi-antalya'],
-                ['Belek Hotel Tailor', '/en/hotel-tailor-antalya/belek'],
-                ['Lara Hotel Tailor', '/en/hotel-tailor-antalya/lara'],
                 ['Kemer Hotel Tailor', '/en/hotel-tailor-antalya/kemer'],
+                ['Muratpaşa Hotel Tailor', '/en/hotel-tailor-antalya/muratpasa'],
+                ['Lara Hotel Tailor', '/en/hotel-tailor-antalya/lara'],
+                ['Güzeloba Hotel Tailor', '/en/hotel-tailor-antalya/guzeloba'],
+                ['Kundu Hotel Tailor', '/en/hotel-tailor-antalya/kundu'],
+                ['Belek Hotel Tailor', '/en/hotel-tailor-antalya/belek'],
                 ['Side Hotel Tailor', '/en/hotel-tailor-antalya/side'],
+                ['Göynük Hotel Tailor', '/en/hotel-tailor-antalya/goynuk'],
                 ['← Konyaaltı & Nearby Services', '/terzi'],
               ].map(([label, href]) => (
                 <Link key={label} href={href}
