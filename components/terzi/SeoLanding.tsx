@@ -4,6 +4,7 @@
 // için 4 dilli, veri odaklı sunucu bileşenleri + metadata üreticileri.
 // Veri: lib/seo-data.ts. Sadece doğrulanmış bilgi kullanılır (bkz. dosya başlığı).
 // ============================================================
+import IcerikEk from '@/components/terzi/IcerikEk';
 import YakinTerziBlok from '@/components/terzi/YakinTerziBlok';
 import KargoKisaNot from '@/components/terzi/KargoKisaNot';
 import { BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL } from '@/lib/business';
@@ -1028,6 +1029,7 @@ export function ServicePage({ lang, s }: { lang: Lang; s: Service }) {
         {['fermuar', 'abiye', 'gelinlik-abiye', 'mont'].includes(s.id) && <KargoFermuarKutusu lang={lang} />}
         {s.time === 'repair' && !['fermuar', 'abiye', 'gelinlik-abiye', 'mont'].includes(s.id) && <KargoKisaNot lang={lang} job={s.name[lang]} />}
 
+        {lang === 'ru' && s.id === 'elbise-tamir' && <IcerikEk id="ru-elbise" />}
         <Faq lang={lang} items={faq} />
         <Cta lang={lang} waMsg={waMsg} text={u.photoPrice} />
 

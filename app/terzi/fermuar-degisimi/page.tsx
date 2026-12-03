@@ -1,3 +1,4 @@
+import IcerikEk from '@/components/terzi/IcerikEk';
 import KargoFermuarKutusu from '@/components/terzi/KargoFermuarKutusu';
 import { BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL, OG_IMAGES, OG_IMAGE_URL } from '@/lib/business';
 import type { Metadata } from 'next';
@@ -395,6 +396,7 @@ export default function FermuarDegisimiPage() {
           </div>
         </div>
       </section>
+    <IcerikEk id="tr-fermuar" />
     <KargoFermuarKutusu lang="tr" />
     <OrnekGorselSeridi lang="tr" tema="acik" anahtarlar={['fermuar-degisimi', 'polar-yelek', 'dikis-makinesi']} sayfaUrl={'https://swaphubs.com/terzi/fermuar-degisimi'} />
     <ReviewsBlock lang="tr" schema />
