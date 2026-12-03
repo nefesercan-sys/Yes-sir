@@ -588,12 +588,19 @@ export const abs = (p: string) => `${SITE}${p}`;
 // Listelerde ve bağlantılarda sıra: atölyeye en yakın Konyaaltı mahalleleri ve Konyaaltı sahil otelleri önce,
 // sonra turist/otel bölgeleri, sonra hizmet verilen diğer bölgeler; Döşemealtı ve Serik uzak (işin durumuna göre gidilir ya da müşteri atölyeye gelir).
 // DISTRICTS dizisinin kendi sırası DEĞİŞTİRİLMEZ (başlık havuzları dizindeki sıraya göre seçiliyor); sıralama yalnız görüntüde.
+// ── ANA ODAK BÖLGELERİ (sahibin kararı, 3 Aralık 2026): site ağırlıkla yabancı turistlere hitap eder. ──
+// Öne çıkan: Konyaaltı mahalleleri + turist/otel bölgeleri. Diğer bölgeler (uzak ve otel bölgesi olmayan) sayfaları KALIR,
+// yalnızca listelerde sona alınır ve sitemap önceliği düşürülür (noindex/410 YOK).
+export const FOCUS_SLUGS: readonly string[] = [
+  'konyaalti', 'manavgat', 'liman', 'hurma', 'gursu', 'uncali', 'ogretmenevleri',
+  'kemer', 'side', 'belek', 'kundu', 'lara', 'guzeloba', 'beldibi',
+];
+export const isFocus = (slug: string): boolean => FOCUS_SLUGS.includes(slug);
+// Listelerde sıra: ana odak bölgeleri (yukarıdaki sırayla), sonra diğer bölgeler.
 export const DISTRICT_PRIORITY: readonly string[] = [
-  'konyaalti', 'hurma', 'liman', 'gursu', 'uncali', 'ogretmenevleri',
-  'sarisu', 'uluc', 'altinkum', 'siteler', 'arapsuyu',
-  // Turist ve otel bölgeleri (sahibin isteği: buralardaki turistlerden trafik gelsin)
-  'muratpasa', 'lara', 'guzeloba', 'kundu', 'belek', 'side', 'kemer', 'goynuk', 'beldibi',
-  'meltem', 'fener', 'sirinyali', 'toros', 'kepez', 'aksu', 'manavgat',
+  ...FOCUS_SLUGS,
+  'sarisu', 'muratpasa', 'arapsuyu', 'uluc', 'altinkum', 'siteler',
+  'meltem', 'fener', 'sirinyali', 'toros', 'goynuk', 'kepez', 'aksu',
   'dosemealti', 'serik',
 ];
 export const FAR_SLUGS: readonly string[] = ['dosemealti', 'serik'];
