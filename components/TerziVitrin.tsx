@@ -1,4 +1,5 @@
 import Link from "next/link";
+import OtelTuristOne from "@/components/OtelTuristOne";
 import QuickActionBanner from "@/components/QuickActionBanner";
 import { AREA_SERVED, PHONE_E164, PHONE_DISPLAY, waUrl } from "@/lib/business";
 import { ONLINE_ALL, ONLINE_PATH } from "@/lib/intl-online";
@@ -288,6 +289,8 @@ export default function TerziVitrin() {
             <div><strong>Her gün açık</strong><span>08:00–23:00, Terzi Can atölyesi</span></div>
           </li>
         </ul>
+
+        <OtelTuristOne />
 
         {/* ── Üç ayrı bölüm ── */}
         <div className="tv-sec">
