@@ -67,7 +67,7 @@ Gebiete: [Konyaaltı](https://swaphubs.com/de/schneider-antalya/konyaalti) · [K
 
 ## Service area
 
-Konyaaltı (Hurma) is the workshop location. Visits and pickups cover Konyaaltı, Muratpaşa, Lara, Güzeloba, Kundu, Kepez, Aksu, Döşemealtı, Belek, Serik, Side, Manavgat, Kemer, Beldibi, Göynük and Antalya city (same list as AREA_SERVED in the business source). Konyaaltı neighbourhoods: Hurma, Liman, Uncalı, Sarısu, Gürsu, Altınkum, Siteler, Toros, Çakırlar; Muratpaşa neighbourhoods: Meltem, Şirinyalı, Fener, Güzeloba.
+Konyaaltı (Hurma) is the workshop location. Visits and pickups cover Konyaaltı, Muratpaşa, Lara, Güzeloba, Kundu, Kepez, Aksu, Döşemealtı, Belek, Serik, Side, Manavgat, Kemer, Beldibi, Göynük and Antalya city (same list as AREA_SERVED in the business source). Konyaaltı neighbourhoods: Hurma, Liman, Uncalı, Sarısu, Gürsu, Altınkum, Siteler, Toros, Uluç, Öğretmenevleri, Arapsuyu, Çakırlar; Muratpaşa neighbourhoods: Meltem, Şirinyalı, Fener, Güzeloba.
 
 ## How the home / hotel service works
 
