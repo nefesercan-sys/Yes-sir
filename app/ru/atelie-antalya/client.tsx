@@ -1,6 +1,7 @@
 // app/ru/atelie-antalya/client.tsx
 'use client'
 
+import YakinTerziBlok from '@/components/terzi/YakinTerziBlok';
 import { useEffect, useState } from 'react'
 import { FAQ_ITEMS } from './faq-data'
 
@@ -237,6 +238,7 @@ export default function AtelieClient({ gmapsDirections, gmapsPlaceLink }: Props)
         </div>
       </section>
 
+      <YakinTerziBlok lang="ru" variant="hedef" />
       {/* SERVICES — yeni belgenin 6 hizmet kartı yapısı */}
       <section className="services" aria-label="Услуги">
         <div className="section-head">

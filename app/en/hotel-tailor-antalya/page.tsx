@@ -1,3 +1,4 @@
+import YakinTerziBlok from '@/components/terzi/YakinTerziBlok';
 import ReviewsBlock from '@/components/ReviewsBlock';
 import OrnekGorselSeridi from '@/components/terzi/OrnekGorselSeridi';
 import { zoneAlt } from '@/lib/intl-zones';
@@ -219,6 +220,7 @@ export default function HotelTailorAntalyaPage() {
           </div>
         </section>
 
+        <YakinTerziBlok lang="en" variant="hedef" />
         {/* DISTRICTS */}
         <section style={{ background: '#F2EDE4', padding: '4rem 1.5rem' }}>
           <div style={{ maxWidth: '1000px', margin: '0 auto' }}>

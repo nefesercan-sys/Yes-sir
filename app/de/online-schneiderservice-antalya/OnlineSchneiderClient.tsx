@@ -1,5 +1,6 @@
 'use client';
 
+import YakinTerziBlok from '@/components/terzi/YakinTerziBlok';
 import { useState, useEffect, useRef } from 'react';
 import { FAQS } from './faq-data';
 
@@ -521,6 +522,7 @@ export default function OnlineSchneiderClient({
       </section>
 
       {/* GOOGLE MAPS — TEK PROFİL */}
+      <YakinTerziBlok lang="de" />
       <section id="maps" className="osec" style={{ background: 'var(--ink2)' }} aria-labelledby="maps-h">
         <div className="octr">
           <span className="oeyebrow">📍 Unsere Standorte</span>

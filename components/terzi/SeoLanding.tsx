@@ -4,6 +4,7 @@
 // için 4 dilli, veri odaklı sunucu bileşenleri + metadata üreticileri.
 // Veri: lib/seo-data.ts. Sadece doğrulanmış bilgi kullanılır (bkz. dosya başlığı).
 // ============================================================
+import YakinTerziBlok from '@/components/terzi/YakinTerziBlok';
 import KargoKisaNot from '@/components/terzi/KargoKisaNot';
 import { BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL } from '@/lib/business';
 import { lastMod } from '@/lib/lastmod';
@@ -904,6 +905,7 @@ export function DistrictPage({ lang, d }: { lang: Lang; d: District }) {
             {(() => { const tz = tzDistrictLink(lang, d); return tz ? (<p style={{ marginTop: '1rem', fontSize: '.9rem' }}><a href={tz.href} hrefLang={lang} style={{ textDecoration: 'underline' }}>{tz.label}</a></p>) : null; })()}
           </div>
         </section>
+        <YakinTerziBlok lang={lang} />
         <ReviewsBlock lang={lang} />
         {otherLangLinks(lang, (l) => districtUrl(l, d), (l) => isIndexable(l, d.slug))}
       </Shell>
