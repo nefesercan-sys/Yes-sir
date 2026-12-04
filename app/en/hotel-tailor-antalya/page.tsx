@@ -280,7 +280,8 @@ export default function HotelTailorAntalyaPage() {
               Transparent Pricing (any currency)
             </h2>
             <p style={{ color: '#6B5F53', fontSize: '.85rem', marginBottom: '1.5rem' }}>Hotel visits and measurements are arranged on WhatsApp — the price is confirmed from a photo.</p>
-            <table style={{ width: '100%', borderCollapse: 'collapse', background: '#fff' }}>
+            <style>{`@media(max-width:480px){.fiyat-tablo th,.fiyat-tablo td{padding:.6rem .25rem!important;letter-spacing:0!important;font-size:.74rem!important;overflow-wrap:anywhere}}`}</style>
+            <table className="fiyat-tablo" style={{ width: '100%', borderCollapse: 'collapse', background: '#fff' }}>
               <thead>
                 <tr style={{ borderBottom: '2px solid rgba(184,151,90,.2)' }}>
                   {['Service', 'Price (TRY / EUR)', 'Turnaround'].map(h => (
@@ -389,6 +390,9 @@ export default function HotelTailorAntalyaPage() {
           </div>
         </section>
       </main>
+      <p style={{ textAlign: 'center', padding: '1.5rem 1rem', margin: 0 }}>
+        <a href="/en/tailor-for-tourists-antalya" style={{ color: '#8A6E3E', fontWeight: 700 }}>Visiting Antalya? Tailor questions from tourists, answered →</a>
+      </p>
       <ReviewsBlock lang="en" schema />
     </>
   );

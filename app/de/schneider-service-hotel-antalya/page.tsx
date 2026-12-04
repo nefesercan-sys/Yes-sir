@@ -394,6 +394,9 @@ export default function SchneiderServiceHotelAntalyaPage() {
         </section>
       </main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString({ '@context': 'https://schema.org', '@type': 'LocalBusiness', '@id': `${PARENT_URL}#business`, name: 'TERZİ - Antalya Tailor Service', url: PARENT_URL, telephone: PHONE_E164 }) }} />
+      <p style={{ textAlign: 'center', padding: '1.5rem 1rem', margin: 0 }}>
+        <a href="/de/schneider-fuer-urlauber-antalya" style={{ color: '#8A6E3E', fontWeight: 700 }}>Urlaub in Antalya? Fragen von Urlaubern an den Schneider →</a>
+      </p>
       <ReviewsBlock lang="de" schema />
     </>
   );

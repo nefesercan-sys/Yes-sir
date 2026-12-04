@@ -503,10 +503,10 @@ export default function GeminiOptimizedTailorPage() {
               <div key={row.title} className="sh-card" style={{ border: `1px solid ${BORDER}`, borderRadius: 16, padding: 18, transition: 'all .15s' }}>
                 <div style={{ fontWeight: 800, fontSize: 16, color: '#0b0d0c', marginBottom: 6 }}>{row.title}</div>
                 <div style={{ fontSize: 14, color: SUB, lineHeight: 1.5, marginBottom: 12 }}>{row.detail}</div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', gap: 10, fontSize: 13, borderTop: `1px solid ${BORDER}`, paddingTop: 10 }}>
+                <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: 10, fontSize: 13, borderTop: `1px solid ${BORDER}`, paddingTop: 10 }}>
                   <span style={{ color: SUB }}>{row.area}</span>
-                  <span style={{ fontWeight: 700, color: '#0b0d0c', whiteSpace: 'nowrap' }}>{row.price}</span>
-                  <span style={{ color: GREEN_DARK, fontWeight: 700, whiteSpace: 'nowrap' }}>{row.time}</span>
+                  <span style={{ fontWeight: 700, color: '#0b0d0c' }}>{row.price}</span>
+                  <span style={{ color: GREEN_DARK, fontWeight: 700 }}>{row.time}</span>
                 </div>
               </div>
             ))}
