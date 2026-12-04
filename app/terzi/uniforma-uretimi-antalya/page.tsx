@@ -20,14 +20,14 @@ const FAQ: [string, string][] = [
   ['Minimum kaç adet üniforma siparişi verilebilir?', 'Adet projeye göre belirlenir; az adetli ve yüksek adetli siparişler proje bazında teklif edilir.'],
   ['Üniformaya logo nakışı yapılıyor mu?', `Evet! Bilgisayarlı nakış fiyatı adede ve logoya göre netleşir. DTF ve dijital baskı da mevcuttur. WhatsApp: ${PHONE}`],
   ['Belek otellerine teslimat yapılıyor mu?', `Evet! Belek, Kemer, Lara ve Side'ye teslim yapılmaktadır. WhatsApp: ${PHONE}`],
-  ['Hotel uniform Antalya — English service available?', `Yes! Tailor Can provides hotel uniform production in Antalya with English service. WhatsApp: ${PHONE}`],
+  ['Hotel uniform Antalya — English service available?', `Yes! Terzi Can provides hotel uniform production in Antalya with English service. WhatsApp: ${PHONE}`],
   ['Teslimat süresi ne kadar?', 'Süre model ve adede göre belirlenir; numune onayından sonra proje planı birlikte yapılır.'],
   ['Üniforma üretiminde minimum kaç adet sipariş verilebilir?', 'Adet projeye göre belirlenir; az adetli ve yüksek adetli siparişler proje bazında teklif edilir. Numune dikimi tek adet kabul edilir.'],
   ['Aşçı ve garson üniforması dikimi Antalya?', `Evet! Aşçı, şef, garson, barista, catering personeli üniforması üretiyoruz. Nakış dahil. WhatsApp: ${PHONE}`],
   ['Okul üniforması seri üretimi yapılıyor mu?', `Evet! Öğrenci, öğretmen ve okul personeli üniforması seri üretimi yapılmaktadır. Nakış ve baskı dahil. WhatsApp: ${PHONE}`],
   ['Üniformaya logo nakışı veya baskı yapılıyor mu?', `Evet! Bilgisayarlı nakış, dijital baskı ve DTF baskı yapılmaktadır. Nakış fiyatı adede ve logoya göre netleşir. WhatsApp: ${PHONE}`],
-  ['Hotel uniform production Antalya — do you speak English?', `Yes! Tailor Can produces hotel staff uniforms in Antalya with English service. We work with Belek and Kemer hotels. WhatsApp: ${PHONE}`],
-  ['Производство форменной одежды в Анталье?', `Да! Портной Кан производит форму для отелей, ресторанов и медицины в Анталье. WhatsApp на вашем языке. WhatsApp: ${PHONE}`],
+  ['Hotel uniform production Antalya — do you speak English?', `Yes! Terzi Can produces hotel staff uniforms in Antalya with English service. We work with Belek and Kemer hotels. WhatsApp: ${PHONE}`],
+  ['Производство форменной одежды в Анталье?', `Да! Terzi Can производит форму для отелей, ресторанов и медицины в Анталье. WhatsApp на вашем языке. WhatsApp: ${PHONE}`],
 ];
 
 const jsonLd = {

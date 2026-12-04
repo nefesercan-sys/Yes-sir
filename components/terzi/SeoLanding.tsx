@@ -604,6 +604,7 @@ function Shell({ lang, waMsg, children, footLinks }: { lang: Lang; waMsg: string
       {children}
       <footer className="sl-footer">
         <div>© {new Date().getFullYear()} {u.footer} · {PHONE}</div>
+        <p className="sl-official" style={{ margin: '.4rem 0', fontSize: '.85rem', opacity: 0.85 }}>{OFFICIAL_NOTE[lang] ?? OFFICIAL_NOTE.en}</p>
         <nav className="sl-foot-links" aria-label="Footer">
           {footLinks.map((l) => (<a key={l.href} href={l.href}>{l.label}</a>))}
           <a href={CONTACT_URL[lang]} hrefLang={lang}>{u.contact}</a>
@@ -613,6 +614,13 @@ function Shell({ lang, waMsg, children, footLinks }: { lang: Lang; waMsg: string
     </div>
   );
 }
+
+const OFFICIAL_NOTE: Record<string, string> = {
+  tr: "swaphubs.com, Konyaaltı Hurma'daki Terzi Can'ın resmi sitesidir (2006'dan beri).",
+  en: 'swaphubs.com is the official website of Terzi Can, the tailoring atelier in Hurma, Konyaaltı, Antalya (since 2006).',
+  ru: 'swaphubs.com — официальный сайт ателье Terzi Can в районе Хурма, Коньяалты, Анталья (с 2006 года).',
+  de: 'swaphubs.com ist die offizielle Website von Terzi Can, dem Schneideratelier in Hurma, Konyaaltı, Antalya (seit 2006).',
+};
 
 const ASK_LINE: Record<string, string> = {
   tr: "Terziye sor: arayın ya da WhatsApp'tan yazın. Sormak ücretsiz.",
