@@ -7,7 +7,7 @@
 import IcerikEk from '@/components/terzi/IcerikEk';
 import YakinTerziBlok from '@/components/terzi/YakinTerziBlok';
 import KargoKisaNot from '@/components/terzi/KargoKisaNot';
-import { BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL } from '@/lib/business';
+import { BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL, SECOND_MAPS_URL } from '@/lib/business';
 import { lastMod } from '@/lib/lastmod';
 import KargoFermuarKutusu from '@/components/terzi/KargoFermuarKutusu';
 import { HOTEL_H1, TOURIST_LEAD, districtLead } from '@/lib/turist-acisi';
@@ -122,7 +122,7 @@ function businessNode(lang: Lang, withReviews = true) {
     foundingDate: b.foundingYear,
     knowsLanguage: [...b.languages],
     availableLanguage: ['Turkish', 'English', 'Russian', 'German', 'Polish', 'Ukrainian', 'Dutch', 'French', 'Spanish', 'Arabic'],
-    sameAs: [BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL, MAPS, waUrl(), 'https://terzihizmeti.com.tr'],
+    sameAs: [BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL, MAPS, SECOND_MAPS_URL, waUrl(), 'https://terzihizmeti.com.tr'],
     inLanguage: lang,
   };
 }
