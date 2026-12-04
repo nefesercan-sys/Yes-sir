@@ -56,7 +56,7 @@ const jsonLd = {
       provider: {
         '@type': 'LocalBusiness',
         '@id': `${PARENT_URL}#business`,
-        name: 'TERZİ Can - Antalya Tailor Service',
+        name: 'TERZİ - Antalya Tailor Service',
         telephone: PHONE_E164,
       },
       areaServed: [

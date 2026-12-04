@@ -1,4 +1,4 @@
-// Tüm sayfaların altında: Google'da yorum yazma bağlantısı (Google İşletme Profili: TERZİ Can - Antalya Tailor Service).
+// Tüm sayfaların altında: Google'da yorum yazma bağlantısı (Google İşletme Profili: TERZİ - Antalya Tailor Service).
 // Bağlantı lib/business.ts GOOGLE_REVIEW_URL'den gelir (profil cid=5846987472659818117). Puan/yorum sayısı YAZILMAZ.
 import { GOOGLE_REVIEW_URL } from '@/lib/business';
 
@@ -27,7 +27,7 @@ export default function GoogleYorumSeridi({ lang = 'tr' }: { lang?: string }) {
       <a href={GOOGLE_REVIEW_URL} target="_blank" rel="noopener noreferrer" style={{ fontWeight: 700, textDecoration: 'underline' }}>
         ★ {t.cta}
       </a>
-      <span style={{ opacity: 0.75 }}> · TERZİ Can - Antalya Tailor Service</span>
+      <span style={{ opacity: 0.75 }}> · TERZİ - Antalya Tailor Service</span>
     </aside>
   );
 }

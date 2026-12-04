@@ -27,7 +27,7 @@ const LAST_MODIFIED = lastMod('/terzi', '2026-10-04');
 const GBP_SHORT = 'https://www.google.com/maps?cid=5846987472659818117';
 const GBP_CID   = '5846987472659818117';
 const GBP_MAPS  = `https://www.google.com/maps?cid=${GBP_CID}`;
-const GBP_NAME  = 'TERZİ Can - Antalya Tailor Service';
+const GBP_NAME  = 'TERZİ - Antalya Tailor Service';
 const GBP_ADDR  = 'Hurma Mahallesi, 07130 Konyaaltı / Antalya';
 
 // Harita Google profiline (cid) bağlı.
@@ -71,7 +71,7 @@ const jsonLd = {
       '@type': 'LocalBusiness',
       '@id': `${SITE_URL}#business`,
       ...reviewSchema(),
-      name: 'TERZİ Can - Antalya Tailor Service',
+      name: 'TERZİ - Antalya Tailor Service',
       alternateName: [
         GBP_NAME,
         'Tailor Can Antalya',

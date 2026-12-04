@@ -22,7 +22,7 @@ type L4<T = string> = Record<Lang, T>;
 // ── Siteye özgü ayarlar ─────────────────────────────────────
 const SITE_CFG = {
   businessId: BUSINESS_ID,
-  businessName: 'TERZİ Can - Antalya Tailor Service', // Google profil adıyla birebir aynı
+  businessName: 'TERZİ - Antalya Tailor Service', // Google profil adıyla birebir aynı
   image: `${SITE}/og/antalya-terzi-can-dikim-tamir-tadilat.jpg`,
   geo: { latitude: 36.8572868, longitude: 30.5970193 },
   sameAs: [BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL, MAPS, `https://wa.me/${PHONE_TEL.replace('+', '')}`, 'https://terzihizmeti.com.tr'],

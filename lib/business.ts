@@ -32,7 +32,7 @@ export const AREA_SERVED = ['Konyaaltı', 'Kemer', 'Hurma', 'Liman', 'Sarısu', 
 
 export const BUSINESS = {
   id: BUSINESS_ID,
-  name: 'TERZİ Can - Antalya Tailor Service', // Google profil adıyla birebir aynı
+  name: 'TERZİ - Antalya Tailor Service', // Google profil adıyla birebir aynı
   legalShortName: 'Terzi Can',
   alternateName: [
     'Terzi Can',

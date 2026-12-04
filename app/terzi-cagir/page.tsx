@@ -30,7 +30,7 @@ const jsonLd = {
     {
       '@type': 'LocalBusiness',
       '@id': `${PAGE_URL}#business`,
-      name: 'TERZİ Can - Antalya Tailor Service',
+      name: 'TERZİ - Antalya Tailor Service',
       alternateName: [
         'Antalya Terzi', 'Konyaaltı Terzi', 'Terzi Çağır Antalya',
         'Eve Gelen Terzi Antalya', 'Tailor Antalya', 'Портной Анталья',
