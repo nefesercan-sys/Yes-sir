@@ -363,7 +363,7 @@ export default function TerziClient({ gbp1 }: Props) {
         .tmob-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:3rem;background:rgba(255,255,255,.06)}
         .tmob-step{background:var(--ink);padding:2rem 1.5rem;text-align:center}.tmob-ic{font-size:2rem;margin-bottom:.8rem}.tmob-t{font-family:var(--unbounded);font-size:.9rem;color:var(--gold2);margin-bottom:.4rem;font-weight:600}.tmob-d{font-size:.75rem;color:rgba(255,255,255,.45);line-height:1.6}
         @media(max-width:900px){.tnav-links{display:none}.thero h1{font-size:2.5rem}.tsvc-grid{grid-template-columns:1fr}.tmob-steps{grid-template-columns:repeat(2,1fr)}.twhy-grid{grid-template-columns:repeat(2,1fr)}.tcontact-inner{grid-template-columns:1fr;gap:2rem}.tmap-grid{grid-template-columns:1fr}.lsw{flex-wrap:wrap}}
-        @media(max-width:480px){.twhy-grid{grid-template-columns:1fr}.thacts{flex-direction:column}.tnav{padding:.9rem 1rem;gap:.5rem}.tnav.up{padding:.6rem 1rem}.tnav-logo{font-size:1.05rem}.lsw{gap:.2rem;flex-shrink:0}.lb{padding:.3rem .35rem;font-size:.62rem;letter-spacing:.03em}}
+        @media(max-width:480px){.twhy-grid{grid-template-columns:1fr}.thacts{flex-direction:column}.tnav{padding:.9rem 1rem;gap:.5rem}.tnav.up{padding:.6rem 1rem}.tnav-logo{font-size:1.05rem}.lsw{gap:.2rem;flex-shrink:0;flex-wrap:nowrap}.lb{white-space:nowrap;padding:.3rem .35rem;font-size:.62rem;letter-spacing:.03em}}
       `}</style>
 
       {/* WhatsApp float */}
