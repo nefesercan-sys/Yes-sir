@@ -203,7 +203,8 @@ export default function PacaKisaltmaPage() {
             <p style={{ color: '#6B5F53', fontSize: '.88rem', marginBottom: '1.8rem' }}>
               Antalya'da paça kısaltma başlangıç fiyatları — kesin fiyat için WhatsApp'tan kıyafetinizin fotoğrafını gönderin.
             </p>
-            <table style={{ width: '100%', borderCollapse: 'collapse' }}>
+            <style>{`@media(max-width:480px){.fiyat-tablo th,.fiyat-tablo td{padding:.6rem .25rem!important;letter-spacing:0!important;font-size:.74rem!important;overflow-wrap:anywhere}}`}</style>
+            <table className="fiyat-tablo" style={{ width: '100%', borderCollapse: 'collapse' }}>
               <thead>
                 <tr style={{ borderBottom: '2px solid rgba(184,151,90,.2)' }}>
                   {['Paça Kısaltma Türü', 'Fiyat', 'Süre', 'Not'].map(h => (

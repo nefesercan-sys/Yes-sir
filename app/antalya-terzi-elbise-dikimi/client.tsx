@@ -390,7 +390,7 @@ export default function ElbiseDikimiClient() {
           font-weight: 600;
           font-size: 0.95rem;
           color: var(--bronze-deep);
-          white-space: nowrap;
+          text-align: right;
           font-variant-numeric: tabular-nums;
         }
 
@@ -631,9 +631,9 @@ export default function ElbiseDikimiClient() {
         /* ---------- RESPONSIVE ---------- */
         @media (max-width: 860px) {
           .trust-grid { grid-template-columns: repeat(2, 1fr); gap: 28px; }
-          .group { grid-template-columns: 1fr; }
+          .group { grid-template-columns: minmax(0, 1fr); }
           .group:nth-child(even) .group-media { order: 0; }
-          .group-media { min-height: 320px; }
+          .group-media { min-height: 0; height: 320px; min-width: 0; overflow: hidden; }
           .group-body { padding: 36px 28px; }
           .process-steps { grid-template-columns: repeat(2, 1fr); }
           .location-inner { grid-template-columns: 1fr; gap: 40px; }

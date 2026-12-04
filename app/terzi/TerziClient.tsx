@@ -435,12 +435,12 @@ export default function TerziClient({ gbp1 }: Props) {
         <section aria-labelledby="nasil-calisir-title" style={{ background: '#f7faf9', padding: '3.5rem 1.5rem' }}>
           <div style={{ maxWidth: 980, margin: '0 auto' }}>
             <h2 id="nasil-calisir-title" style={{ textAlign: 'center', fontSize: '1.6rem', fontWeight: 800, color: '#0f172a', marginBottom: '.5rem' }}>Nasıl Çalışır?</h2>
-            <p style={{ textAlign: 'center', color: '#64748b', fontSize: '.9rem', marginBottom: '2.5rem' }}>Üç adımda hizmet talep et, en iyi teklifi seç.</p>
+            <p style={{ textAlign: 'center', color: '#64748b', fontSize: '.9rem', marginBottom: '2.5rem' }}>Üç adımda fiyatınızı öğrenin, işinizi teslim alın.</p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1.5rem' }}>
               {[
-                { n: '1', ic: '🧵', h: 'Hizmeti Seç', d: 'Paça kısaltma, gelinlik tadilatı, otel servisi vb. — ne istediğini işaretle, adet ve konumunu gir.' },
-                { n: '2', ic: '📸', h: 'Fotoğraf Ekle (opsiyonel)', d: 'İstersen kıyafetin fotoğrafını ekle, terziler daha net fiyat versin.' },
-                { n: '3', ic: '💰', h: 'Teklifleri Karşılaştır', d: 'Çevrendeki terziler fiyat teklifi versin, en uygununu seç, direkt WhatsApp/telefonla iletişime geç.' },
+                { n: '1', ic: '📸', h: 'Fotoğraf Gönderin', d: 'Kıyafetin fotoğrafını ve yapılacak işi WhatsApp’tan yazın: paça kısaltma, fermuar, daraltma, özel dikim.' },
+                { n: '2', ic: '💰', h: 'Fiyatı Öğrenin', d: 'Terzi Can fiyatı ve teslim süresini WhatsApp’tan bildirir.' },
+                { n: '3', ic: '🧵', h: 'Teslim Alın', d: 'Hizmet verdiğimiz bölgelerde eve ve otele alım-teslim yapıyoruz; ayrıntı WhatsApp’ta netleşir.' },
               ].map(s => (
                 <div key={s.n} style={{ background: '#fff', borderRadius: 16, padding: '1.8rem 1.5rem', boxShadow: '0 2px 12px rgba(0,0,0,.04)', textAlign: 'center' }}>
                   <div style={{ fontSize: '2rem', marginBottom: '.6rem' }} aria-hidden="true">{s.ic}</div>
@@ -451,7 +451,7 @@ export default function TerziClient({ gbp1 }: Props) {
               ))}
             </div>
             <div style={{ textAlign: 'center', marginTop: '2rem' }}>
-              <a href={WA('Merhaba, teklif almak istiyorum.')} target="_blank" rel="noopener noreferrer" className="btn-gold" style={{ background: '#2d8c6e' }}>📝 Hemen Teklif İste</a>
+              <a href={WA('Merhaba, fiyat almak istiyorum.')} target="_blank" rel="noopener noreferrer" className="btn-gold" style={{ background: '#2d8c6e' }}>📸 Fotoğraf Gönder, Fiyat Al</a>
             </div>
           </div>
         </section>
