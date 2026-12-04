@@ -1,6 +1,6 @@
 // ============================================================
 // lib/reviews.ts — Google işletme profilindeki GERÇEK yorumlar (tek kaynak)
-// Profil: TERZİ Can - Antalya Tailor Service (cid=5846987472659818117)
+// Profil: TERZİ - Antalya Tailor Service (cid=5846987472659818117)
 // Yeni yorum geldikçe buraya ekle (metin Google'daki ile birebir aynı olmalı); sayıyı GOOGLE_PROFILE_STATS'ta güncelle.
 // Sadece Google'da gerçekten yayınlanmış yorumları ekle, metni değiştirme.
 // ============================================================

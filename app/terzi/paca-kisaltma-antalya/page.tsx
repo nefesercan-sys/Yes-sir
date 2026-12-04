@@ -36,7 +36,7 @@ const jsonLd = {
       '@id': `${SITE_URL}#service`,
       name: 'Paça Kısaltma Antalya — Pantolon Kısaltma Fiyatları 2026',
       description: "Antalya'da paça kısaltma ve pantolon kısaltma hizmeti. Kot paça ₺200, kumaş pantolon ₺200. Aynı gün teslim. Eve ve otele gelen terzi servisi.",
-      provider: { '@type': 'LocalBusiness', name: 'TERZİ Can - Antalya Tailor Service', telephone: '+905318986418', '@id': `${PARENT}#business` },
+      provider: { '@type': 'LocalBusiness', name: 'TERZİ - Antalya Tailor Service', telephone: '+905318986418', '@id': `${PARENT}#business` },
       areaServed: [
         {name:'Antalya'},{name:'Konyaaltı'},{name:'Belek'},{name:'Lara'},{name:'Kemer'}
       ].map(c=>({...c,'@type':'City'})),
