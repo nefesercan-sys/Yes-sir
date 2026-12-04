@@ -26,10 +26,10 @@ const OG_IMAGE = `${BASE_URL}/og/antalya-terzi-can-dikim-tamir-tadilat.jpg`;
 
 // ── Google Business Profile (tek konum: Hurma, Konyaaltı) ─────────────────
 const GBP1_NAME   = 'TERZİ Can - Antalya Tailor Service';
-const GBP1_MAPS   = 'https://www.google.com/maps?cid=6436895271281342624';
-const GBP1_EMBED  = 'https://www.google.com/maps?q=TERZ%C4%B0+Can+-+Antalya+Tailor+Service%2C+Hurma%2C+07130+Konyaalt%C4%B1%2FAntalya&ftid=0x14c39311e6924c67:0x59547225251db8a0&z=17&output=embed';
+const GBP1_MAPS   = 'https://www.google.com/maps?cid=5846987472659818117';
+const GBP1_EMBED  = 'https://www.google.com/maps?cid=5846987472659818117&z=17&output=embed';
 const GBP1_DIR    = 'https://www.google.com/maps/dir/?api=1&destination=36.8572868,30.5970193';
-const GBP1_REVIEW = 'https://www.google.com/maps?cid=6436895271281342624';
+const GBP1_REVIEW = 'https://g.page/r/CYUmDLIgrCRREAE/review';
 
 const WA = (msg: string) => `https://wa.me/${PHONE_TEL.replace('+','')}?text=${encodeURIComponent(msg)}`;
 const WA_DEFAULT  = WA('Merhaba! Terzi hizmetiniz hakkında bilgi almak istiyorum.');

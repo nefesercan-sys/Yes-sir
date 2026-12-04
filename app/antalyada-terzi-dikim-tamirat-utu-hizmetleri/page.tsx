@@ -19,7 +19,7 @@ const WHATSAPP_LINK = `https://wa.me/905318986418?text=Merhaba,%20Antalya%20terz
 // DÜZELTME: "/og/antalya-tailor-online.jpg" public/ içinde yoktu (kırık paylaşım
 // önizlemesi). Gerçekten var olan dosyaya bağlandı.
 const OG_IMAGE  = `${BASE_URL}/og/antalya-terzi-can-dikim-tamir-tadilat.jpg`;
-const GBP_URL   = 'https://www.google.com/maps?cid=6436895271281342624'; // TERZİ Can - Antalya Tailor Service (Google Business Profile)
+const GBP_URL   = 'https://www.google.com/maps?cid=5846987472659818117'; // TERZİ Can - Antalya Tailor Service (Google Business Profile)
 
 // GBP'den doğrulanmış gerçek veriler — SAYI olarak tanımlanmalı, string TODO bırakılmamalı
 

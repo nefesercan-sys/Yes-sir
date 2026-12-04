@@ -224,7 +224,7 @@ export default function TerziVitrin() {
 
   // Gerçek Google yorumlarından, metni birebir olan iki kısa alıntı (lib/reviews.ts; metin değiştirilmez).
   const { count, average } = reviewStats();
-  const quotes = ["Hamza A.", "Mehmet E."]
+  const quotes = ["Anastasia B.", "M. Akın E."]
     .map((a) => GOOGLE_REVIEWS.find((r) => r.author === a))
     .filter((r): r is NonNullable<typeof r> => Boolean(r));
   const ay = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
