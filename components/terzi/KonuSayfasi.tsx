@@ -1,5 +1,5 @@
 import KargoKisaNot from '@/components/terzi/KargoKisaNot';
-import { BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL, SECOND_MAPS_URL } from '@/lib/business';
+import { BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL } from '@/lib/business';
 import KargoFermuarKutusu from '@/components/terzi/KargoFermuarKutusu';
 import Link from 'next/link';
 import ReviewsBlock from '@/components/ReviewsBlock';
@@ -14,7 +14,7 @@ const BASE_URL = 'https://swaphubs.com';
 const PARENT = `${BASE_URL}/terzi`;
 const PHONE = '+90 531 898 64 18';
 const PHONE_E = '+905318986418';
-const GBP_URL = 'https://www.google.com/maps?cid=6436895271281342624';
+const GBP_URL = 'https://www.google.com/maps?cid=5846987472659818117';
 const HOURS = '08:00–23:00';
 const WA = (t: string) => `https://wa.me/905318986418?text=${encodeURIComponent(t)}`;
 const GREEN = '#2d8c6e', INK = '#1f2a24', TEXT = '#3b4a42', MUTED = '#6b7a72', SOFT = '#f4faf7', BORDER = '#e3ece7';
@@ -66,7 +66,7 @@ export default function KonuSayfasi({ d, kargoFermuar, kargoKisa }: { d: KonuDat
           telephone: PHONE_E, hasMap: GBP_URL,
           address: { '@type': 'PostalAddress', addressLocality: 'Konyaaltı', addressRegion: 'Antalya', addressCountry: 'TR' },
           openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '08:00', closes: '23:00' }],
-          sameAs: [BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL, GBP_URL, SECOND_MAPS_URL, `https://wa.me/${PHONE_E.replace('+', '')}`],
+          sameAs: [BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL, GBP_URL, `https://wa.me/${PHONE_E.replace('+', '')}`],
         },
         ...(d.lowPrice ? { offers: { '@type': 'Offer', name: `${d.name} (başlangıç fiyatı)`, price: d.lowPrice, priceCurrency: 'TRY', availability: 'https://schema.org/InStock', url } } : {}),
       },
