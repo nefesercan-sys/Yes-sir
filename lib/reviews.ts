@@ -19,7 +19,14 @@ export const GOOGLE_REVIEW_URL  = 'https://g.page/r/CYUmDLIgrCRREAE/review';
 
 export const GOOGLE_REVIEWS: GoogleReview[] = [
   // Profil cid=5846987472659818117 — sahibin ekran görüntüsünden, 29 Kasım 2026.
-  // Selvinaz D. (5★) metni ekranda kısaltılmış göründüğü için EKLENMEDİ; tam metin gelince eklenebilir.
+  // Selvinaz D.: tam metin sahibin 4 Aralık 2026 ekran görüntüsünden; yazım hataları dahil birebir.
+  {
+    author: 'Selvinaz D.',
+    rating: 5,
+    date: '2026-10',
+    lang: 'tr',
+    text: 'Terzi can a Özel kiyafet diktirdim ve önceki kıyafetlerimin de tadilatını yaptırdım dikis kalitesi ve kalıp olarak oturması cok güzel oldu ve zamaninda teslim ettii ve istedigim elbise tam  gibi dikti elbiselerimde bek daraltma ve bir kaç boy kisaltma isinide ojinal sekolde yaptı cok memnun kaldım antalyadakj en iyi en profesyonel ve en guker yüzlü terzi',
+  },
   {
     author: 'Anastasia B.',
     rating: 5,
