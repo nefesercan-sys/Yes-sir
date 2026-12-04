@@ -303,7 +303,7 @@ export default function TerziClient({ gbp1 }: Props) {
         .tprices{background:var(--light);padding:5rem 2rem}.tprices-inner{max-width:860px;margin:0 auto}.tptbl{width:100%;border-collapse:collapse;margin-top:2rem}
         .tptbl th{text-align:left;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);border-bottom:2px solid rgba(184,151,90,.2);padding:.7rem .8rem;font-weight:500}.tptbl th:not(:first-child){text-align:right}
         .tptbl td{padding:.85rem .8rem;font-size:.86rem;border-bottom:1px solid rgba(60,40,20,.06);color:var(--text)}.tptbl tr:nth-child(even) td{background:rgba(184,151,90,.03)}.tptbl tr:hover td{background:rgba(184,151,90,.07)}
-        .tpr{color:var(--gold3);font-weight:700;text-align:right;white-space:nowrap;font-family:var(--unbounded);font-size:.82rem}.ttm{color:var(--muted);font-size:.72rem;text-align:right}
+        .tpr{color:var(--gold3);font-weight:700;text-align:right;font-family:var(--unbounded);font-size:.82rem}.ttm{color:var(--muted);font-size:.72rem;text-align:right}
         /* ── KONUM / GBP ── */
         .tmap-sec{background:var(--cream);padding:5rem 2rem;border-top:1px solid rgba(184,151,90,.1)}
         .tmap-inner{max-width:1100px;margin:0 auto}
@@ -363,6 +363,7 @@ export default function TerziClient({ gbp1 }: Props) {
         .tmob-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:3rem;background:rgba(255,255,255,.06)}
         .tmob-step{background:var(--ink);padding:2rem 1.5rem;text-align:center}.tmob-ic{font-size:2rem;margin-bottom:.8rem}.tmob-t{font-family:var(--unbounded);font-size:.9rem;color:var(--gold2);margin-bottom:.4rem;font-weight:600}.tmob-d{font-size:.75rem;color:rgba(255,255,255,.45);line-height:1.6}
         @media(max-width:900px){.tnav-links{display:none}.thero h1{font-size:2.5rem}.tsvc-grid{grid-template-columns:1fr}.tmob-steps{grid-template-columns:repeat(2,1fr)}.twhy-grid{grid-template-columns:repeat(2,1fr)}.tcontact-inner{grid-template-columns:1fr;gap:2rem}.tmap-grid{grid-template-columns:1fr}.lsw{flex-wrap:wrap}}
+        @media(max-width:480px){.tprices{padding:3.5rem .75rem}.tptbl th{padding:.6rem .3rem;letter-spacing:.05em}.tptbl td{padding:.7rem .3rem;font-size:.78rem;hyphens:auto}.tptbl .tpr{font-size:.68rem}.tptbl .ttm{font-size:.66rem}}
         @media(max-width:480px){.twhy-grid{grid-template-columns:1fr}.thacts{flex-direction:column}.tnav{padding:.9rem 1rem;gap:.5rem}.tnav.up{padding:.6rem 1rem}.tnav-logo{font-size:1.05rem}.lsw{gap:.2rem;flex-shrink:0;flex-wrap:nowrap}.lb{white-space:nowrap;padding:.3rem .35rem;font-size:.62rem;letter-spacing:.03em}}
       `}</style>
 
