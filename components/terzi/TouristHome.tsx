@@ -6,6 +6,7 @@ import { PHONE_DISPLAY, PHONE_E164, waUrl } from '@/lib/business';
 import { DISTRICTS, byPriority, districtUrl, isFocus } from '@/lib/seo-data';
 import { FAQ_HUB } from '@/components/terzi/FaqHub';
 import { TOURIST, TOURIST_PATH } from '@/components/terzi/TouristQA';
+import { ONLINE_PATH } from '@/lib/intl-online';
 
 // Ana sayfa: EN / RU / DE (turist odaklı). TR ana sayfa app/page.tsx (TerziVitrin). Dört dil hreflang ile bağlıdır.
 // Olgular lib/business.ts ve faq-merkez ile aynı: başlangıç fiyatları KDV dahil, otellerle ortaklık yok, gelinlik dikimi yok.
@@ -21,6 +22,7 @@ interface H {
   areasH: string; areasP: string;
   qaH: string; qaMore: string;
   moreH: string; ctaH: string; ctaP: string; crumb: string;
+  mainH: string; hotelLbl: string; onlineLbl: string; priceLbl: string;
 }
 
 const TXT: Record<HomeLang, H> = {
@@ -38,7 +40,7 @@ const TXT: Record<HomeLang, H> = {
     areasH: 'Areas and hotel districts we serve',
     areasP: 'Pick-up and delivery to hotels and homes in Konyaaltı, Lara, Belek, Side, Manavgat, Kemer and other districts. Choose your area:',
     qaH: 'Questions tourists ask', qaMore: 'All questions for tourists',
-    moreH: 'More pages', ctaH: 'Send a photo, get a quote', ctaP: 'Message us on WhatsApp every day 08:00–23:00; we will confirm the price and timing.', crumb: 'Home',
+    moreH: 'More pages', ctaH: 'Send a photo, get a quote', ctaP: 'Message us on WhatsApp every day 08:00–23:00; we will confirm the price and timing.', crumb: 'Home', mainH: 'Start here', hotelLbl: 'Hotel tailor service', onlineLbl: 'Online tailor service', priceLbl: 'Prices and services',
   },
   ru: {
     title: 'Портной в Анталье для туристов: выезд в отель, ремонт | Terzi Can',
@@ -54,7 +56,7 @@ const TXT: Record<HomeLang, H> = {
     areasH: 'Районы и отельные зоны, где мы работаем',
     areasP: 'Забор и доставка в отели и на дом в Коньяалты, Ларе, Белеке, Сиде, Манавгате, Кемере и других районах. Выберите ваш район:',
     qaH: 'Вопросы, которые задают туристы', qaMore: 'Все вопросы для туристов',
-    moreH: 'Другие страницы', ctaH: 'Отправьте фото — узнайте цену', ctaP: 'Пишите в WhatsApp ежедневно 08:00–23:00 — назовём цену и срок.', crumb: 'Главная',
+    moreH: 'Другие страницы', ctaH: 'Отправьте фото — узнайте цену', ctaP: 'Пишите в WhatsApp ежедневно 08:00–23:00 — назовём цену и срок.', crumb: 'Главная', mainH: 'С чего начать', hotelLbl: 'Выезд портного в отель', onlineLbl: 'Онлайн-ателье', priceLbl: 'Цены и услуги',
   },
   de: {
     title: 'Schneider Antalya für Urlauber: Hotelservice, Reparatur | Terzi Can',
@@ -70,7 +72,7 @@ const TXT: Record<HomeLang, H> = {
     areasH: 'Gebiete und Hotelregionen, die wir bedienen',
     areasP: 'Abholung und Lieferung in Hotels und nach Hause in Konyaaltı, Lara, Belek, Side, Manavgat, Kemer und weiteren Stadtteilen. Wählen Sie Ihre Region:',
     qaH: 'Fragen von Urlaubern', qaMore: 'Alle Fragen für Urlauber',
-    moreH: 'Weitere Seiten', ctaH: 'Foto senden, Preis erhalten', ctaP: 'Schreiben Sie täglich 08:00–23:00 per WhatsApp; wir nennen Preis und Dauer.', crumb: 'Startseite',
+    moreH: 'Weitere Seiten', ctaH: 'Foto senden, Preis erhalten', ctaP: 'Schreiben Sie täglich 08:00–23:00 per WhatsApp; wir nennen Preis und Dauer.', crumb: 'Startseite', mainH: 'Hier starten', hotelLbl: 'Schneider-Service im Hotel', onlineLbl: 'Online-Schneiderservice', priceLbl: 'Preise und Leistungen',
   },
 };
 
@@ -111,6 +113,17 @@ export default function TouristHome({ lang }: { lang: HomeLang }) {
           <div style={{ display: 'flex', gap: '.7rem', flexWrap: 'wrap' }}>
             <a href={wa} target="_blank" rel="noopener noreferrer" style={btn}>💬 {t.wa}</a>
             <a href={`tel:${PHONE_E164}`} style={btnLine}><span className="ico-tel" aria-hidden="true" /> {PHONE_DISPLAY}</a>
+          </div>
+        </div>
+      </section>
+      <section style={{ padding: '1.6rem 1.25rem 0' }}>
+        <div style={wrap}>
+          <h2 style={{ ...h2, fontSize: '1.05rem', color: MUTED, textTransform: 'uppercase', letterSpacing: '.04em' }}>{t.mainH}</h2>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '.6rem' }}>
+            <Link href={tq.links[0][0]} style={{ ...btn, padding: '.7rem 1.2rem' }}>{t.hotelLbl}</Link>
+            <Link href={TOURIST_PATH[lang]} style={{ ...btnLine, padding: '.7rem 1.2rem' }}>{tq.crumb}</Link>
+            <Link href={ONLINE_PATH[lang]} style={{ ...btnLine, padding: '.7rem 1.2rem' }}>{t.onlineLbl}</Link>
+            <Link href="/terzi" style={{ ...btnLine, padding: '.7rem 1.2rem' }}>{t.priceLbl}</Link>
           </div>
         </div>
       </section>

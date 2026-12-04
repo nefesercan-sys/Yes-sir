@@ -69,14 +69,14 @@ export async function GET() {
     { url: `${BASE_URL}/en/tailor-faq-antalya`, priority: '0.80', freq: 'weekly', alt: { tr: `${BASE_URL}/terzi/sik-sorulan-sorular`, en: `${BASE_URL}/en/tailor-faq-antalya`, ru: `${BASE_URL}/ru/chasto-zadavaemye-voprosy-portnoy-antalya`, de: `${BASE_URL}/de/haeufige-fragen-schneider-antalya`, 'x-default': `${BASE_URL}/terzi/sik-sorulan-sorular` } },
     { url: `${BASE_URL}/ru/chasto-zadavaemye-voprosy-portnoy-antalya`, priority: '0.80', freq: 'weekly', alt: { tr: `${BASE_URL}/terzi/sik-sorulan-sorular`, en: `${BASE_URL}/en/tailor-faq-antalya`, ru: `${BASE_URL}/ru/chasto-zadavaemye-voprosy-portnoy-antalya`, de: `${BASE_URL}/de/haeufige-fragen-schneider-antalya`, 'x-default': `${BASE_URL}/terzi/sik-sorulan-sorular` } },
     { url: `${BASE_URL}/de/haeufige-fragen-schneider-antalya`, priority: '0.80', freq: 'weekly', alt: { tr: `${BASE_URL}/terzi/sik-sorulan-sorular`, en: `${BASE_URL}/en/tailor-faq-antalya`, ru: `${BASE_URL}/ru/chasto-zadavaemye-voprosy-portnoy-antalya`, de: `${BASE_URL}/de/haeufige-fragen-schneider-antalya`, 'x-default': `${BASE_URL}/terzi/sik-sorulan-sorular` } },
-    // Ana sayfa 4 dilde (tr, en, ru, de)
-    { url: `${BASE_URL}/en`, priority: '1.00', freq: 'daily', alt: { tr: BASE_URL, en: `${BASE_URL}/en`, ru: `${BASE_URL}/ru`, de: `${BASE_URL}/de`, 'x-default': `${BASE_URL}/en` } },
-    { url: `${BASE_URL}/ru`, priority: '1.00', freq: 'daily', alt: { tr: BASE_URL, en: `${BASE_URL}/en`, ru: `${BASE_URL}/ru`, de: `${BASE_URL}/de`, 'x-default': `${BASE_URL}/en` } },
-    { url: `${BASE_URL}/de`, priority: '1.00', freq: 'daily', alt: { tr: BASE_URL, en: `${BASE_URL}/en`, ru: `${BASE_URL}/ru`, de: `${BASE_URL}/de`, 'x-default': `${BASE_URL}/en` } },
+    // Ana sayfa 4 dilde (tr, en, ru, de): sahibin kararı (3 Aralık 2026) ile ARKA PLANDA, öncelik düşük; ön plan /terzi, /online-tailor-service ve EN/RU/DE otel-turist sayfaları
+    { url: `${BASE_URL}/en`, priority: '0.50', freq: 'weekly', alt: { tr: BASE_URL, en: `${BASE_URL}/en`, ru: `${BASE_URL}/ru`, de: `${BASE_URL}/de`, 'x-default': `${BASE_URL}/en` } },
+    { url: `${BASE_URL}/ru`, priority: '0.50', freq: 'weekly', alt: { tr: BASE_URL, en: `${BASE_URL}/en`, ru: `${BASE_URL}/ru`, de: `${BASE_URL}/de`, 'x-default': `${BASE_URL}/en` } },
+    { url: `${BASE_URL}/de`, priority: '0.50', freq: 'weekly', alt: { tr: BASE_URL, en: `${BASE_URL}/en`, ru: `${BASE_URL}/ru`, de: `${BASE_URL}/de`, 'x-default': `${BASE_URL}/en` } },
     // Turist soruları sayfaları (EN/RU/DE)
-    { url: `${BASE_URL}/en/tailor-for-tourists-antalya`, priority: '0.80', freq: 'weekly', alt: { en: `${BASE_URL}/en/tailor-for-tourists-antalya`, ru: `${BASE_URL}/ru/portnoy-dlya-turistov-antalya`, de: `${BASE_URL}/de/schneider-fuer-urlauber-antalya`, 'x-default': `${BASE_URL}/en/tailor-for-tourists-antalya` } },
-    { url: `${BASE_URL}/ru/portnoy-dlya-turistov-antalya`, priority: '0.80', freq: 'weekly', alt: { en: `${BASE_URL}/en/tailor-for-tourists-antalya`, ru: `${BASE_URL}/ru/portnoy-dlya-turistov-antalya`, de: `${BASE_URL}/de/schneider-fuer-urlauber-antalya`, 'x-default': `${BASE_URL}/en/tailor-for-tourists-antalya` } },
-    { url: `${BASE_URL}/de/schneider-fuer-urlauber-antalya`, priority: '0.80', freq: 'weekly', alt: { en: `${BASE_URL}/en/tailor-for-tourists-antalya`, ru: `${BASE_URL}/ru/portnoy-dlya-turistov-antalya`, de: `${BASE_URL}/de/schneider-fuer-urlauber-antalya`, 'x-default': `${BASE_URL}/en/tailor-for-tourists-antalya` } },
+    { url: `${BASE_URL}/en/tailor-for-tourists-antalya`, priority: '0.95', freq: 'weekly', alt: { en: `${BASE_URL}/en/tailor-for-tourists-antalya`, ru: `${BASE_URL}/ru/portnoy-dlya-turistov-antalya`, de: `${BASE_URL}/de/schneider-fuer-urlauber-antalya`, 'x-default': `${BASE_URL}/en/tailor-for-tourists-antalya` } },
+    { url: `${BASE_URL}/ru/portnoy-dlya-turistov-antalya`, priority: '0.95', freq: 'weekly', alt: { en: `${BASE_URL}/en/tailor-for-tourists-antalya`, ru: `${BASE_URL}/ru/portnoy-dlya-turistov-antalya`, de: `${BASE_URL}/de/schneider-fuer-urlauber-antalya`, 'x-default': `${BASE_URL}/en/tailor-for-tourists-antalya` } },
+    { url: `${BASE_URL}/de/schneider-fuer-urlauber-antalya`, priority: '0.95', freq: 'weekly', alt: { en: `${BASE_URL}/en/tailor-for-tourists-antalya`, ru: `${BASE_URL}/ru/portnoy-dlya-turistov-antalya`, de: `${BASE_URL}/de/schneider-fuer-urlauber-antalya`, 'x-default': `${BASE_URL}/en/tailor-for-tourists-antalya` } },
     { url: `${BASE_URL}/terzi/deri-ceket-tadilati-antalya`, priority: '0.85', freq: 'weekly' },
     { url: `${BASE_URL}/terzi/kot-pantolon-paca-kisaltma-antalya`, priority: '0.85', freq: 'weekly' },
     { url: `${BASE_URL}/terzi/kot-pantolon-daraltma-antalya`, priority: '0.85', freq: 'weekly' },
@@ -85,12 +85,12 @@ export async function GET() {
     { url: `${BASE_URL}/terzi/kot-etek-kisaltma-daraltma-antalya`, priority: '0.85', freq: 'weekly' },
 
     // 🌐 4. ÇOK DİLLİ (B2B & OTEL) SAYFALAR (Priority: 0.90)
-    { url: `${BASE_URL}/en/hotel-tailor-antalya`,             priority: '0.90', freq: 'weekly', alt: zoneAltMap('antalya') },
+    { url: `${BASE_URL}/en/hotel-tailor-antalya`,             priority: '1.0', freq: 'weekly', alt: zoneAltMap('antalya') },
     { url: `${BASE_URL}/de/online-schneiderservice-antalya`,  priority: '0.90', freq: 'weekly' },
-    { url: `${BASE_URL}/de/schneider-service-hotel-antalya`,  priority: '0.90', freq: 'weekly', alt: zoneAltMap('antalya') },
+    { url: `${BASE_URL}/de/schneider-service-hotel-antalya`,  priority: '1.0', freq: 'weekly', alt: zoneAltMap('antalya') },
     { url: `${BASE_URL}/ru/atelie-antalya`,                   priority: '0.90', freq: 'weekly' },
     { url: `${BASE_URL}/ru/atelie-antalya-online`,            priority: '0.90', freq: 'weekly' },
-    { url: `${BASE_URL}/ru/vyezdnoy-portnoy-antalya`,         priority: '0.90', freq: 'weekly', alt: zoneAltMap('antalya') },
+    { url: `${BASE_URL}/ru/vyezdnoy-portnoy-antalya`,         priority: '1.0', freq: 'weekly', alt: zoneAltMap('antalya') },
 
     // 👕 6. ATÖLYE, FASON VE KUMAŞ (Priority: 0.75)
     { url: `${BASE_URL}/terzi/uniforma-uretimi-antalya`, priority: '0.75', freq: 'weekly' },
@@ -117,9 +117,9 @@ export async function GET() {
   // Yalnızca gerçekten sayfası olan bölgeler (lib/otel-bolgeleri.ts). Kundu için sayfa yok → eklenirse buraya da ekle.
   const turistik = ['belek', 'lara', 'guzeloba', 'side', 'kemer', 'kundu', 'muratpasa', 'goynuk']
   turistik.forEach(slug => {
-    terziSayfalar.push({ url: `${BASE_URL}/en/hotel-tailor-antalya/${slug}`, priority: '0.80', freq: 'weekly', alt: zoneAltMap(slug as (typeof ZONE_SLUGS)[number]) })
-    terziSayfalar.push({ url: `${BASE_URL}/ru/vyezdnoy-portnoy-antalya/${slug}`, priority: '0.80', freq: 'weekly', alt: zoneAltMap(slug as (typeof ZONE_SLUGS)[number]) })
-    terziSayfalar.push({ url: `${BASE_URL}/de/schneider-service-hotel-antalya/${slug}`, priority: '0.80', freq: 'weekly', alt: zoneAltMap(slug as (typeof ZONE_SLUGS)[number]) })
+    terziSayfalar.push({ url: `${BASE_URL}/en/hotel-tailor-antalya/${slug}`, priority: '0.90', freq: 'weekly', alt: zoneAltMap(slug as (typeof ZONE_SLUGS)[number]) })
+    terziSayfalar.push({ url: `${BASE_URL}/ru/vyezdnoy-portnoy-antalya/${slug}`, priority: '0.90', freq: 'weekly', alt: zoneAltMap(slug as (typeof ZONE_SLUGS)[number]) })
+    terziSayfalar.push({ url: `${BASE_URL}/de/schneider-service-hotel-antalya/${slug}`, priority: '0.90', freq: 'weekly', alt: zoneAltMap(slug as (typeof ZONE_SLUGS)[number]) })
   })
 
   // 🔎 Bölge × hizmet SEO sayfaları. EN/RU/DE karşılıkları terzihizmeti.com.tr'ye canonical'landığı için yalnız TR'ler listelenir
