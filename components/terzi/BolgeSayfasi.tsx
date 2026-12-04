@@ -24,7 +24,6 @@ type Props = {
   url?: string;
   komsuLokasyonlar: { slug: string; ad: string }[];
   komsuHref: (slug: string) => string;
-  /** MongoDB'den o bölgenin çevresinde sayılan GERÇEK aktif talep sayısı. */
 };
 
 // Bölgenin açısına göre öne çıkan süreç (DISTRICT_FACTS "needs" metnindeki işlerle uyumlu)
@@ -73,7 +72,6 @@ export default function BolgeSayfasi({ tip, slug, lokasyonAdi, blurb, komsuLokas
               <span className="ico-tel" aria-hidden="true" /> Ara
             </a>
           </div>
-          {/* GERÇEK, CANLI VERİ — MongoDB'den o an sayılan aktif talep sayısı */}
         </div>
       </section>
 
