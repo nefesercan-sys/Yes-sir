@@ -247,9 +247,19 @@ export function iletisimMetadata(lang: Lang): Metadata {
     metadataBase: new URL(SITE),
     title: { absolute: c.title },
     description: c.desc,
-    // EN/RU/DE iletişim sayfalarının terzihizmeti.com.tr'de birebir karşılığı var → cross-domain canonical, hreflang yok.
-    // Türkçe iletişim sayfası swaphubs'ta canonical kalır (karşılıkları başka sitede olduğu için hreflang verilmez).
-    alternates: { canonical: crossCanonical(SITE_CFG.contactUrl[lang]) ?? url },
+    // Dört iletişim sayfası birbirinin dil karşılığıdır. Sayfa başka siteye canonical verirse hreflang verilmez.
+    alternates: crossCanonical(SITE_CFG.contactUrl[lang])
+      ? { canonical: crossCanonical(SITE_CFG.contactUrl[lang]) ?? url }
+      : {
+          canonical: url,
+          languages: {
+            tr: `${SITE}/terzi/iletisim`,
+            en: `${SITE}/en/contact-tailor-antalya`,
+            ru: `${SITE}/ru/kontakty-portnoy-antalya`,
+            de: `${SITE}/de/kontakt-schneider-antalya`,
+            'x-default': `${SITE}/terzi/iletisim`,
+          },
+        },
     robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
     openGraph: {
       title: c.title, description: c.desc, url, siteName: SITE_CFG.siteName, locale: OG_LOCALE[lang], type: 'website',
