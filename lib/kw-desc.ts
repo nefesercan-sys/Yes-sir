@@ -11,15 +11,15 @@ type V = 'a' | 'b';
 const AREA: Record<KLang, Record<V, (a: string) => string>> = {
   en: {
     a: (a) => `Tailor in ${a}, Antalya: clothing repairs, alterations and made-to-measure for men and women. Hemming, zippers, evening dresses. Hotel pick-up.`,
-    b: (a) => `${a}, Antalya tailor: alterations, clothing repairs and made-to-measure, men & women. Hems, zippers, dresses. Send a photo, get a price.`,
+    b: (a) => `${a}, Antalya tailor: trouser hemming, zipper replacement, waist and evening dress alterations; sewing and repairs, men & women. Photo quote.`,
   },
   de: {
     a: (a) => `Schneider in ${a}, Antalya: Änderungsschneiderei, Reparatur und Maßanfertigung, Damen & Herren. Hose kürzen, Reißverschluss, Abendkleid. Abholung im Hotel.`,
-    b: (a) => `Änderungsschneiderei für ${a}, Antalya: Kleidung ändern, reparieren und nach Maß nähen, Damen & Herren. Foto senden, Preis erhalten.`,
+    b: (a) => `Änderungsschneiderei ${a}, Antalya: Hose kürzen, Reißverschluss wechseln, Taille enger, Abendkleid ändern; Nähen, Reparatur, Damen & Herren.`,
   },
   ru: {
     a: (a) => `Портной и ателье: ${a}, Анталья — ремонт, подгонка и пошив одежды для мужчин и женщин. Подшив, молнии, вечерние платья. Забор из отеля.`,
-    b: (a) => `Ателье для района ${a} (Анталья): ремонт одежды, подгонка, пошив на заказ, мужская и женская одежда. Пришлите фото — назовём цену.`,
+    b: (a) => `Ателье ${a} (Анталья): подшив брюк, замена молнии, ушить талию, вечерние платья; пошив и ремонт одежды, мужская и женская. Цена по фото.`,
   },
   es: {
     a: (a) => `Sastre en ${a}, Antalya: arreglos de ropa, reparaciones y confección a medida, hombre y mujer. Bajos, cremalleras, vestidos de fiesta. Recogida en el hotel.`,
@@ -97,15 +97,15 @@ export function areaKwDesc(lang: string, area: string, v: V, fallback: string): 
 const HOTEL: Partial<Record<KLang, Record<V, (a: string) => string>>> = {
   en: {
     a: (a) => `Hotel tailor in ${a}, Antalya: pick-up from your hotel for clothing repairs, alterations and made-to-measure. Hems, zippers, evening dresses.`,
-    b: (a) => `Staying in ${a}, Antalya? Tailor with hotel pick-up: alterations, repairs, made-to-measure for men & women. Send a photo, get a price.`,
+    b: (a) => `Staying in ${a}, Antalya? Hotel pick-up tailor: trouser hemming, zipper replacement, evening dress alterations, repairs, men & women. Photo quote.`,
   },
   de: {
     a: (a) => `Schneider fürs Hotel in ${a}, Antalya: Abholung im Hotel für Änderungen, Reparaturen und Maßanfertigung. Hose kürzen, Reißverschluss, Abendkleid.`,
-    b: (a) => `Urlaub in ${a}, Antalya? Änderungsschneiderei mit Hotelabholung: ändern, reparieren, nach Maß nähen. Foto senden, Preis erhalten.`,
+    b: (a) => `Urlaub in ${a}, Antalya? Hotelabholung: Hose kürzen, Reißverschluss wechseln, Abendkleid ändern, Reparatur, Nähen für Damen & Herren. Foto senden.`,
   },
   ru: {
     a: (a) => `Портной с выездом в отель: ${a}, Анталья — ремонт, подгонка и пошив одежды. Подшив, молнии, вечерние платья. Забираем вещи из отеля.`,
-    b: (a) => `Отдыхаете: ${a}, Анталья? Ателье с забором из отеля — подгонка, ремонт, пошив на заказ. Пришлите фото — назовём цену.`,
+    b: (a) => `Отдыхаете: ${a}, Анталья? Забор из отеля: подшив брюк, замена молнии, вечерние платья, ремонт и пошив, мужская и женская. Цена по фото.`,
   },
 };
 
