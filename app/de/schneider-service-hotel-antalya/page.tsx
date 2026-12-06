@@ -103,7 +103,7 @@ const jsonLd = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(HOME_URL),
-  title: { absolute: 'Schneider kommt ins Hotel, Antalya · Reparatur, Nähen' },
+  title: { absolute: 'Schneider Antalya: Änderungsschneiderei im Hotel · Kürzen ab 4 €' },
   description: photoPrice('Schneiderei in der Nähe Ihres Hotels in Belek, Lara, Kemer, Side: Kürzen ab ₺200 (~4 €), Abholung und Lieferung, Dauer je nach Arbeit.', 'de'),
   keywords: [
     'mobiler Schneider Antalya','Schneider im Hotel Antalya','Schneiderservice Antalya Hotel',
