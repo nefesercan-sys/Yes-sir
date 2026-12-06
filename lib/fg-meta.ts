@@ -181,14 +181,14 @@ const FG_SERVICE: Record<string, Row> = {
     de: { t: "Ärmel kürzen: Sakko, Mantel, Hemd | Terzi Can", d: "Ärmel kürzen in Antalya bei Sakkos, Jacken, Mänteln, Hemden, Pullovern und Kleidern. Am selben Tag fertig, eilig 1–2 Stunden.", kw: ["Ärmel kürzen", "Sakko Ärmel kürzen", "Mantel Ärmel kürzen", "Hemd Ärmel kürzen"] },
   },
   "takim": {
-    en: { t: "Suit & Jacket Alteration: Sleeves, Waist | Terzi Can", d: "Suits and jackets altered in Antalya, men's and women's: sleeves shortened, waist taken in, shoulders corrected.", kw: ["suit alteration", "jacket alteration", "shorten jacket sleeves", "blazer alteration Antalya"] },
-    ru: { t: "Подгонка костюма и пиджака: рукава, талия | Terzi Can", d: "Подгонка костюмов и пиджаков в Анталье, мужских и женских: укоротить рукава, ушить талию, поправить плечи. С примеркой.", kw: ["подгонка костюма", "подгонка пиджака", "укоротить рукава пиджака"] },
-    de: { t: "Anzug & Sakko ändern: Ärmel, Taille, Schulter | Terzi Can", d: "Anzüge und Sakkos in Antalya für Herren und Damen: Ärmel kürzen, Taille enger machen, Schultern korrigieren.", kw: ["Anzug ändern", "Sakko ändern", "Ärmel kürzen Sakko"] },
+    en: { t: "Suit, Jacket & Vest Alteration, Sleeves | Terzi Can", d: "Suits, jackets and vests altered in Antalya, men's and women's: sleeves shortened, waist taken in, shoulders corrected.", kw: ["suit alteration", "jacket alteration", "shorten jacket sleeves", "blazer alteration Antalya", "vest alteration", "waistcoat alteration", "men and women jacket alteration"] },
+    ru: { t: "Подгонка костюма, пиджака, жилета | Terzi Can", d: "Подгонка костюмов, пиджаков и жилетов в Анталье, мужских и женских: укоротить рукава, ушить талию, поправить плечи.", kw: ["подгонка костюма", "подгонка пиджака", "укоротить рукава пиджака", "ушить жилет", "подгонка жилета"] },
+    de: { t: "Anzug, Sakko & Weste ändern, Ärmel | Terzi Can", d: "Anzüge, Sakkos und Westen in Antalya für Herren und Damen: Ärmel kürzen, Taille enger machen, Schultern korrigieren.", kw: ["Anzug ändern", "Sakko ändern", "Ärmel kürzen Sakko", "Weste ändern", "Weste enger machen"] },
   },
   "mont": {
-    en: { t: "Coat & Jacket Shortening, Taking In, Zipper Fix | Terzi Can", d: "Coat and jacket alteration in Antalya: shorten, take in, adjust sleeves and replace zippers. Hotel and home pick-up on WhatsApp.", kw: ["coat alteration", "shorten coat", "jacket zipper replacement Antalya"] },
-    ru: { t: "Куртка и пальто: укоротить, ушить, молния | Terzi Can", d: "Куртки и пальто в Анталье: укоротить, ушить, подогнать рукава, заменить молнию. Забор из отеля и с дома доступен.", kw: ["подгонка пальто", "укоротить куртку", "замена молнии на куртке Анталья"] },
-    de: { t: "Jacke & Mantel kürzen, Reißverschluss wechseln | Terzi Can", d: "Jacken und Mäntel in Antalya kürzen, enger machen, Ärmel anpassen, Reißverschluss wechseln.", kw: ["Mantel ändern", "Jacke kürzen", "Reißverschluss Jacke wechseln Antalya"] },
+    en: { t: "Coat & Jacket: Take In, Shorten, Sleeves | Terzi Can", d: "Coat, overcoat and jacket alteration in Antalya, men and women: take in, shorten, adjust sleeves, replace zippers. Hotel pick-up.", kw: ["coat alteration", "shorten coat", "jacket zipper replacement Antalya", "take in coat", "overcoat alteration", "shorten coat sleeves"] },
+    ru: { t: "Пальто и куртка: ушить, укоротить рукава | Terzi Can", d: "Пальто и куртки в Анталье, мужские и женские: ушить, укоротить, подогнать рукава, заменить молнию. Забор из отеля.", kw: ["подгонка пальто", "укоротить куртку", "замена молнии на куртке Анталья", "ушить пальто", "укоротить пальто", "укоротить рукава пальто"] },
+    de: { t: "Mantel & Jacke enger machen, Ärmel kürzen | Terzi Can", d: "Mäntel und Jacken in Antalya für Damen und Herren: enger machen, kürzen, Ärmel anpassen, Reißverschluss wechseln.", kw: ["Mantel ändern", "Jacke kürzen", "Reißverschluss Jacke wechseln Antalya", "Mantel enger machen", "Mantel kürzen", "Mantelärmel kürzen"] },
   },
   "gomlek": {
     en: { t: "Shirt Alteration: Take In, Shorten Sleeves | Terzi Can", d: "Shirts altered in Antalya for men and women: sides taken in, sleeves and length shortened, collar adjusted.", kw: ["shirt alteration", "take in shirt", "shorten shirt sleeves Antalya"] },
@@ -260,7 +260,7 @@ export const eurFromText = (lang: string, id: string): string => {
   return lang === 'en' ? `From ${p}` : lang === 'de' ? `Ab ${p}` : lang === 'ru' ? `От ${p}` : '';
 };
 const PHOTO: Record<L3, string> = { en: 'Price by photo on WhatsApp', ru: 'Цена по фото в WhatsApp', de: 'Preis per Foto über WhatsApp' };
-const OPEN_SHORT: Record<L3, string> = { en: 'open daily 08:00–23:00', ru: 'ежедневно 08:00–23:00', de: 'täglich 08:00–23:00' };
+const OPEN_SHORT: Record<L3, string> = { en: 'tailor near you, open daily 08:00–23:00', ru: 'портной рядом, ежедневно 08:00–23:00', de: 'Schneider in der Nähe, täglich 08:00–23:00' };
 
 /** Yakın bölge sayfası için elle yazılmış EN/RU/DE meta; kayıt yoksa undefined. */
 export function fgNearDistrict(lang: string, slug: string, name: string): FgMeta | undefined {
