@@ -137,7 +137,7 @@ export async function GET() {
         : undefined
       return LANGS.map((l) => ({ url: `${BASE_URL}${serviceUrl(l, sv)}`, priority: '0.78', freq: 'monthly', alt }))
     }),
-    ...HZ_IDS.flatMap((h) => (['es', 'fr', 'pl', 'uk', 'nl', 'ar'] as const).map((l) => ({ url: `${BASE_URL}${hzUrl(l, h)}`, priority: '0.70', freq: 'monthly', alt: Object.fromEntries(Object.entries(hzLanguages(h)).map(([k, v]) => [k, v.replace('https://swaphubs.com', BASE_URL)])) }))),
+    ...HZ_IDS.flatMap((h) => (['es', 'fr', 'pl', 'uk', 'nl', 'ar'] as const).map((l) => ({ url: `${BASE_URL}${hzUrl(l, h)}`, priority: '0.40', freq: 'monthly', alt: Object.fromEntries(Object.entries(hzLanguages(h)).map(([k, v]) => [k, v.replace('https://swaphubs.com', BASE_URL)])) }))),
     // Bölge sayfaları: tr = Türkçe asıl sayfa (varsa terzihizmeti'nde), en/ru/de = swaphubs (sayfa <head> kümesiyle aynı)
     ...DISTRICTS.flatMap((d) => {
       const tr = thTrDistrictUrl(d.slug) ?? `${BASE_URL}${districtUrl('tr', d)}`
@@ -154,15 +154,15 @@ export async function GET() {
     // 🧵 Keten özel dikim + Anavera Tekstil (4 dil, karşılıklı hreflang)
     ...(['keten', 'tekstil', 'acil', 'otel', 'etkinlik'] as const).flatMap((tp) => LANGS.map((l) => ({ url: `${BASE_URL}${TEKSTIL_URLS[tp][l]}`, priority: '0.80', freq: 'monthly', alt: tp === 'keten' || tp === 'tekstil' ? { ...hasAlt((x) => TEKSTIL_URLS[tp][x]), ...sixAlt(tp) } : hasAlt((x) => TEKSTIL_URLS[tp][x]) }))),
     // 🌍 Ek turist dilleri (ES/FR/PL/UK/NL/AR): tek tanıtım sayfası, kendi aralarında hreflang
-    ...ILANGS.map((l) => ({ url: `${BASE_URL}${iUrl(l)}`, priority: '0.70', freq: 'monthly', alt: Object.fromEntries(ILANGS.map((x) => [INTL[x].hreflang, `${BASE_URL}${iUrl(x)}`])) })),
+    ...ILANGS.map((l) => ({ url: `${BASE_URL}${iUrl(l)}`, priority: '0.40', freq: 'monthly', alt: Object.fromEntries(ILANGS.map((x) => [INTL[x].hreflang, `${BASE_URL}${iUrl(x)}`])) })),
     // 🧵 Hizmetler, kumaşlar ve yurt dışı sipariş rehberi (6 dil, kendi aralarında hreflang)
-    ...ILANGS.map((l) => ({ url: `${BASE_URL}${svcgUrl(l)}`, priority: '0.70', freq: 'monthly', alt: Object.fromEntries(ILANGS.map((x) => [INTL[x].hreflang, `${BASE_URL}${svcgUrl(x)}`])) })),
+    ...ILANGS.map((l) => ({ url: `${BASE_URL}${svcgUrl(l)}`, priority: '0.40', freq: 'monthly', alt: Object.fromEntries(ILANGS.map((x) => [INTL[x].hreflang, `${BASE_URL}${svcgUrl(x)}`])) })),
     // 🧵 Online terzi hizmeti: ES/FR/PL/UK/NL/AR yeni sayfalar (10 dilli karşılıklı hreflang + x-default; TR/EN/DE/RU sayfaları yukarıda)
-    ...ILANGS.map((l) => ({ url: `${BASE_URL}${ONLINE_PATH[l]}`, priority: '0.85', freq: 'weekly', alt: onlineLanguages(BASE_URL) })),
+    ...ILANGS.map((l) => ({ url: `${BASE_URL}${ONLINE_PATH[l]}`, priority: '0.60', freq: 'weekly', alt: onlineLanguages(BASE_URL) })),
     // 📏 Evde ölçü nasıl alınır? rehberi (10 dil, karşılıklı hreflang + x-default)
     ...OLCU_ALL.map((l) => ({ url: `${BASE_URL}${OLCU_PATH[l]}`, priority: '0.75', freq: 'monthly', alt: olcuLanguages(BASE_URL) })),
     // 🎽 Promosyon tekstili ve baskılı bez çanta rehberi (10 dil, karşılıklı hreflang + x-default)
-    ...KONU_IDS.flatMap((t) => ILANGS.map((l) => ({ url: `${BASE_URL}${konuUrl(l, t)}`, priority: '0.70', freq: 'monthly', alt: Object.fromEntries(Object.entries(konuLanguages(t)).map(([k, v]) => [k, v.replace('https://swaphubs.com', BASE_URL)])) }))),
+    ...KONU_IDS.flatMap((t) => ILANGS.map((l) => ({ url: `${BASE_URL}${konuUrl(l, t)}`, priority: '0.40', freq: 'monthly', alt: Object.fromEntries(Object.entries(konuLanguages(t)).map(([k, v]) => [k, v.replace('https://swaphubs.com', BASE_URL)])) }))),
     ...PROMO_ALL.map((x) => ({
       url: `${BASE_URL}${x.path}`, priority: '0.70', freq: 'monthly',
       alt: { ...Object.fromEntries(PROMO_ALL.map((y) => [y.hreflang, `${BASE_URL}${y.path}`])), 'x-default': `${BASE_URL}${PROMO_ALL[0].path}` },
@@ -170,7 +170,7 @@ export async function GET() {
     // 🧵 Siparişe özel dikim ve dünyaya kargo (10 dil, karşılıklı hreflang + x-default TR)
     ...OZEL_ALL.map((l) => ({ url: `${BASE_URL}${OZEL_PATH[l]}`, priority: '0.80', freq: 'monthly', alt: ozelLanguages(BASE_URL) })),
     // 🏨 Otel bölgesi derinlik sayfaları (6 dil × 6 bölge, bölge başına 6 dilli hreflang)
-    ...ZONE_SLUGS.flatMap((z) => ILANGS.map((l) => ({ url: `${BASE_URL}${zoneUrl(l, z)}`, priority: '0.65', freq: 'monthly', alt: zoneAltMap(z) }))),
+    ...ZONE_SLUGS.flatMap((z) => ILANGS.map((l) => ({ url: `${BASE_URL}${zoneUrl(l, z)}`, priority: '0.40', freq: 'monthly', alt: zoneAltMap(z) }))),
   ]
   // aynı adres iki kez gelmesin (Türkçe sayfalar mevcut rotalarla çakışabilir)
   const seen = new Set(terziSayfalar.map((x) => x.url))

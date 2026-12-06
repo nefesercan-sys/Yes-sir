@@ -3,6 +3,7 @@ import { BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL } from '@/lib/business'
 import { lastMod } from '@/lib/lastmod';
 import SpeakableSchema from '@/components/SpeakableSchema';
 import TerziClient from './TerziClient';
+import OtelTuristOne from '@/components/OtelTuristOne';
 import QuickActionBanner from '@/components/QuickActionBanner';
 import ReviewsBlock from '@/components/ReviewsBlock';
 import { reviewSchema } from '@/lib/reviews';
@@ -285,6 +286,7 @@ export default function TerziPage() {
         <QuickActionBanner lang="tr" />
       </div>
       <TerziClient gbp1={GBP_1} />
+      <div style={{ maxWidth: 1000, margin: '32px auto', padding: '0 16px' }}><OtelTuristOne /></div>
       <ReviewsBlock lang="tr" />
       <p style={{ maxWidth: 1000, margin: '0 auto 32px', padding: '0 16px', fontSize: 14, textAlign: 'center' }}>
         Terzi Can resmi sitesi: <a href="https://terzihizmeti.com.tr">terzihizmeti.com.tr</a>
