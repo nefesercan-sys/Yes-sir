@@ -15,6 +15,17 @@ export type OtelBolgesi = {
 
 export const OTEL_BOLGELERI: OtelBolgesi[] = [
   {
+    // Atölyenin (Hurma) bulunduğu ilçe: otel listesi yazılmaz (doğrulanmamış otel adı eklenmez), anlatım ilçe ve mahalleler üzerinden.
+    slug: 'konyaalti',
+    name: 'Konyaaltı',
+    hotels: [],
+    blurb: {
+      en: 'Konyaaltı is Antalya\'s beachside district and the home of our workshop in Hurma: hotels, apartment hotels and holiday flats along Konyaaltı Beach, in Liman, Uncalı and Gürsu.',
+      ru: 'Коньяалты — прибрежный район Антальи, где находится наше ателье (Хурма): отели, апарт-отели и квартиры для отдыха вдоль пляжа Коньяалты, в Лимане, Унджалы и Гюрсу.',
+      de: 'Konyaaltı ist Antalyas Strandbezirk und der Standort unserer Werkstatt in Hurma: Hotels, Apartmenthotels und Ferienwohnungen entlang des Konyaaltı-Strands, in Liman, Uncalı und Gürsu.',
+    },
+  },
+  {
     slug: 'belek',
     name: 'Belek',
     hotels: [
