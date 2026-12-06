@@ -4,9 +4,9 @@ import { OTEL_BOLGELERI } from '@/lib/otel-bolgeleri';
 import { HOTEL_BASE } from '@/lib/seo-data';
 
 const DILLER = [
-  { lang: 'en', base: HOTEL_BASE.en, ana: 'Hotel tailor in Antalya', bolge: (n: string) => `Hotel tailor ${n}`, diger: [['/online-tailor-service', 'Online tailor service']] },
-  { lang: 'ru', base: HOTEL_BASE.ru, ana: 'Портной в отель в Анталии', bolge: (n: string) => `Портной в отель: ${n}`, diger: [['/ru/atelie-antalya', 'Ателье в Анталии']] },
-  { lang: 'de', base: HOTEL_BASE.de, ana: 'Schneider-Service im Hotel in Antalya', bolge: (n: string) => `Schneider in ${n}`, diger: [['/de/online-schneiderservice-antalya', 'Online-Schneiderservice']] },
+  { lang: 'en', base: HOTEL_BASE.en, ana: 'Hotel tailor in Antalya', bolge: (n: string) => `Hotel tailor ${n}`, diger: [['/online-tailor-service', 'Online tailor service'], ['/en/tailor-services', 'All tailor services'], ['/en/tailor-services/trouser-alteration', 'Trouser alteration'], ['/en/tailor-services/skirt-hemming-alteration', 'Skirt hemming'], ['/en/urgent-clothing-repair-antalya', 'Urgent clothing repair'], ['/en/how-hotel-tailor-works-antalya', 'How hotel pick-up works'], ['/en/tailor-faq-antalya', 'Tailor FAQ']] },
+  { lang: 'ru', base: HOTEL_BASE.ru, ana: 'Портной в отель в Анталии', bolge: (n: string) => `Портной в отель: ${n}`, diger: [['/ru/atelie-antalya', 'Ателье в Анталии'], ['/ru/uslugi-portnogo', 'Все услуги ателье'], ['/ru/uslugi-portnogo/zamena-molnii', 'Замена молнии'], ['/ru/uslugi-portnogo/ukorochenie-rukavov', 'Укорочение рукавов'], ['/ru/srochnyy-remont-odezhdy-antalya', 'Срочный ремонт одежды'], ['/ru/kak-rabotaet-vyezdnoy-portnoy-antalya', 'Как работает выезд в отель'], ['/ru/chasto-zadavaemye-voprosy-portnoy-antalya', 'Вопросы и ответы']] },
+  { lang: 'de', base: HOTEL_BASE.de, ana: 'Schneider-Service im Hotel in Antalya', bolge: (n: string) => `Schneider in ${n}`, diger: [['/de/online-schneiderservice-antalya', 'Online-Schneiderservice'], ['/de/schneider-leistungen', 'Alle Schneider-Leistungen'], ['/de/schneider-leistungen/hose-aendern', 'Hose ändern'], ['/de/dringende-kleiderreparatur-antalya', 'Dringende Kleiderreparatur'], ['/de/so-funktioniert-hotel-schneider-antalya', 'So funktioniert der Hotel-Service'], ['/de/haeufige-fragen-schneider-antalya', 'Häufige Fragen']] },
 ] as const;
 
 const link = { display: 'inline-block', padding: '.55rem .9rem', border: '1px solid currentColor', borderRadius: 999, color: 'inherit', textDecoration: 'none', fontSize: '.9rem' } as const;
