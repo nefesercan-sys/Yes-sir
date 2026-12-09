@@ -40,6 +40,7 @@ import { DISTRICT_FACTS } from '@/lib/district-facts';
 import { CONTACT_URL } from '@/components/terzi/IletisimSayfasi';
 import { DURATION, SERVICE_RULE, BUSINESS, areaServedSchema, waUrl } from '@/lib/business';
 import { crossCanonical, thTrDistrictUrl } from '@/lib/cross-canonical';
+import { FG_SERVICE_DESC } from '@/lib/fg-service-desc';
 import { districtFaqItems, directAnswer, serviceRuleFor, processesFor, PROCESS, PROC_OF_SERVICE, pick, pickN, type ProcId } from '@/lib/bolge-icerik';
 import { jsonLdString } from '@/lib/json-ld';
 import TerziHizmetleriBolumu from '@/components/TerziHizmetleriBolumu';
@@ -444,7 +445,7 @@ function serviceCopy(lang: Lang, s: Service) {
   const d2 = lang === 'tr' ? desc : serviceKwDesc(lang, nm, 'b', desc);
   // Perde gibi giysi dışı işlerde yabancı dilde genel terzi metni yerine işe özel açıklama (terzihizmeti'nden farklı)
   const FG_DESC: Partial<Record<string, Partial<Record<Lang, string>>>> = { perde: { en: "Curtains shortened, re-hemmed and sewn in Antalya by Terzi Can: sheer and lined curtains. Send a photo and the length you want; price by fabric and metres.", ru: "Terzi Can в Анталье: укоротим и подошьём шторы, сошьём тюль и портьеры. Пришлите фото и нужную длину — цена по ткани и метражу.", de: "Terzi Can in Antalya: Gardinen kürzen, Säume neu nähen, Stores und Vorhänge nähen. Foto und Wunschlänge senden; Preis nach Stoff und Metern." } };
-  const own = lang !== 'tr' ? FG_DESC[s.id]?.[lang] : undefined;
+  const own = lang !== 'tr' ? (FG_DESC[s.id]?.[lang] ?? FG_SERVICE_DESC[s.id]?.[lang as 'en' | 'ru' | 'de']) : undefined;
   if (own) return { nm, title: swTitle, desc: own, kw: o?.kw ?? ([] as string[]) };
   if (o) return { nm, title: swTitle, desc: d2, kw: o.kw }; // swaphubs: açıklama terzihizmeti ile aynı olmasın
   return { nm, title: swTitle, desc: d2, kw: [] as string[] };
