@@ -372,7 +372,7 @@ export const SERVICES: Service[] = [
   {
     id: 'takim', icon: '🤵', time: 'repair',
     slug: { tr: 'takim-elbise-ceket-tadilati', en: 'suit-jacket-alteration', ru: 'podgonka-kostyuma-pidzhaka', de: 'anzug-sakko-aendern' },
-    name: { tr: 'Takım Elbise ve Ceket Tadilatı', en: 'Suit, Jacket & Vest Alteration', ru: 'Подгонка костюма, пиджака и жилета', de: 'Anzug, Sakko und Weste ändern' },
+    name: { tr: 'Takım Elbise ve Ceket Tadilatı', en: 'Suit & Jacket Alteration', ru: 'Подгонка костюма и пиджака', de: 'Anzug und Sakko ändern' },
     q: { tr: 'takım elbise tadilatı', en: 'suit alteration', ru: 'подгонка костюма', de: 'Anzug ändern' },
     intro: {
       tr: 'Takım elbise ve ceket daraltma, kısaltma, kol boyu ve omuz düzeltme işlerini yapıyoruz. Pantolon ve ceket birlikte ölçülür, bay ve bayan modeller için uygulanır.',
