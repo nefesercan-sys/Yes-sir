@@ -41,6 +41,20 @@ const LINK_GROUPS: { title: string; links: { href: string; label: string }[] }[]
     ],
   },
   {
+    title: "Tourists & hotel guests · Туристам · Für Urlauber",
+    links: [
+      { href: "/en/tailor-for-tourists-antalya", label: "Tailor for tourists: send a photo, get a quote (EN)" },
+      { href: "/ru/portnoy-dlya-turistov-antalya", label: "Портной для туристов: фото и цена (RU)" },
+      { href: "/de/schneider-fuer-urlauber-antalya", label: "Schneider für Urlauber: Foto senden, Preis erhalten (DE)" },
+      { href: "/en/hotel-tailor-antalya", label: "Hotel tailor Antalya, pickup and delivery (EN)" },
+      { href: "/ru/vyezdnoy-portnoy-antalya", label: "Выездной портной в отель, Анталья (RU)" },
+      { href: "/de/schneider-service-hotel-antalya", label: "Schneider-Service im Hotel, Antalya (DE)" },
+      { href: "/en/tailor-services", label: "Tailor services: hemming, zippers, alterations (EN)" },
+      { href: "/ru/uslugi-portnogo", label: "Услуги портного: подгонка, молнии, ремонт (RU)" },
+      { href: "/de/schneider-leistungen", label: "Schneider-Leistungen: Kürzen, Reißverschluss, Änderungen (DE)" },
+    ],
+  },
+  {
     title: "Özel dikim ve online",
     links: [
       { href: "/siparise-ozel-dikim-dunyaya-kargo", label: "Siparişe Özel Dikim ve Kargo" },
