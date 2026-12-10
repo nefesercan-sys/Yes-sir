@@ -135,7 +135,7 @@ export async function GET() {
       const alt = Object.keys(sx).length
         ? { ...Object.fromEntries(LANGS.map((x) => [x, `${BASE_URL}${serviceUrl(x, sv)}`])), ...Object.fromEntries(Object.entries(sx).map(([k, v]) => [k, v.replace('https://swaphubs.com', BASE_URL)])), 'x-default': `${BASE_URL}${serviceUrl('tr', sv)}` }
         : undefined
-      return LANGS.map((l) => ({ url: `${BASE_URL}${serviceUrl(l, sv)}`, priority: '0.78', freq: 'monthly', alt }))
+      return LANGS.map((l) => ({ url: `${BASE_URL}${serviceUrl(l, sv)}`, priority: l === 'tr' ? '0.78' : '0.90', freq: 'monthly', alt }))
     }),
     ...HZ_IDS.flatMap((h) => (['es', 'fr', 'pl', 'uk', 'nl', 'ar'] as const).map((l) => ({ url: `${BASE_URL}${hzUrl(l, h)}`, priority: '0.40', freq: 'monthly', alt: Object.fromEntries(Object.entries(hzLanguages(h)).map(([k, v]) => [k, v.replace('https://swaphubs.com', BASE_URL)])) }))),
     // Bölge sayfaları: tr = Türkçe asıl sayfa (varsa terzihizmeti'nde), en/ru/de = swaphubs (sayfa <head> kümesiyle aynı)
@@ -145,7 +145,7 @@ export async function GET() {
       // Kümede yer almayan sayfaya (ör. swaphubs'a özgü /terzi/konyaalti/hurma) bu küme verilmez
       return LANGS.filter((l) => isIndexable(l, d.slug)).map((l) => {
         const url = `${BASE_URL}${districtUrl(l, d)}`
-        const priority = l === 'tr' ? '0.70' : isTouristPriority(d.slug) ? '0.90' : '0.50'
+        const priority = l === 'tr' ? '0.70' : isTouristPriority(d.slug) ? '0.90' : '0.65'
         return { url, priority, freq: 'monthly', ...(Object.values(alt).includes(url) ? { alt } : {}) }
       })
     }),

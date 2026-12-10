@@ -155,10 +155,15 @@ export function titleJobs(title: string): string | null {
 // Başlıktaki Büyük Harfli iş adları cümle içinde küçük harfe çevrilir (Almancada isimler büyük harfle kalır).
 const lowerFirst = (lang: string, s: string) => (lang === 'de' ? s : s.toLocaleLowerCase(lang === 'tr' ? 'tr-TR' : lang));
 
+const fit158 = (...c: string[]) => c.find((x) => x.length <= 158) ?? c[c.length - 1];
 const AREA_JOBS: Partial<Record<KLang, Record<V, (a: string, j: string) => string>>> = {
   en: {
     a: (a, j) => `Tailor in ${a}, Antalya: ${j}. Clothing repairs, alterations and made-to-measure for men and women. Hotel pick-up.`,
-    b: (a, j) => `${a}, Antalya tailor: ${j}; alterations, repairs and made-to-measure, men & women. Send a photo, get a price.`,
+    b: (a, j) => fit158(
+      `${a}, Antalya tailor: ${j}. Trouser hemming, zipper replacement, waist taking-in, suits, dresses. Send a photo, get a price.`,
+      `${a}, Antalya tailor: ${j}. Hemming, zippers, waist taking-in. Send a photo, get a price.`,
+      `${a}, Antalya tailor: ${j}. Send a photo, get a price.`,
+    ),
   },
   de: {
     a: (a, j) => `Schneider in ${a}, Antalya: ${j}. Reparatur, Änderung und Maßanfertigung, Damen & Herren. Abholung im Hotel.`,
@@ -166,7 +171,11 @@ const AREA_JOBS: Partial<Record<KLang, Record<V, (a: string, j: string) => strin
   },
   ru: {
     a: (a, j) => `Портной и ателье: ${a}, Анталья — ${j}. Ремонт, подгонка и пошив одежды для мужчин и женщин. Забор из отеля.`,
-    b: (a, j) => `Ателье для района ${a} (Анталья): ${j}; ремонт, подгонка, пошив на заказ. Пришлите фото — назовём цену.`,
+    b: (a, j) => fit158(
+      `Ателье ${a}, Анталья: ${j}. Подшив брюк, замена молнии, ушивание в поясе, костюмы, платья. Пришлите фото — назовём цену.`,
+      `Ателье ${a}, Анталья: ${j}. Подшив брюк, замена молнии, ушивание. Пришлите фото — назовём цену.`,
+      `Ателье ${a}, Анталья: ${j}. Пришлите фото — назовём цену.`,
+    ),
   },
 };
 
