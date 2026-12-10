@@ -122,7 +122,7 @@ const RICH_EXT: Record<string, string[]> = {
   de: ['Kürzen, Reißverschluss, Taille enger.', 'Kürzen, Reißverschluss.'],
 };
 const RICH_SKIP: Record<string, RegExp> = {
-  tr: /paça|fermuar/iu, en: /hem|zip/i, ru: /подшив|молни/iu, de: /kürz|reißverschluss/i,
+  tr: /paça|fermuar/i, en: /hem|zip/i, ru: /подшив|молни/i, de: /kürz|reißverschluss/i,
 };
 export function richPhotoPrice(s: string, lang: string = 'tr'): string {
   const p = photoPrice(s, lang);
