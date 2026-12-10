@@ -32,7 +32,7 @@ const TODAY = lastMod('/ru/atelie-antalya', '2026-06-30')
 const OG_IMAGE = `${SITE_URL}/images/elbise-dikimi/antalya-terzi-kruvaze-elbise-dikimi.jpg`
 
 // Gerçek Google Maps kaydı (maps.app.goo.gl linkinden çözümlendi)
-// TERZİ - Antalya Tailor Service, Hurma, 07000 Konyaaltı/Antalya
+// TERZİ - Antalya Tailoring Service, Hurma, 07000 Konyaaltı/Antalya
 const GMAPS_SHORT_LINK = 'https://www.google.com/maps?cid=5846987472659818117'
 const GMAPS_DIRECTIONS = 'https://www.google.com/maps/dir/?api=1&destination=36.8572868,30.5970193'
 const GMAPS_PLACE_LINK = GMAPS_SHORT_LINK
@@ -98,7 +98,7 @@ const jsonLd = {
       '@type': 'LocalBusiness',
       ...reviewSchema(),
       '@id': `${PAGE_URL}#business`,
-      name: 'TERZİ - Antalya Tailor Service',
+      name: 'TERZİ - Antalya Tailoring Service',
       alternateName: ['Ателье Terzi Can', 'Портной Кан Анталья', 'Tailor Can Antalya'],
       description:
         'Профессиональное ателье в Анталье, район Коньяалты (Хурма). Ремонт и пошив одежды, подгонка по фигуре, замена молнии и фурнитуры, работа с кожей и плотными тканями, срочный ремонт.',
@@ -111,7 +111,7 @@ const jsonLd = {
       // DÜZELTME: uydurma adres yerine gerçek Maps kaydındaki adres.
       address: {
         '@type': 'PostalAddress',
-        streetAddress: 'Hurma Mahallesi',
+        streetAddress: 'Hurma Mahallesi 37. Cadde No 88',
         addressLocality: 'Konyaaltı',
         addressRegion: 'Antalya',
         postalCode: '07130',

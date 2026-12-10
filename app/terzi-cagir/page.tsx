@@ -30,7 +30,7 @@ const jsonLd = {
     {
       '@type': 'LocalBusiness',
       '@id': `${PAGE_URL}#business`,
-      name: 'TERZİ - Antalya Tailor Service',
+      name: 'TERZİ - Antalya Tailoring Service',
       alternateName: [
         'Antalya Terzi', 'Konyaaltı Terzi', 'Terzi Çağır Antalya',
         'Eve Gelen Terzi Antalya', 'Tailor Antalya', 'Портной Анталья',
@@ -42,7 +42,7 @@ const jsonLd = {
       priceRange: '₺₺',
       address: {
         '@type': 'PostalAddress',
-        streetAddress: 'Hurma Mahallesi',
+        streetAddress: 'Hurma Mahallesi 37. Cadde No 88',
         addressLocality: 'Konyaaltı',
         addressRegion: 'Antalya',
         postalCode: '07130',

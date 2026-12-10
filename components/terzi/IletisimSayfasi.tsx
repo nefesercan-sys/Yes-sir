@@ -22,7 +22,7 @@ type L4<T = string> = Record<Lang, T>;
 // ── Siteye özgü ayarlar ─────────────────────────────────────
 const SITE_CFG = {
   businessId: BUSINESS_ID,
-  businessName: 'TERZİ - Antalya Tailor Service', // Google profil adıyla birebir aynı
+  businessName: 'TERZİ - Antalya Tailoring Service', // Google profil adıyla birebir aynı
   image: `${SITE}/og/antalya-terzi-can-dikim-tamir-tadilat.jpg`,
   geo: { latitude: 36.8572868, longitude: 30.5970193 },
   sameAs: [BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL, MAPS, `https://wa.me/${PHONE_TEL.replace('+', '')}`, 'https://terzihizmeti.com.tr'],
@@ -286,7 +286,7 @@ function buildJsonLd(lang: Lang) {
         image: SITE_CFG.image,
         hasMap: MAPS,
         address: {
-          '@type': 'PostalAddress', streetAddress: 'Hurma Mahallesi', addressLocality: 'Konyaaltı',
+          '@type': 'PostalAddress', streetAddress: 'Hurma Mahallesi 37. Cadde No 88', addressLocality: 'Konyaaltı',
           addressRegion: 'Antalya', postalCode: '07130', addressCountry: 'TR',
         },
         geo: { '@type': 'GeoCoordinates', ...SITE_CFG.geo },

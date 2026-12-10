@@ -32,11 +32,11 @@ export const AREA_SERVED = ['Konyaaltı', 'Kemer', 'Hurma', 'Liman', 'Sarısu', 
 
 export const BUSINESS = {
   id: BUSINESS_ID,
-  name: 'TERZİ - Antalya Tailor Service', // Google profil adıyla birebir aynı
+  name: 'TERZİ - Antalya Tailoring Service', // Google profil adıyla birebir aynı
   legalShortName: 'Terzi Can',
   alternateName: [
     'Terzi Can',
-    'TERZİ Can Antalya Tailor Service',
+    'TERZİ Can Antalya Tailoring Service',
     'Terzi Can Antalya',
     'Tailor Can Antalya',
     'Портной Кан Анталья',
@@ -50,7 +50,7 @@ export const BUSINESS = {
   payments: 'Cash, Credit Card',
   image: `${SITE_URL}/og/antalya-terzi-can-dikim-tamir-tadilat.jpg`,
   address: {
-    streetAddress: 'Hurma Mahallesi',
+    streetAddress: 'Hurma Mahallesi 37. Cadde No 88',
     addressLocality: 'Konyaaltı',
     addressRegion: 'Antalya',
     postalCode: '07130',

@@ -35,12 +35,12 @@ const jsonLd = {
     {
       '@type': 'LocalBusiness',
       '@id': `${PARENT}#business`,
-      name: 'TERZİ - Antalya Tailor Service',
+      name: 'TERZİ - Antalya Tailoring Service',
       telephone: PHONE_E,
       url: PARENT,
       address: {
         '@type': 'PostalAddress',
-        streetAddress: 'Hurma Mahallesi',
+        streetAddress: 'Hurma Mahallesi 37. Cadde No 88',
         addressLocality: 'Konyaaltı',
         addressRegion: 'Antalya',
         postalCode: '07130',

@@ -114,7 +114,7 @@ const jsonLd = {
       '@type': 'LocalBusiness',
       ...reviewSchema(),
       '@id': `${SITE_URL}#business`,
-      name: 'TERZİ - Antalya Tailor Service',
+      name: 'TERZİ - Antalya Tailoring Service',
       alternateName: ['Terzi Can E-Terzi', 'Online Terzi Antalya', 'Terzi Can Tailor'],
       description:
         "Antalya'da teslim eden, yurt dışına kargoyla gönderen online özel terzi hizmeti. Abiye ve gelinlik tadilatı, takım elbise, üniforma dikimi.",
@@ -126,7 +126,7 @@ const jsonLd = {
       logo: 'https://swaphubs.com/terzi-can-antalya-terzi-logo.png',
       address: {
         '@type': 'PostalAddress',
-        streetAddress: 'Hurma Mahallesi',
+        streetAddress: 'Hurma Mahallesi 37. Cadde No 88',
         addressLocality: 'Konyaaltı',
         addressRegion: 'Antalya',
         postalCode: '07130',
@@ -164,7 +164,7 @@ const jsonLd = {
             availability: 'https://schema.org/InStock',
             priceCurrency: 'TRY',
             url: SITE_URL,
-            seller: { '@type': 'Organization', name: 'TERZİ - Antalya Tailor Service' },
+            seller: { '@type': 'Organization', name: 'TERZİ - Antalya Tailoring Service' },
             additionalType: 'https://schema.org/Service',
           },
           {
@@ -174,7 +174,7 @@ const jsonLd = {
             availability: 'https://schema.org/InStock',
             priceCurrency: 'TRY',
             url: SITE_URL,
-            seller: { '@type': 'Organization', name: 'TERZİ - Antalya Tailor Service' },
+            seller: { '@type': 'Organization', name: 'TERZİ - Antalya Tailoring Service' },
             additionalType: 'https://schema.org/Service',
           },
           {
@@ -184,7 +184,7 @@ const jsonLd = {
             availability: 'https://schema.org/InStock',
             priceCurrency: 'TRY',
             url: SITE_URL,
-            seller: { '@type': 'Organization', name: 'TERZİ - Antalya Tailor Service' },
+            seller: { '@type': 'Organization', name: 'TERZİ - Antalya Tailoring Service' },
             additionalType: 'https://schema.org/Service',
           },
           {
@@ -194,7 +194,7 @@ const jsonLd = {
             availability: 'https://schema.org/InStock',
             priceCurrency: 'TRY',
             url: SITE_URL,
-            seller: { '@type': 'Organization', name: 'TERZİ - Antalya Tailor Service' },
+            seller: { '@type': 'Organization', name: 'TERZİ - Antalya Tailoring Service' },
             additionalType: 'https://schema.org/Service',
           },
         ],

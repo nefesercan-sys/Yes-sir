@@ -60,7 +60,7 @@ const jsonLd = {
         'Eve Gelen Terzi Antalya','Otele Gelen Terzi Antalya',
       ],
       description: 'Выездной портной в Анталье. Приедем в ваш отель в Белеке, Ларе, Кемере и Сиде, а также в ближайших районах Антальи. Снятие мерок, пошив и доставка к вашей двери.',
-      provider: { '@type': 'LocalBusiness', '@id': `${PARENT_URL}#business`, name: 'TERZİ - Antalya Tailor Service', telephone: PHONE_E164 },
+      provider: { '@type': 'LocalBusiness', '@id': `${PARENT_URL}#business`, name: 'TERZİ - Antalya Tailoring Service', telephone: PHONE_E164 },
       areaServed: [
         {name:'Antalya'},{name:'Konyaaltı'},{name:'Muratpaşa'},
         {name:'Lara'},{name:'Belek'},{name:'Kemer'},{name:'Side'},{name:'Kepez'},
@@ -391,7 +391,7 @@ export default function VyezdnoyPortnoyAntalyaPage() {
           </div>
         </section>
       </main>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString({ '@context': 'https://schema.org', '@type': 'LocalBusiness', '@id': `${PARENT_URL}#business`, name: 'TERZİ - Antalya Tailor Service', url: PARENT_URL, telephone: PHONE_E164 }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString({ '@context': 'https://schema.org', '@type': 'LocalBusiness', '@id': `${PARENT_URL}#business`, name: 'TERZİ - Antalya Tailoring Service', url: PARENT_URL, telephone: PHONE_E164 }) }} />
       <p style={{ textAlign: 'center', padding: '1.5rem 1rem', margin: 0 }}>
         <a href="/ru/portnoy-dlya-turistov-antalya" style={{ color: '#8A6E3E', fontWeight: 700 }}>Отдыхаете в Анталье? Вопросы туристов о портном и ответы →</a>
       </p>
