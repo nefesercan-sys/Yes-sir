@@ -24,7 +24,7 @@ const OTELLER = [
   'Susesi Luxury Resort','Adam & Eve Hotel','Calista Luxury Resort',
   'TUI Magic Life Belek','Ela Quality Resort','Cornelia Diamond Golf Resort',
   'Maxx Royal Belek','Maxx Royal Kemer','Titanic Mardan Palace',
-  'Sheraton Cesme','Rixos Premium Belek','Crystal Sunset Luxury Resort',
+  'Rixos Premium Belek','Crystal Sunset Luxury Resort',
   'Fame Residence Lara','Akra Hotel','Hillside Su Hotel','Lara Barut Collection',
   'Concorde De Luxe Resort','Papillon Ayscha Resort','Limak Atlantis',
 ];
