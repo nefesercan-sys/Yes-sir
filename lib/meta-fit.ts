@@ -113,3 +113,26 @@ export function photoPrice(s: string, lang: string = 'tr', max?: number): string
 export function resimFiyat(s: string, max?: number): string {
   return photoPrice(s, 'tr', max);
 }
+
+/** Kısa kalan açıklamalara (<128 karakter) somut hizmet cümlesi ekler: fotoğraf cümlesinin önüne, 155'e sığıyorsa. */
+const RICH_EXT: Record<string, string[]> = {
+  tr: ["Paça ₺200'den, fermuar ₺300'den (KDV dahil).", 'Paça, fermuar, bel daraltma.'],
+  en: ['Hemming, zippers, waist taking-in.', 'Hems, zippers.'],
+  ru: ['Подшив, молнии, ушивание в талии.', 'Подшив, молнии.'],
+  de: ['Kürzen, Reißverschluss, Taille enger.', 'Kürzen, Reißverschluss.'],
+};
+const RICH_SKIP: Record<string, RegExp> = {
+  tr: /paça|fermuar/iu, en: /hem|zip/i, ru: /подшив|молни/iu, de: /kürz|reißverschluss/i,
+};
+export function richPhotoPrice(s: string, lang: string = 'tr'): string {
+  const p = photoPrice(s, lang);
+  const add = PHOTO_PRICE[lang]; const ext = RICH_EXT[lang];
+  if (!ext || !add || p.length >= 128 || RICH_SKIP[lang].test(p)) return p;
+  if (p.endsWith(add)) {
+    const head = p.slice(0, p.length - add.length).trim();
+    const pick = ext.find((e) => Array.from(`${head} ${e} ${add}`).length <= 155);
+    return pick ? `${head} ${pick} ${add}` : p;
+  }
+  const tail = ext.find((e) => Array.from(`${p} ${e}`).length <= 155); // fotoğraf cümlesi başka kalıpta: sona ekle
+  return tail ? `${p} ${tail}` : p;
+}

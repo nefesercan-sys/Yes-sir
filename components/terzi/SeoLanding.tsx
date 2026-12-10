@@ -17,7 +17,7 @@ import { bolgeMatrisiI18n, bolgeEkSssI18n, intlDistrictTitles } from '@/lib/bolg
 import QuickActionBanner from '@/components/QuickActionBanner';
 import { hzSixForService } from '@/lib/intl-hz';
 import { sixAlt } from '@/lib/intl-konu';
-import { fitDesc, phoneFirst, resimFiyat, photoPrice } from '@/lib/meta-fit';
+import { fitDesc, phoneFirst, resimFiyat, photoPrice, richPhotoPrice } from '@/lib/meta-fit';
 import type { Metadata } from 'next';
 import ReviewsBlock from '@/components/ReviewsBlock';
 import OrnekGorselSeridi from '@/components/terzi/OrnekGorselSeridi';
@@ -522,7 +522,7 @@ export function districtMetadata(lang: Lang, d: District): Metadata {
   return {
     metadataBase: new URL(SITE),
     title: { absolute: c.title },
-    description: photoPrice(c.desc, lang),
+    description: richPhotoPrice(c.desc, lang),
     keywords: Array.from(new Set(kw)),
     robots: !isIndexable(lang, d.slug)
       ? { index: false, follow: true }
@@ -541,7 +541,7 @@ export function serviceMetadata(lang: Lang, s: Service): Metadata {
   return {
     metadataBase: new URL(SITE),
     title: { absolute: c.title },
-    description: photoPrice(c.desc, lang),
+    description: richPhotoPrice(c.desc, lang),
     keywords: Array.from(new Set([
       ...c.kw,
       ...s.vars[lang],
