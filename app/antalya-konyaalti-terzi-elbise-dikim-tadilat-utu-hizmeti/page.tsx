@@ -25,7 +25,7 @@ const TODAY = lastMod('/antalya-konyaalti-terzi-elbise-dikim-tadilat-utu-hizmeti
 const OG_IMAGE = `${BASE_URL}/og/antalya-terzi-can-dikim-tamir-tadilat.jpg`;
 
 // ── Google Business Profile (tek konum: Hurma, Konyaaltı) ─────────────────
-const GBP1_NAME   = 'TERZİ - Antalya Tailor Service';
+const GBP1_NAME   = 'TERZİ - Antalya Tailoring Service';
 const GBP1_MAPS   = 'https://www.google.com/maps?cid=5846987472659818117';
 const GBP1_EMBED  = 'https://www.google.com/maps?cid=5846987472659818117&z=17&output=embed';
 const GBP1_DIR    = 'https://www.google.com/maps/dir/?api=1&destination=36.8572868,30.5970193';
@@ -96,14 +96,14 @@ const jsonLd = {
       ...reviewSchema(),
       additionalType: ['https://schema.org/SewingService'],
       '@id': `${TERZI_URL}#business`,
-      name: 'TERZİ - Antalya Tailor Service',
+      name: 'TERZİ - Antalya Tailoring Service',
       alternateName: [GBP1_NAME, 'Tailor Can Antalya', 'Портной Кан Анталья'],
       description: 'Elbise dikimi, tamiri, tadilatı, fermuar değişimi, bel/paça ayarlama, elbise daraltma, elbise boyu kısaltma. Bay, bayan, çocuk kıyafetleri. Konyaaltı Hurma, Liman, Sarısu, Gürsu, Uncalı bölgesine adrese servis.',
       url: TERZI_URL, telephone: PHONE_TEL, priceRange: '₺₺',
       currenciesAccepted: 'TRY, EUR, USD, RUB', paymentAccepted: 'Cash, Credit Card',
       image: OG_IMAGE, hasMap: GBP1_MAPS,
       sameAs: [BING_PLACES_URL, YANDEX_MAPS_URL, INSTAGRAM_URL, GBP1_MAPS, `https://wa.me/${PHONE_TEL.replace('+','')}`],
-      address: { '@type': 'PostalAddress', streetAddress: 'Hurma Mahallesi', addressLocality: 'Konyaaltı', addressRegion: 'Antalya', postalCode: '07130', addressCountry: 'TR' },
+      address: { '@type': 'PostalAddress', streetAddress: 'Hurma Mahallesi 37. Cadde No 88', addressLocality: 'Konyaaltı', addressRegion: 'Antalya', postalCode: '07130', addressCountry: 'TR' },
       geo: { '@type': 'GeoCoordinates', latitude: 36.8572868, longitude: 30.5970193 },
       openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday', 'Sunday'], opens: '08:00', closes: '23:00' }],
       areaServed: ['Hurma','Liman','Uncalı','Sarısu','Gürsu','Meltem','Göbi','Çakırlar','Öğretmenevleri','Konyaaltı','Antalya','Lara','Belek','Kemer'].map(n => ({ '@type': 'Place', name: n })),

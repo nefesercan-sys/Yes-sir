@@ -6,7 +6,7 @@ const grep = (re) => { try { return execSync(`git grep -nE ${JSON.stringify(re)}
 const hata = [];
 // swaphubs.com'un tek Google profili cid=5846987472659818117; ana profil (…2624) ve eski kısa bağlantı kalmamalı
 for (const l of grep('6436895271281342624|CaC4HSUlclRZEAE')) hata.push(`Eski Google profili: ${l}`);
-// İşletme adı Google profilindeki gibi: "TERZİ - Antalya Tailor Service"
+// İşletme adı Google profilindeki gibi: "TERZİ - Antalya Tailoring Service"
 for (const l of grep('TERZİ Can - Antalya Tailor')) hata.push(`Eski işletme adı: ${l}`);
 // lastmod.json geçerli ve tarihler YYYY-MM-DD
 const d = JSON.parse(readFileSync('lib/lastmod.json', 'utf8'));

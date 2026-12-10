@@ -15,7 +15,7 @@ const PAGE_URL        = `${BASE_URL}/ru/atelie-antalya-online`;
 const PHONE_DISPLAY   = '+90 531 898 64 18';
 const PHONE_TEL       = '+905318986418';
 const WA_NUMBER       = '905318986418';
-const GBP_NAME        = 'TERZİ - Antalya Tailor Service';
+const GBP_NAME        = 'TERZİ - Antalya Tailoring Service';
 const MAPS_URL        = 'https://www.google.com/maps?cid=5846987472659818117';
 const MAPS_SHORT      = 'https://www.google.com/maps?cid=5846987472659818117';
 const MAPS_DIRECTIONS = 'https://www.google.com/maps/dir/?api=1&destination=36.8572868,30.5970193';

@@ -534,9 +534,9 @@ export default function OnlineSchneiderClient({
             <div className="omap-card">
               <iframe src={gbpEmbed1} width="100%" height="240" style={{ border: 0, display: 'block' }}
                 allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade"
-                title={gbpName1 || "TERZİ - Antalya Tailor Service"} />
+                title={gbpName1 || "TERZİ - Antalya Tailoring Service"} />
               <div className="omap-info">
-                <div className="omap-name">{gbpName1 || "TERZİ - Antalya Tailor Service"}</div>
+                <div className="omap-name">{gbpName1 || "TERZİ - Antalya Tailoring Service"}</div>
                 <div className="omap-addr">📍 {gbpAddr1 || "Hurma Mahallesi, 07130 Konyaaltı / Antalya"}</div>
                 <div className="omap-btns">
                   <a href={gbpMaps1} target="_blank" rel="noopener noreferrer" className="omap-btn omap-btn-maps">🗺️ Maps</a>

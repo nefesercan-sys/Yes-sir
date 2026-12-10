@@ -61,7 +61,7 @@ const jsonLd = {
         'Eve Gelen Terzi Antalya','Otele Gelen Terzi Antalya',
       ],
       description: 'Mobiler Schneiderservice in Antalya. Wir kommen zu Ihrem Hotel in Belek, Lara, Kemer, Side und nahegelegene Bezirke. Maßnehmen, Änderung und Lieferung direkt zu Ihnen.',
-      provider: { '@type': 'LocalBusiness', '@id': `${PARENT_URL}#business`, name: 'TERZİ - Antalya Tailor Service', telephone: PHONE_E164 },
+      provider: { '@type': 'LocalBusiness', '@id': `${PARENT_URL}#business`, name: 'TERZİ - Antalya Tailoring Service', telephone: PHONE_E164 },
       areaServed: [
         {name:'Antalya'},{name:'Konyaaltı'},{name:'Muratpaşa'},
         {name:'Lara'},{name:'Belek'},{name:'Kemer'},{name:'Side'},{name:'Kepez'},
@@ -393,7 +393,7 @@ export default function SchneiderServiceHotelAntalyaPage() {
           </div>
         </section>
       </main>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString({ '@context': 'https://schema.org', '@type': 'LocalBusiness', '@id': `${PARENT_URL}#business`, name: 'TERZİ - Antalya Tailor Service', url: PARENT_URL, telephone: PHONE_E164 }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString({ '@context': 'https://schema.org', '@type': 'LocalBusiness', '@id': `${PARENT_URL}#business`, name: 'TERZİ - Antalya Tailoring Service', url: PARENT_URL, telephone: PHONE_E164 }) }} />
       <p style={{ textAlign: 'center', padding: '1.5rem 1rem', margin: 0 }}>
         <a href="/de/schneider-fuer-urlauber-antalya" style={{ color: '#8A6E3E', fontWeight: 700 }}>Urlaub in Antalya? Fragen von Urlaubern an den Schneider →</a>
       </p>
