@@ -1,9 +1,16 @@
 # Sitemap tarihlerini (lastmod) günceller: siteyi derler, çalıştırır, her sayfanın içeriğini önceki özetle karşılaştırır,
 # değişen sayfaların tarihini bugüne çeker ve lib/lastmod.json + lib/lastmod-hashes.json dosyalarını main'e kaydeder.
-# Kullanım (telefondan): GitHub → Actions → "Sitemap tarihlerini güncelle" → Run workflow.
-# İçerik değiştiren bir PR birleştirildikten ve Vercel yayını bittikten sonra çalıştırın.
+# Otomatik çalışır: main'e her birleştirmeden sonra ve her gece bir kez. Elle de çalıştırılabilir (Actions → Run workflow).
+# Tarih dosyalarının kendi kaydı bu iş akışını yeniden tetiklemez (paths-ignore).
 name: Sitemap tarihlerini güncelle
 on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'lib/lastmod.json'
+      - 'lib/lastmod-hashes.json'
+  schedule:
+    - cron: '17 2 * * *'
   workflow_dispatch:
 permissions:
   contents: write
