@@ -4,6 +4,7 @@
 // Mahalle listesi ve bağlı ilçe: lib/turkiye-lokasyonlar.ts (MAHALLE_ILCE).
 // ============================================================
 import type { Metadata } from 'next';
+import { BUSINESS_REF } from '@/lib/business';
 import { fitDesc } from '@/lib/meta-fit';
 import { notFound } from 'next/navigation';
 import FaqBlock from '@/components/FaqBlock';
@@ -61,7 +62,7 @@ export async function MahallePage({ ilce, params }: { ilce: MahalleIlce } & Maha
     '@context': 'https://schema.org',
     '@graph': [
       { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: `${m.ad} Terzi — ${I.ad}, Antalya`, inLanguage: 'tr', isPartOf: { '@id': `${SITE_URL}/#website` }, about: { '@id': `${url}#service` }, breadcrumb: { '@id': `${url}#breadcrumb` } },
-      { '@type': 'Service', '@id': `${url}#service`, name: `${m.ad} terzi ve tadilat hizmeti`, serviceType: 'Terzilik ve tadilat', provider: { '@id': BUSINESS_ID }, areaServed: { '@type': 'Place', name: `${m.ad}, ${I.ad}, Antalya` }, description: m.blurb },
+      { '@type': 'Service', '@id': `${url}#service`, name: `${m.ad} terzi ve tadilat hizmeti`, serviceType: 'Terzilik ve tadilat', provider: BUSINESS_REF, areaServed: { '@type': 'Place', name: `${m.ad}, ${I.ad}, Antalya` }, description: m.blurb },
       { '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Terzi Can Antalya', item: TERZI_URL },
         { '@type': 'ListItem', position: 2, name: `${I.ad} terzi`, item: `${SITE_URL}/terzi/antalya/${ilce}` },
