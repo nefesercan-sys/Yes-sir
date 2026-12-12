@@ -1,0 +1,53 @@
+# Sitemap tarihlerini (lastmod) günceller: siteyi derler, çalıştırır, her sayfanın içeriğini önceki özetle karşılaştırır,
+# değişen sayfaların tarihini bugüne çeker ve lib/lastmod.json + lib/lastmod-hashes.json dosyalarını main'e kaydeder.
+# Otomatik çalışır: main'e her birleştirmeden sonra ve her gece bir kez. Elle de çalıştırılabilir (Actions → Run workflow).
+# Tarih dosyalarının kendi kaydı bu iş akışını yeniden tetiklemez (paths-ignore).
+name: Sitemap tarihlerini güncelle
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'lib/lastmod.json'
+      - 'lib/lastmod-hashes.json'
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: lastmod
+  cancel-in-progress: false
+jobs:
+  lastmod:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - name: Siteyi başlat
+        run: |
+          npx next start -p 3100 > /tmp/next.log 2>&1 &
+          for i in $(seq 1 60); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' http://localhost:3100/ || true)
+            [ "$code" = "200" ] && exit 0
+            sleep 2
+          done
+          echo "Site başlamadı"; tail -50 /tmp/next.log; exit 1
+      - name: Tarihleri güncelle
+        run: node scripts/lastmod.mjs http://localhost:3100
+      - name: Kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lib/lastmod.json lib/lastmod-hashes.json
+          if git diff --cached --quiet; then echo "Değişen sayfa yok."; exit 0; fi
+          git commit -m "Sitemap tarihleri güncellendi (lastmod)"
+          git pull --rebase origin main
+          git push origin HEAD:main
