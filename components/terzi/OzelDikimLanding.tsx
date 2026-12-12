@@ -1,6 +1,7 @@
 // swaphubs.com — "Siparişe özel dikim, dünyaya kargo" sayfası (10 dil). Veri: lib/ozel-dikim.ts. Sunucu bileşeni; talep formu istemci bileşenidir.
 // Yapay zeka/sesli arama için: kısa cevap + telefon (düz metin) + tel: + önceden doldurulmuş wa.me.
 import ReviewsBlock from '@/components/ReviewsBlock';
+import { BUSINESS_REF } from '@/lib/business';
 import { lastMod } from '@/lib/lastmod';
 import QuickActionBanner from '@/components/QuickActionBanner';
 import Link from 'next/link';
@@ -34,7 +35,7 @@ export function ozelJsonLd(lang: OzelLang) {
     '@graph': [
       {
         '@type': 'WebPage', '@id': `${url}#webpage`, url, name: c.title, description: c.desc, inLanguage: lang,
-        dateModified: lastMod(url, UPDATED), about: { '@id': BUSINESS_ID }, primaryImageOfPage: { '@type': 'ImageObject', url: OG_DEFAULT },
+        dateModified: lastMod(url, UPDATED), about: BUSINESS_REF, primaryImageOfPage: { '@type': 'ImageObject', url: OG_DEFAULT },
         breadcrumb: { '@id': `${url}#breadcrumb` },
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['#hero-h', '.hero-desc', '.short-answer'] },
       },
@@ -47,7 +48,7 @@ export function ozelJsonLd(lang: OzelLang) {
       },
       {
         '@type': 'Service', '@id': `${url}#service`, name: c.svcName, description: c.svcDesc, url, inLanguage: lang,
-        serviceType: 'Made-to-measure clothing', provider: { '@id': BUSINESS_ID },
+        serviceType: 'Made-to-measure clothing', provider: BUSINESS_REF,
         areaServed: [{ '@type': 'City', name: 'Antalya' }, { '@type': 'Place', name: 'International shipping' }],
         availableChannel: { '@type': 'ServiceChannel', serviceUrl: url, servicePhone: { '@type': 'ContactPoint', telephone: PHONE_TEL, contactType: 'customer service', availableLanguage: ['tr', 'en', 'ru', 'de', 'es', 'fr', 'pl', 'uk', 'nl', 'ar'] } },
       },

@@ -1,6 +1,7 @@
 // swaphubs.com — Ek turist dilleri için rehber sayfası (veri: lib/intl.ts). Sunucu bileşeni, stil inline.
 // terzihizmeti.com.tr'deki tanıtım sayfalarından farklı: bilgi niyetli rehber (sorunlar, hazırlık listesi, adımlar, SSS).
 import ReviewsBlock from '@/components/ReviewsBlock';
+import { BUSINESS_REF } from '@/lib/business';
 import { OLCU, OLCU_PATH } from '@/lib/intl-olcu';
 import { lastMod } from '@/lib/lastmod';
 import { HZ, HZ_IDS, HZ_UI, hzUrl } from '@/lib/intl-hz';
@@ -30,7 +31,7 @@ export function intlJsonLd(lang: ILang) {
         '@type': 'Article', '@id': `${url}#article`, headline: c.h1, description: c.desc, url, inLanguage: lang,
         dateModified: lastMod(url, UPDATED), image: OG_DEFAULT, mainEntityOfPage: url,
         author: { '@type': 'Organization', name: 'Terzi Can', url: SITE }, publisher: { '@type': 'Organization', name: 'Terzi Can', url: SITE },
-        about: { '@id': BUSINESS_ID },
+        about: BUSINESS_REF,
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['#hero-h', '.hero-desc'] },
       },
       {

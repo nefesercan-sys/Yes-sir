@@ -1,6 +1,7 @@
 // swaphubs.com — "Online terzi hizmeti" sayfası (ES/FR/PL/UK/NL/AR). Veri: lib/intl-online.ts. Sunucu bileşeni.
 // Yapay zeka/sesli arama için: kısa cevap + telefon (düz metin) + tel: + önceden doldurulmuş wa.me, sayfanın üstünde ve altında.
 import ReviewsBlock from '@/components/ReviewsBlock';
+import { BUSINESS_REF } from '@/lib/business';
 import { lastMod } from '@/lib/lastmod';
 import QuickActionBanner from '@/components/QuickActionBanner';
 import Link from 'next/link';
@@ -24,7 +25,7 @@ export function onlineJsonLd(lang: ILang) {
     '@graph': [
       {
         '@type': 'WebPage', '@id': `${url}#webpage`, url, name: c.title, description: c.desc, inLanguage: lang,
-        dateModified: lastMod(url, UPDATED), about: { '@id': BUSINESS_ID }, primaryImageOfPage: { '@type': 'ImageObject', url: OG_DEFAULT },
+        dateModified: lastMod(url, UPDATED), about: BUSINESS_REF, primaryImageOfPage: { '@type': 'ImageObject', url: OG_DEFAULT },
         isPartOf: { '@id': `${SITE}${iUrl(lang)}#article` },
         breadcrumb: { '@id': `${url}#breadcrumb` },
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['#hero-h', '.hero-desc', '.short-answer'] },
@@ -39,7 +40,7 @@ export function onlineJsonLd(lang: ILang) {
       },
       {
         '@type': 'Service', '@id': `${url}#service`, name: c.svcName, description: c.svcDesc, url, inLanguage: lang,
-        serviceType: 'Tailoring', provider: { '@id': BUSINESS_ID },
+        serviceType: 'Tailoring', provider: BUSINESS_REF,
         areaServed: { '@type': 'City', name: 'Antalya' },
         availableChannel: { '@type': 'ServiceChannel', serviceUrl: url, servicePhone: { '@type': 'ContactPoint', telephone: PHONE_TEL, contactType: 'customer service', availableLanguage: ['tr', 'en', 'ru', 'de', 'es', 'fr', 'pl', 'uk', 'nl', 'ar'] } },
       },

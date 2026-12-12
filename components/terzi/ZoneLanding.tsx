@@ -1,5 +1,6 @@
 // swaphubs.com — Otel bölgesi derinlik sayfası (ES/FR/PL/UK/NL/AR). Veri: lib/intl-zones.ts. Sunucu bileşeni, stil inline.
 import YakinTerziBlok from '@/components/terzi/YakinTerziBlok';
+import { BUSINESS_REF } from '@/lib/business';
 import QuickActionBanner from '@/components/QuickActionBanner';
 import { lastMod } from '@/lib/lastmod';
 import { ZONE_H1, zoneH1Index } from '@/lib/zone-h1';
@@ -29,13 +30,13 @@ export function zoneJsonLd(lang: ILang, zone: ZoneSlug) {
     '@graph': [
       {
         '@type': 'WebPage', '@id': `${url}#webpage`, url, name: c.title(z.name), description: c.desc(z.name), inLanguage: lang,
-        dateModified: lastMod(url, UPDATED), about: { '@id': BUSINESS_ID }, primaryImageOfPage: { '@type': 'ImageObject', url: OG_DEFAULT },
+        dateModified: lastMod(url, UPDATED), about: BUSINESS_REF, primaryImageOfPage: { '@type': 'ImageObject', url: OG_DEFAULT },
         isPartOf: { '@id': `${SITE}${iUrl(lang)}#article` },
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['#hero-h', '.hero-desc'] },
       },
       {
         '@type': 'Service', '@id': `${url}#service`, serviceType: 'Clothing alterations and tailoring', name: c.h1(z.name),
-        provider: { '@id': BUSINESS_ID }, areaServed: { '@type': 'Place', name: `${z.name}, Antalya` }, inLanguage: lang,
+        provider: BUSINESS_REF, areaServed: { '@type': 'Place', name: `${z.name}, Antalya` }, inLanguage: lang,
         availableChannel: { '@type': 'ServiceChannel', serviceUrl: url, servicePhone: PHONE_TEL },
       },
       {

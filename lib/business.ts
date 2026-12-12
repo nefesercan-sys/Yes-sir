@@ -65,6 +65,15 @@ export const BUSINESS = {
 } as const;
 
 /** schema.org areaServed düğümleri (tek işletme varlığında kullanılır). */
+/** Başka düğümlerden (about/provider) işletmeye referans: @id + ad + telefon, böylece telefon her sayfanın şemasında bulunur. */
+export const BUSINESS_REF = {
+  '@type': 'LocalBusiness',
+  '@id': BUSINESS_ID,
+  name: BUSINESS.name,
+  telephone: PHONE_E164,
+  url: `${SITE_URL}/terzi`,
+} as const;
+
 export const areaServedSchema = () => AREA_SERVED.map((name) => ({ '@type': name === 'Antalya' ? 'City' : 'Place', name }));
 
 
