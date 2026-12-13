@@ -452,6 +452,19 @@ function serviceCopy(lang: Lang, s: Service) {
 }
 
 function serviceFaq(lang: Lang, s: Service): [string, string][] {
+  const base = serviceFaqBase(lang, s);
+  if (!s.damage) return base;
+  const nm0 = s.name[lang];
+  const extra: Record<Lang, [string, string]> = {
+    tr: [`${nm0} içinde yanık, delik ya da yırtık tamiri var mı?`, "Var. Yırtık, sökük, yanık ve delikler çoğunlukla onarılabilir; olup olmayacağı kumaşa, astara ve hasarın boyutuna bağlıdır, fotoğraftan değerlendiririz. Fotoğrafı WhatsApp'tan gönderin, fiyatı söyleyelim."],
+    en: ['Can burns, holes and tears be repaired?', 'Often, yes. Tears, open seams, burns and holes can usually be mended; it depends on the fabric, lining and size of the damage, which we judge from a photo. Send a photo on WhatsApp for a price.'],
+    ru: ['Можно ли починить прожог, дыру или разрыв?', 'Чаще всего да. Разрывы, распоротые швы, прожоги и дыры обычно удаётся починить; это зависит от ткани, подкладки и размера повреждения, смотрим по фото. Пришлите фото в WhatsApp, назовём цену.'],
+    de: ['Lassen sich Brandlöcher, Löcher und Risse reparieren?', 'Meistens ja. Risse, offene Nähte, Brandlöcher und Löcher lassen sich in der Regel ausbessern; das hängt von Stoff, Futter und Größe des Schadens ab, den wir per Foto beurteilen. Senden Sie ein Foto per WhatsApp, wir nennen den Preis.'],
+  };
+  return [...base, extra[lang]];
+}
+
+function serviceFaqBase(lang: Lang, s: Service): [string, string][] {
   const nm = s.name[lang];
   const price = priceOf(lang, s);
   const time = timeOf(lang, s);
@@ -935,7 +948,7 @@ const HIZMET_GORSEL: Record<string, GorselAnahtar[]> = {
   fermuar: ['polar-yelek', 'kadin-trenckot-atolye'],
   'elbise-dikim': ['abiye-elbise-atolye', 'keten-blazer-atolye', 'manken-bej-ceket'], 'ozel-dikim': ['abiye-elbise-atolye', 'keten-blazer-atolye', 'manken-bej-ceket'],
   'elbise-tamir': ['abiye-elbise-atolye', 'abiye-askida'], 'gece-kiyafeti': ['abiye-elbise-atolye', 'abiye-askida'], 'gelinlik-abiye': ['abiye-askida', 'abiye-elbise-atolye'],
-  takim: ['erkek-takim-olcu', 'manken-palto-takim'], mont: ['erkek-palto-atolye', 'palto-yaka-detay', 'kadin-trenckot-atolye'],
+  takim: ['erkek-takim-olcu', 'manken-palto-takim'], ceket: ['erkek-takim-olcu', 'manken-bej-ceket'], mont: ['erkek-palto-atolye', 'palto-yaka-detay', 'kadin-trenckot-atolye'],
   abiye: ['abiye-elbise-atolye', 'abiye-askida', 'manken-bej-ceket'], pantolon: ['yun-pantolon-metre', 'keten-pantolon-katli'], kol: ['erkek-takim-olcu', 'beyaz-gomlek-katli', 'palto-yaka-detay'],
   gomlek: ['beyaz-gomlek-katli', 'erkek-gomlek-atolye'], tisort: ['sweatshirt-katli'], etek: ['pilili-etek'],
   'kiyafet-tamiri': ['erkek-takim-olcu', 'beyaz-gomlek-katli', 'pilili-etek'], beden: ['erkek-takim-olcu', 'beyaz-gomlek-katli', 'pilili-etek'],
@@ -1011,6 +1024,7 @@ export function ServicePage({ lang, s }: { lang: Lang; s: Service }) {
             {TOURIST_LEAD[s.id] && <p style={{ fontSize: '.92rem', lineHeight: 1.75, color: 'rgba(255,255,255,.82)', margin: '0 0 1rem' }}>{s.intro[lang]}</p>}
             <div className="sl-howto-list">
               <div className="sl-howto-item"><div className="sl-howto-t">{u.time}</div><div className="sl-howto-d">{timeOf(lang, s)}</div></div>
+              {lang === 'tr' && s.rows?.tr?.map(([k, v]) => (<div className="sl-howto-item" key={k}><div className="sl-howto-t">{k}</div><div className="sl-howto-d">{v}</div></div>))}
               {price && (<div className="sl-howto-item"><div className="sl-howto-t">{u.price}</div><div className="sl-howto-d">{price}</div></div>)}
             </div>
             <h3 style={{ fontSize: '1rem', fontWeight: 700, margin: '1.4rem 0 .3rem', color: '#C9A96E' }}>{PROCESS[PROC_OF_SERVICE[s.id] ?? 'kiyafet-tamiri'][lang].h}</h3>
