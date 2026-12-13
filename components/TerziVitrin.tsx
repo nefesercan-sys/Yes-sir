@@ -261,10 +261,11 @@ export default function TerziVitrin() {
               ))}
             </ul>
           </nav>
-          <h1 id="terzi-vitrin-baslik">Antalya&apos;da Terzi Can: terzi dikim, tamir ve tadilat</h1>
+          <h1 id="terzi-vitrin-baslik">Antalya&apos;da Terzi Can: bay bayan terzi dikim, tamir ve tadilat</h1>
           <p className="tv-lead">
             Terzi Can, Konyaaltı Hurma&apos;daki atölyesinde 2006&apos;dan beri Antalya&apos;da tadilat ve dikim işleri yapar.
             Kıyafetin fotoğrafını WhatsApp&apos;tan gönderin; iş netleşince fiyatı ve teslim zamanını söyleriz.
+            Bay bayan elbise dikimi, tamiri ve tadilatı; pantolon, ceket, palto, yelek, mont, etek, gömlek ve şort tamiri ve tadilatı yapılır.
           </p>
           <div className="tv-actions">
             <a className="tv-btn tv-wa" href={wa} rel="noopener">WhatsApp&apos;tan yazın</a>
@@ -318,6 +319,11 @@ export default function TerziVitrin() {
                 <li>Paça, bel, kol ve boy kısaltma-daraltma</li>
                 <li>Fermuar değişimi ve tamiri</li>
                 <li>Deri ve mont tadilatı</li>
+                <li>Bay ve bayan elbise dikimi, tamiri ve tadilatı</li>
+                <li>Pantolon paça kısaltma, bel daraltma</li>
+                <li>Ceket ve palto tamiri, daraltma, kol kısaltma</li>
+                <li>Yelek, mont, etek, gömlek ve şort tamiri ve tadilatı</li>
+                <li>Perde kısaltma</li>
               </ul>
               <div className="tv-actions">
                 <Link className="tv-btn tv-detail" href="/terzi" aria-label="Terzi Can sayfası, detaylar">Detaylar</Link>
