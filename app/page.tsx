@@ -2,13 +2,12 @@ import TerziVitrin from "@/components/TerziVitrin";
 import { OG_IMAGES, OG_IMAGE_URL, SITE_URL, businessCore } from '@/lib/business';
 import type { Metadata } from "next";
 
-import { resimFiyat } from '@/lib/meta-fit';
 // SEO standardı: www kaldırıldı, sitemap ve canonical ile %100 uyumlu hale getirildi
 const BASE = "https://swaphubs.com";
 
 export const metadata: Metadata = {
   title: "Antalya Terzi Elbise Dikim Tamir Tadilat",
-  description: resimFiyat("Konyaaltı Antalya'da Terzi Can: paça ₺200'den, fermuar ₺300'den (KDV dahil), elbise dikimi, tamir ve tadilat. Eve ve otele alım-teslim. Her gün 08–23."),
+  description: "Antalya'da terzi hizmeti bay bayan elbise dikimi tamiri, kısaltma, daraltma, paça kısaltma, fermuar değişimi, mont, pantolon, ceket, gömlek, etek, elbise tamiri, tadilatı. Fotoğraf gönderin, fiyat alın.",
   keywords: "Antalya terzi, Konyaaltı terzi, terzi tadilat, özel dikim, otele gelen terzi, tekstil, fason üretim",
   openGraph: { images: OG_IMAGES, 
     title: "Antalya Terzi Elbise Dikim Tamir Tadilat",
