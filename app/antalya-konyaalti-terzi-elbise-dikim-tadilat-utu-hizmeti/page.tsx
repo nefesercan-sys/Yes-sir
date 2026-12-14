@@ -162,7 +162,7 @@ const PRICES = [
   ['Bel Daraltma', '₺200+', 'Aynı gün'],
   ['T-Shirt Tamiri', 'Fotoğrafa göre', 'Aynı gün'],
   ['Fermuar Değişimi', '₺300+', 'Aynı gün'],
-  ['Ceket / Mont Tamiri', '₺200+', 'Aynı gün'],
+  ['Ceket / Mont Tamiri', '₺400+', 'Aynı gün'],
   ['Kol Kısaltma', '₺200+', 'Aynı gün'],
   ['Abiye / Gelinlik Tadilatı', 'Fotoğrafa göre', 'İşin durumuna göre'],
   ['Kadın Elbise Dikimi', 'Fotoğrafa ve istediğiniz modele göre', 'Modele ve adede göre'],

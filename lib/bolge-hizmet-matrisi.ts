@@ -25,7 +25,7 @@ const GROUPS: { id: string; label: string; ops: string[]; heads: ((n: string, l:
   { id: 'ust-giyim', label: 'ceket, mont, kaban ve palto',
     ops: ['ceket ve mont kol kısaltma', 'boy kısaltma', 'beden daraltma', 'kaban ve palto tadilatı', 'mont ve ceket fermuarı değişimi', 'astar değişimi', 'düğme değişimi', 'yırtık ve sökük onarımı', 'deri ceket tadilatı'],
     heads: [(n) => `${n} ceket ve mont: kol, boy, fermuar`, (n) => `${n} kaban, palto ve mont tadilatı kaç TL?`, (n, l) => `${l} ceketinin kolu uzun gelenler için`],
-    intros: [(l, n, o) => `Ceket, mont, kaban ve paltoda yapılanlar: ${o}. Kısaltma ve daraltma ₺200'den, fermuar ₺300'den başlar.`, (l, n, o) => `${l} mont ya da ceket için fiyat soruyorsanız: ${o}. Normal işler aynı gün, acil işler 1–2 saatte hazır olur.`, (l, n, o) => `Kolu uzun, bedeni bol ya da fermuarı bozuk üst giyim için ${o}. ${n} için fotoğrafla fiyat verilir.`] },
+    intros: [(l, n, o) => `Ceket, mont, kaban ve paltoda yapılanlar: ${o}. Kısaltma ve daraltma ₺400'den, fermuar ₺300'den başlar.`, (l, n, o) => `${l} mont ya da ceket için fiyat soruyorsanız: ${o}. Normal işler aynı gün, acil işler 1–2 saatte hazır olur.`, (l, n, o) => `Kolu uzun, bedeni bol ya da fermuarı bozuk üst giyim için ${o}. ${n} için fotoğrafla fiyat verilir.`] },
   { id: 'gomlek-bluz', label: 'gömlek, bluz ve tişört',
     ops: ['gömlek daraltma ve kısaltma', 'bluz daraltma', 'tişört kısaltma ve daraltma', 'kol kısaltma', 'düğme değişimi', 'sökük dikme', 'gömlek ve bluz dikimi'],
     heads: [(n) => `${n} gömlek, bluz, tişört: daraltma ve kısaltma`, (n) => `${n} bol gelen gömlek ve bluz için`, (n, l) => `${l} gömlek daraltma kaç TL?`],
@@ -87,7 +87,7 @@ export function bolgeMatrisi(slug: string, n: string, loc: string): Matris {
 const FAQ: { id: string; f: (loc: string, n: string) => [string, string] }[] = [
   { id: 'paca', f: (l) => [`${l} paça kısaltma kaç TL?`, `₺200'den başlar (KDV dahil). Fotoğrafı WhatsApp'tan gönderin, net fiyatı yazalım. Normal işler aynı gün, acil işler 1–2 saatte hazır olur.`] },
   { id: 'fermuar', f: (l) => [`${l} pantolon fermuarı değişimi kaç TL?`, `Fermuar değişimi ₺300'den başlar. Yalnızca sürgüsü bozuksa fermuarın tamamı değişmeden onarılabilir; fotoğrafa bakıp söyleriz.`] },
-  { id: 'kol', f: (l, n) => [`${n} için ceket ve mont kolu kısaltma kaç TL?`, `Kol ve boy kısaltma ₺200'den başlar. Kol boyu giysi üzerinizdeyken işaretlenir; ${n} adresinden alıp geri getirebiliriz.`] },
+  { id: 'kol', f: (l, n) => [`${n} için ceket ve mont kolu kısaltma kaç TL?`, `Ceket ve montta kol ve boy kısaltma ₺400'den başlar. Kol boyu giysi üzerinizdeyken işaretlenir; ${n} adresinden alıp geri getirebiliriz.`] },
   { id: 'bluz', f: (l) => [`${l} bluz ve gömlek daraltma kaç TL?`, `Beden daraltma ₺200'den başlar. Bluz, gömlek ve tişörtte daraltma ve kısaltma yapılır; net fiyat fotoğrafa göre yazılır.`] },
   { id: 'aski', f: (l) => [`${l} elbisenin askısı uzun geliyor, kısalır mı?`, `Evet, elbise ve abiyede askı boyu kısaltılır. Fiyat işe göre değişir; fotoğraf gönderin, yazalım. Gelinlikte yalnızca tadilat yapılır.`] },
   { id: 'astar', f: (l) => [`${l} yırtılan mont ya da ceket astarı değişir mi?`, `Evet, astar onarılır ya da değiştirilir; kazak ve hırkada astar işi yapılmaz. Fiyat astarın türüne ve ne kadarının değişeceğine göre fotoğrafla yazılır.`] },
@@ -97,10 +97,10 @@ const FAQ: { id: string; f: (loc: string, n: string) => [string, string] }[] = [
   { id: 'soktuk', f: (l) => [`${l} sökük ya da yırtık kıyafet onarılır mı?`, `Evet, her giysi türünde sökük dikilir ve yırtık onarılır. Fiyat işe göre değişir; fotoğraf gönderin, yazalım.`] },
   { id: 'etek', f: (l) => [`${l} etek kısaltma ve bel daraltma kaç TL?`, `İkisi de ₺200'den başlar; kot etek de yapılır. Normal işler aynı gün hazır olur.`] },
   { id: 'dikim', f: (l, n) => [`${n} için elbise, bluz, yelek ya da tulum diktirebilir miyim?`, `Evet, ölçüye göre dikilir. Dikimde sabit fiyat yoktur; model fotoğrafına göre fiyat ve süre yazılır. Gelinlik dikilmez, yalnızca tadilatı yapılır.`] },
-  { id: 'kaban', f: (l) => [`${l} kaban ve palto kısaltma kaç TL?`, `Boy ve kol kısaltma ile daraltma ₺200'den, fermuar ₺300'den başlar. Astar işlerinde fiyat fotoğrafa göre yazılır.`] },
+  { id: 'kaban', f: (l) => [`${l} kaban ve palto kısaltma kaç TL?`, `Boy ve kol kısaltma ile daraltma ₺400'den, fermuar ₺300'den başlar. Astar işlerinde fiyat fotoğrafa göre yazılır.`] },
   { id: 'deri', f: (l) => [`${l} deri ceket tadilatı kaç TL?`, `Deri işleri ₺400'den başlar. Yaka değişimi, kol ve boy kısaltma ile daraltma yapılır; net fiyat fotoğrafa göre yazılır.`] },
   { id: 'deripant', f: (l) => [`${l} deri pantolon ve deri yelek tadilatı kaç TL?`, `₺400'den başlar. Bel daraltma, boy kısaltma, fermuar değişimi ve tamir yapılır; net fiyat fotoğrafa göre yazılır.`] },
-  { id: 'kotmont', f: (l) => [`${l} kot ceket, kot mont ve kot şort kısaltma kaç TL?`, `Kot işleri ₺200'den başlar. Ceket ve montta kol ve boy kısaltılır, beden daraltılır; şortta boy kısaltılır.`] },
+  { id: 'kotmont', f: (l) => [`${l} kot ceket, kot mont ve kot şort kısaltma kaç TL?`, `Kot ceket ve mont ₺400'den, diğer kot işleri ₺200'den başlar. Ceket ve montta kol ve boy kısaltılır, beden daraltılır; şortta boy kısaltılır.`] },
 ];
 
 export function bolgeEkSss(slug: string, n: string, loc: string, exclude: string[] = []): [string, string][] {

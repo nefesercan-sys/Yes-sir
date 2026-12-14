@@ -22,7 +22,7 @@ export const FAQ_TR: ReadonlyArray<readonly [string, string]> = [
  ],
  [
   "Kot pantolon paça kısaltma ve orijinal paça yapılıyor mu?",
-  "Evet. Kot paça kısaltma, orijinal paça yapımı, kot daraltma, kot ceket-mont ve kot etek tadilatı yapılır; kot işleri yaklaşık ₺200'den başlar."
+  "Evet. Kot paça kısaltma, orijinal paça yapımı, kot daraltma, kot ceket-mont ve kot etek tadilatı yapılır; kot işleri yaklaşık ₺200'den, kot ceket ve mont ₺400'den başlar."
  ],
  [
   "Deri ceket, deri pantolon veya deri yelek tadilatı ne kadar?",
@@ -30,7 +30,7 @@ export const FAQ_TR: ReadonlyArray<readonly [string, string]> = [
  ],
  [
   "Kaban ve palto kısaltma-daraltma yapıyor musunuz?",
-  "Evet. Kaban ve palto kısaltma ve daraltma ₺200'den başlar; fermuar değişimi ₺300'den başlar."
+  "Evet. Kaban ve palto kısaltma ve daraltma ₺400'den başlar; fermuar değişimi ₺300'den başlar."
  ],
  [
   "Yelek tamiri ve tadilatı ne kadar?",

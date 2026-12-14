@@ -74,7 +74,7 @@ export const metadata: Metadata = {
 const FIYATLAR = [
   ['Pantolon / Paça Kısaltma', '₺200', 'Aynı gün'],
   ['Pantolon Bel Daraltma', '₺200', 'Aynı gün'],
-  ['Ceket Kol Kısaltma', '₺200', 'Aynı gün'],
+  ['Ceket Kol Kısaltma', '₺400', 'Aynı gün'],
   ['Ceket Beden Küçültme', 'Fotoğrafa göre', 'Aynı gün'],
   ['Erkek Pantolon Dikimi', 'Fotoğrafa ve istediğiniz modele göre', 'Modele ve adede göre'],
   ['Damatlık / Takım Elbise Dikimi', 'Fotoğrafa ve istediğiniz modele göre', 'Modele ve adede göre'],

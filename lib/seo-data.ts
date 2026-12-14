@@ -175,7 +175,7 @@ export const SERVICES: Service[] = [
     name: { tr: 'Kot Pantolon Daraltma ve Kısaltma', en: 'Jeans Hemming & Taking In', ru: 'Подшив и ушивание джинсов', de: 'Jeans kürzen und enger machen' },
     q: { tr: 'kot pantolon kısaltma', en: 'jeans hemming', ru: 'подшив джинсов', de: 'Jeans kürzen' },
     intro: {
-      tr: 'Kot pantolon paça kısaltma, orijinal paça yapımı ve bel/bacak daraltmayı kalın kot kumaşa uygun makine ve iplikle yapıyoruz. Kot ceket, kot mont, kot etek ve kot şortta da kısaltma ve daraltma yapılır; kot işleri ₺200’den başlar.',
+      tr: 'Kot pantolon paça kısaltma, orijinal paça yapımı ve bel/bacak daraltmayı kalın kot kumaşa uygun makine ve iplikle yapıyoruz. Kot ceket, kot mont, kot etek ve kot şortta da kısaltma ve daraltma yapılır; kot ceket ve mont ₺400’den, diğer kot işleri ₺200’den başlar.',
       en: 'We hem and taper jeans (including hemming with the original hem kept) and take in the waist, using machines and thread suited to heavy denim. We also shorten and take in denim jackets, denim coats, denim skirts and denim shorts; denim work starts from ₺200 (≈€4).',
       ru: 'Подшиваем и сужаем джинсы (в том числе с сохранением оригинального низа) и ушиваем в поясе на машине и нитками, подходящими для плотного денима. Также укорачиваем и ушиваем джинсовые куртки, пальто, юбки и шорты; работы с джинсой — от ₺200 (≈4 €).',
       de: 'Wir kürzen und verengen Jeans (auch mit Original-Saum) und machen den Bund enger, mit Maschinen und Garn für dicken Denim. Auch Jeansjacken, Jeansmäntel, Jeansröcke und Jeansshorts werden gekürzt und enger gemacht; Jeansarbeiten ab ₺200 (≈4 €).',
