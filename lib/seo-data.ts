@@ -420,7 +420,7 @@ export const SERVICES: Service[] = [
   {
     id: 'mont', icon: '🧥', time: 'repair',
     damage: true,
-    rows: { tr: [['Mont kısaltma ve daraltma', '₺400\'den'], ['Palto ve kaban kısaltma, daraltma', '₺200\'den'], ['Fermuar değişimi', '₺300\'den'], ['Yanık tamiri', '₺400\'den'], ['Yırtık, sökük ve delik dikimi', 'Fotoğrafa göre']]},
+    rows: { tr: [['Mont kısaltma ve daraltma', '₺400\'den'], ['Palto ve kaban kısaltma, daraltma', '₺400\'den'], ['Fermuar değişimi', '₺300\'den'], ['Yanık tamiri', '₺400\'den'], ['Yırtık, sökük ve delik dikimi', 'Fotoğrafa göre']]},
     slug: { tr: 'mont-palto-tadilati', en: 'coat-jacket-alteration', ru: 'podgonka-kurtki-palto', de: 'mantel-jacke-aendern' },
     name: { tr: 'Mont ve Palto Tadilatı', en: 'Coat & Jacket Alteration', ru: 'Подгонка курток и пальто', de: 'Mantel und Jacke ändern' },
     q: { tr: 'mont tadilatı', en: 'coat alteration', ru: 'подгонка куртки', de: 'Mantel ändern' },
