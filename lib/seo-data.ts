@@ -545,10 +545,10 @@ export const SERVICES: Service[] = [
     name: { tr: 'Perde Dikimi ve Kısaltma', en: 'Curtain Sewing & Hemming', ru: 'Пошив и подшив штор', de: 'Gardinen nähen und kürzen' },
     q: { tr: 'perde dikimi ve kısaltma', en: 'curtain hemming', ru: 'подшив штор', de: 'Gardinen kürzen' },
     priceText: {
-      tr: 'Perde dikimi ve kısaltma kumaşa, metreye ve işin detayına göre fiyatlanır; fotoğraf ve ölçüyü WhatsApp\'tan gönderin.',
-      en: 'Curtain sewing and hemming are priced by fabric, length and the work; send a photo and the measurements on WhatsApp.',
-      ru: 'Цена пошива и подшива штор зависит от ткани, метража и работы; пришлите фото и размеры в WhatsApp.',
-      de: 'Gardinen nähen und kürzen wird nach Stoff, Länge und Aufwand berechnet; senden Sie Foto und Maße per WhatsApp.',
+      tr: 'Perde kısaltma metresi ₺200\'den başlar; perde dikimi kumaşa, metreye ve işin detayına göre fiyatlanır. Fotoğraf ve ölçüyü WhatsApp\'tan gönderin.',
+      en: 'Curtain shortening starts from ₺200 per metre (≈ €4); curtain sewing is priced by fabric, length and the work. Send a photo and the measurements on WhatsApp.',
+      ru: 'Подшив штор — от ₺200 за метр (≈ €4); цена пошива зависит от ткани, метража и работы. Пришлите фото и размеры в WhatsApp.',
+      de: 'Gardinen kürzen ab ₺200 pro Meter (≈ 4 €); Gardinen nähen wird nach Stoff, Länge und Aufwand berechnet. Senden Sie Foto und Maße per WhatsApp.',
     },
     intro: {
       tr: 'Tül ve fon perde dikimi, perde boyu kısaltma ve etek dikişi yapıyoruz. Perdenin fotoğrafını ve istediğiniz boyu WhatsApp\'tan gönderin; fiyat kumaşa ve metreye göre netleşir. Perdeyi atölyeye getirebilir ya da alım-teslim servisini kullanabilirsiniz.',
