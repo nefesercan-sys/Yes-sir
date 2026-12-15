@@ -152,7 +152,7 @@ const D = {
 const SERVICES = [
   { icon: '✂️', title: 'Paça Kısaltma', desc: 'Kot, kumaş pantolon, etek, kadın kıyafeti.', price: '₺200+', time: 'Aynı gün', color: '#fef3c7', tc: '#b45309' },
   { icon: '🔗', title: 'Fermuar Değişimi', desc: 'Pantolon, mont, ceket, sweatshirt, çanta fermuarı.', price: '₺300+', time: 'Aynı gün', color: '#fce7f3', tc: '#9d174d' },
-  { icon: '📐', title: 'Bel Daraltma', desc: 'Elbise, pantolon, ceket bel daraltma ve elbise boyunu kısaltma.', price: '₺200+', time: 'Aynı gün', color: '#ede9fe', tc: '#5b21b6' },
+  { icon: '📐', title: 'Bel Daraltma', desc: 'Elbise ve pantolon bel daraltma ve elbise boyunu kısaltma. Ceket daraltma ₺400+.', price: '₺200+', time: 'Aynı gün', color: '#ede9fe', tc: '#5b21b6' },
   { icon: '🪡', title: 'Elbise Dikimi', desc: 'Kadın elbise, abiye, erkek takım elbise, gömlek. Gelinlik dikimi yapılmaz; gelinlik/abiye yalnız tadilat.', price: 'Fotoğrafa ve istediğiniz modele göre', time: 'Modele ve adede göre', color: '#dcfce7', tc: '#15803d' },
   { icon: '🚗', title: 'Adrese Gelen Terzi', desc: 'Terziniz kapınıza gelir, ölçü alır, hazır olunca teslim eder.', price: 'WhatsApp\'ta netleşir', time: '—', color: '#f0fdf4', tc: '#166534' },
 ];

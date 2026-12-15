@@ -8,12 +8,12 @@ const PATH = '/terzi/kaban-palto-tadilati-antalya';
 const DATA: KonuData = {
   "name": "Kaban ve Palto Tadilatı",
   "h1": "Kaban ve Palto Kısaltma, Daraltma · Antalya",
-  "kisa": "Palto uzun mu geldi, kaban kolu elinizi mi kapatıyor, astar mı yırtıldı? Boy ve kol kısaltma ile daraltma 200 TL'den, fermuar değişimi 300 TL'den başlar (KDV dahil). Fotoğrafı WhatsApp'tan gönderin, net fiyatı öğrenin.",
+  "kisa": "Palto uzun mu geldi, kaban kolu elinizi mi kapatıyor, astar mı yırtıldı? Boy ve kol kısaltma ile daraltma 400 TL'den, fermuar değişimi 300 TL'den başlar (KDV dahil). Fotoğrafı WhatsApp'tan gönderin, net fiyatı öğrenin.",
   "waIlk": "Merhaba, kabanım/paltom için tadilat fiyatı öğrenmek istiyorum. Fotoğrafını gönderiyorum.",
   "facts": [
     [
       "Başlangıç fiyatı",
-      "Kısaltma ve daraltma 200 TL'den · fermuar 300 TL'den"
+      "Kısaltma ve daraltma 400 TL'den · fermuar 300 TL'den"
     ],
     [
       "Teslim süresi",
@@ -55,15 +55,15 @@ const DATA: KonuData = {
   "fiyatlar": [
     [
       "Kaban / palto kol kısaltma",
-      "200 TL'den"
+      "400 TL'den"
     ],
     [
       "Kaban / palto boy kısaltma",
-      "200 TL'den"
+      "400 TL'den"
     ],
     [
       "Bel ve beden daraltma",
-      "200 TL'den"
+      "400 TL'den"
     ],
     [
       "Kaban fermuarı değişimi",
@@ -96,15 +96,15 @@ const DATA: KonuData = {
   "faq": [
     {
       "q": "Palto kısaltma kaç TL?",
-      "a": "Palto ve kaban boy kısaltma 200 TL'den başlar; fiyata KDV dahildir. Astarlı ve kalın kumaşlarda net fiyatı fotoğrafa göre söyleriz."
+      "a": "Palto ve kaban boy kısaltma 400 TL'den başlar; fiyata KDV dahildir. Astarlı ve kalın kumaşlarda net fiyatı fotoğrafa göre söyleriz."
     },
     {
       "q": "Kaban kolu kısaltılır mı?",
-      "a": "Evet, 200 TL'den başlar. Kol astarıyla birlikte kısaltılır; kolda fermuar, düğme ya da manşet varsa buna göre fiyat veririz."
+      "a": "Evet, 400 TL'den başlar. Kol astarıyla birlikte kısaltılır; kolda fermuar, düğme ya da manşet varsa buna göre fiyat veririz."
     },
     {
       "q": "Hazır aldığım palto bol geldi, daraltılır mı?",
-      "a": "Bel ve beden daraltma 200 TL'den başlar. Ne kadar daraltılabileceği dikiş payına ve kumaşa bağlıdır; fotoğraftan değerlendiririz."
+      "a": "Bel ve beden daraltma 400 TL'den başlar. Ne kadar daraltılabileceği dikiş payına ve kumaşa bağlıdır; fotoğraftan değerlendiririz."
     },
     {
       "q": "Paltonun astarı yırtıldı, değişir mi?",
@@ -147,13 +147,13 @@ const DATA: KonuData = {
       "ad": "Tüm terzi hizmetleri"
     }
   ],
-  "lowPrice": "200"
+  "lowPrice": "300"
 };
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: { absolute: "Kaban, Palto Daraltma ve Kısaltma Fiyatı · ₺200'den" },
-  description: "Palto uzun, kaban kolu uzun ya da beden bol mu? Kısaltma ve daraltma 200 TL'den, fermuar 300 TL'den (KDV dahil). Fotoğraf gönderin.",
+  title: { absolute: "Kaban, Palto Daraltma ve Kısaltma Fiyatı · ₺400'den" },
+  description: "Palto uzun, kaban kolu uzun ya da beden bol mu? Kısaltma ve daraltma 400 TL'den, fermuar 300 TL'den (KDV dahil). Fotoğraf gönderin.",
   keywords: ["kaban tadilatı", "palto tadilatı", "kaban kısaltma", "palto kısaltma", "palto daraltma", "kaban kol kısaltma", "palto astar değişimi", "kaban düğme değişimi", "palto tamiri Antalya"],
   alternates: { canonical: `${BASE_URL}${PATH}` },
   openGraph: { images: OG_IMAGES,  title: "Kaban ve Palto Kısaltma, Daraltma | Terzi Can Antalya", description: "Uzun kol, uzun etek, bol beden, yırtık astar: fotoğrafı gönderin, net fiyatı öğrenin. Normal işler aynı gün.", url: `${BASE_URL}${PATH}`, siteName: 'Terzi Can Antalya', locale: 'tr_TR', type: 'website' },
