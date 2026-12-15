@@ -10,10 +10,10 @@ const DATA: KonuData = {
   path: PATH,
   name: 'Kot Ceket ve Kot Mont Tadilatı',
   h1: 'Kot Ceket ve Mont Tadilatı Antalya',
-  kisa: 'Terzi Can, Antalya Konyaaltı\'nda kot ceket ve kot mont kol/boy kısaltma ve daraltmayı 200 TL\'den başlayan fiyatlarla yapar; orijinal dikiş görünümü korunur. Normal işler aynı gün, acil işler 1–2 saatte teslim edilir.',
+  kisa: 'Terzi Can, Antalya Konyaaltı\'nda kot ceket ve kot mont kol/boy kısaltma ve daraltmayı 400 TL\'den başlayan fiyatlarla yapar; orijinal dikiş görünümü korunur. Normal işler aynı gün, acil işler 1–2 saatte teslim edilir.',
   waIlk: 'Merhaba, kot ceket/mont tadilatı için fiyat almak istiyorum. Fotoğrafı gönderiyorum.',
   facts: [
-    ['Başlangıç fiyatı', '200 TL\'den'],
+    ['Başlangıç fiyatı', '400 TL\'den'],
     ['Teslim süresi', 'Normal iş aynı gün · acilde 1–2 saat'],
     ['Çalışma saatleri', 'Her gün 08:00–23:00'],
     ['Servis', 'Eve ve otele alım-teslim'],
@@ -26,12 +26,12 @@ const DATA: KonuData = {
   ],
   fiyatBaslik: 'Kot ceket ve mont fiyatı',
   fiyatlar: [
-    ['Kol kısaltma', '200 TL\'den'],
-    ['Boy kısaltma', '200 TL\'den'],
-    ['Beden / kol daraltma', '200 TL\'den'],
+    ['Kol kısaltma', '400 TL\'den'],
+    ['Boy kısaltma', '400 TL\'den'],
+    ['Beden / kol daraltma', '400 TL\'den'],
   ],
   fiyatNot: 'Fiyatlar başlangıç fiyatıdır; kumaş kalınlığına ve işin kapsamına göre değişebilir. Net fiyat için fotoğrafı WhatsApp\'tan gönderin.',
-  lowPrice: '200',
+  lowPrice: '400',
   adimlar: [
     { baslik: 'Fotoğraf gönderin', aciklama: 'Kot ceketin veya montun fotoğrafını WhatsApp\'tan yollayın.' },
     { baslik: 'Fiyat netleşir', aciklama: 'Yapılacak işe göre net fiyatı size bildiririz.' },
@@ -39,8 +39,8 @@ const DATA: KonuData = {
     { baslik: 'Teslim', aciklama: 'Normal işler aynı gün, acil işler 1–2 saatte teslim edilir.' },
   ],
   faq: [
-    { q: 'Kot ceket kısaltma ve daraltma ne kadar?', a: 'Kot ceket ve kot mont kol/boy kısaltma ve daraltma 200 TL\'den başlar; net fiyat fotoğrafla söylenir.' },
-    { q: 'Kot ceketin kolu kısaltılır mı?', a: 'Evet. Kol boyu ceket üzerinizdeyken işaretlenir; kısaltma 200 TL\'den başlar.' },
+    { q: 'Kot ceket kısaltma ve daraltma ne kadar?', a: 'Kot ceket ve kot mont kol/boy kısaltma ve daraltma 400 TL\'den başlar; net fiyat fotoğrafla söylenir.' },
+    { q: 'Kot ceketin kolu kısaltılır mı?', a: 'Evet. Kol boyu ceket üzerinizdeyken işaretlenir; kısaltma 400 TL\'den başlar.' },
     { q: 'Kot ceket veya mont daraltılır mı?', a: 'Evet, beden ve kol daraltma yapıyoruz. Kumaş payına göre yapılabilecek işlem fotoğraftan değerlendirilir.' },
     { q: 'Orijinal dikiş görünümü korunur mu?', a: 'Orijinal dikiş görünümünü koruyacak şekilde çalışıyoruz; fotoğraf gönderirseniz yapılabilecek işlemi söyleriz.' },
     { q: 'Kot mont tadilatı ne kadar sürer?', a: 'Normal işler aynı gün, acil işler 1–2 saatte teslim edilir.' },
@@ -59,7 +59,7 @@ const DATA: KonuData = {
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: { absolute: 'Kot Ceket ve Mont Tadilatı Antalya · Aynı Gün | Terzi Can' },
-  description: resimFiyat('Kot ceket ve kot mont kol kısaltma, boy kısaltma, daraltma ve orijinal görünümde dikiş 200 TL\'den. Normal iş aynı gün.'),
+  description: resimFiyat('Kot ceket ve kot mont kol kısaltma, boy kısaltma, daraltma ve orijinal görünümde dikiş 400 TL\'den. Normal iş aynı gün.'),
   keywords: [
     'kot ceket kısaltma',
     'kot ceket daraltma',
