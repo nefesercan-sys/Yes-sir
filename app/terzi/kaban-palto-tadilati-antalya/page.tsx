@@ -49,6 +49,11 @@ const DATA: KonuData = {
       "ic": "🪡",
       "baslik": "Astar, düğme, fermuar, cep",
       "aciklama": "Yırtılan astar onarılır ya da değişir; düğme, fermuar, cep ağzı ve yaka yenilenir."
+    },
+    {
+      "ic": "🔥",
+      "baslik": "Yırtık, sökük, yanık, delik",
+      "aciklama": "Kaban ve paltoda yırtık, sökük, yanık ve delik onarımı; yapılabilirlik kumaşa ve hasara göre fotoğraftan değerlendirilir."
     }
   ],
   "fiyatBaslik": "Kaban ve palto tadilatı kaç TL?",
@@ -71,6 +76,10 @@ const DATA: KonuData = {
     ],
     [
       "Astar, düğme, cep, yaka",
+      "Fotoğrafa göre fiyat"
+    ],
+    [
+      "Yırtık, sökük, yanık, delik onarımı",
       "Fotoğrafa göre fiyat"
     ]
   ],
@@ -109,6 +118,10 @@ const DATA: KonuData = {
     {
       "q": "Paltonun astarı yırtıldı, değişir mi?",
       "a": "Evet. Küçük yırtıklar onarılır, eskiyen astar değiştirilir. Fiyat astarın ne kadarının değişeceğine göre fotoğrafla söylenir."
+    },
+    {
+      "q": "Yırtık, yanık veya delik olan kaban ya da palto tamir edilir mi?",
+      "a": "Evet. Yırtık ve sökükler dikilir; küçük yanık ve delikler çoğu zaman onarılabilir. Yapılıp yapılamayacağı kumaşa, astara ve hasarın boyutuna göre fotoğraftan değerlendirilir."
     },
     {
       "q": "Kaban fermuarı değişimi ne kadar?",
@@ -154,7 +167,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: { absolute: "Kaban, Palto Daraltma ve Kısaltma Fiyatı · ₺400'den" },
   description: "Palto uzun, kaban kolu uzun ya da beden bol mu? Kısaltma ve daraltma 400 TL'den, fermuar 300 TL'den (KDV dahil). Fotoğraf gönderin.",
-  keywords: ["kaban tadilatı", "palto tadilatı", "kaban kısaltma", "palto kısaltma", "palto daraltma", "kaban kol kısaltma", "palto astar değişimi", "kaban düğme değişimi", "palto tamiri Antalya"],
+  keywords: ["kaban tadilatı", "palto tadilatı", "kaban kısaltma", "palto kısaltma", "palto daraltma", "kaban kol kısaltma", "palto astar değişimi", "kaban düğme değişimi", "palto tamiri Antalya", "palto yanık tamiri", "kaban yırtık tamiri"],
   alternates: { canonical: `${BASE_URL}${PATH}` },
   openGraph: { images: OG_IMAGES,  title: "Kaban ve Palto Kısaltma, Daraltma | Terzi Can Antalya", description: "Uzun kol, uzun etek, bol beden, yırtık astar: fotoğrafı gönderin, net fiyatı öğrenin. Normal işler aynı gün.", url: `${BASE_URL}${PATH}`, siteName: 'Terzi Can Antalya', locale: 'tr_TR', type: 'website' },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
