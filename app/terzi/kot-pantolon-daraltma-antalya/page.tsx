@@ -9,7 +9,7 @@ const PATH = '/terzi/kot-pantolon-daraltma-antalya';
 const DATA: KonuData = {
   path: PATH,
   name: 'Kot Pantolon Daraltma',
-  h1: 'Kot Pantolon Daraltma Antalya',
+  h1: 'Kot Pantolon Daraltma · Antalya Terzi',
   kisa: 'Terzi Can, Antalya Konyaaltı\'nda kot pantolon bacak ve bel daraltmayı 200 TL\'den başlayan fiyatlarla yapar. Ölçü üzerinizde işaretlenir; normal işler aynı gün, acil işler 1–2 saatte teslim edilir.',
   waIlk: 'Merhaba, kot pantolon daraltma için fiyat almak istiyorum. Fotoğrafı gönderiyorum.',
   facts: [

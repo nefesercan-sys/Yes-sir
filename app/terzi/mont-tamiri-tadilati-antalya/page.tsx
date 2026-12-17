@@ -9,7 +9,7 @@ const PATH = '/terzi/mont-tamiri-tadilati-antalya';
 const DATA: KonuData = {
   path: PATH,
   name: 'Mont Tamiri ve Tadilatı',
-  h1: 'Mont Tamiri ve Tadilatı Antalya',
+  h1: 'Mont Tamiri ve Tadilatı · Antalya Terzi',
   kisa: 'Terzi Can, Antalya Konyaaltı\'nda mont boy ve kol kısaltma ile daraltmayı 400 TL\'den, mont fermuarı değişimini 300 TL\'den başlayan fiyatlarla yapar. Normal işler aynı gün, acil işler 1–2 saatte teslim edilir. Çift taraflı, kaz tüyü, şişme, yağmurluk ve deri mont dahil her mont çeşidinde yırtık, sökük, yanık ve delik onarımı, kısaltma, daraltma ve beden ayarı yapılır.',
   waIlk: 'Merhaba, mont tamiri/tadilatı için fiyat almak istiyorum. Fotoğrafı gönderiyorum.',
   facts: [
@@ -74,7 +74,7 @@ const DATA: KonuData = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: { absolute: "Mont Fermuarı Değiştirme Fiyatı 2026: ₺300'den" },
+  title: { absolute: "Mont Tamiri ve Tadilatı Antalya · ₺400'den" },
   description: resimFiyat('Mont boy ve kol kısaltma, daraltma 400 TL\'den; mont fermuarı değişimi 300 TL\'den. Normal iş aynı gün, acil 1–2 saat. Her gün 08–23.'),
   keywords: ['mont tamiri','mont tadilatı','mont kısaltma','mont daraltma','mont kol kısaltma','mont tamiri antalya','mont tadilatı fiyat','kaban tadilatı','kaz tüyü mont tamiri','şişme mont tamiri','çift taraflı mont tamiri','yağmurluk mont tamiri','deri mont tamiri','mont yanık tamiri','mont yırtık tamiri'],
   alternates: { canonical: `${BASE_URL}${PATH}` },
