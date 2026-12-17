@@ -97,7 +97,7 @@ const jsonLd = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: { absolute: "Terzi Çağır Antalya · Dikim, Tamir, Tadilat Kapınızda" },
+  title: { absolute: "Terzi Çağır Antalya · Adrese Gelir, Fotoğraf Gönder Fiyat Al" },
   description:
     resimFiyat('Antalya Konyaaltı terzi çağır: paça kısaltma ₺200, bel ₺200, fermuar ₺300. Terzimiz kapınıza gelir, ölçü alır, teslim eder.'),
   keywords: [
