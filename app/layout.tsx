@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import FiyatNotu from '@/components/FiyatNotu';
 import FotoCagri from '@/components/FotoCagri';
 import AdreseServis from '@/components/AdreseServis';
+import UstSerit from '@/components/UstSerit';
 import SonGuncelleme from '@/components/SonGuncelleme';
 import { headers } from "next/headers";
 import { Plus_Jakarta_Sans, Unbounded } from "next/font/google";
@@ -133,6 +134,7 @@ export default async function RootLayout({ children }: Props) {
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
             <LocaleHtmlLang />
             {/* Sayfalar kendi <main> etiketini taşıdığı için burada <div> kullanılır (iç içe <main> geçersizdir) */}
+            <UstSerit />
             <div id="icerik">{children}</div>
             <AdreseServis />
             <FotoCagri />
