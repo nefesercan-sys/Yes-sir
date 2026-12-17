@@ -7,7 +7,7 @@ const WA = '905318986418';
 const LANGS = ['en', 'de', 'ru', 'es', 'fr', 'pl', 'uk', 'nl', 'ar'] as const;
 type L = 'tr' | (typeof LANGS)[number];
 
-const T: Record<L, { h: string; p: string; b: string; msg: string }> = {
+export const SERVIS: Record<L, { h: string; p: string; b: string; msg: string }> = {
   tr: { h: 'Terzi servisi: adresinize gelir, alır, teslim ederiz', p: 'Uzaktaysanız veya terziye gelemiyorsanız, ürününüzü adresinizden alır, dikim ve tamiratını yapar, tekrar adresinize teslim ederiz. Önce WhatsApp’tan yazın, fotoğraf gönderin, fiyat ve bilgi alın. Alım ve teslim ücreti bölgeye ve mesafeye göre değişir.', b: 'Terzi çağır: servis ücretini sor', msg: 'Merhaba, adresimden ürün alım ve teslim (terzi servisi) hizmeti için bilgi ve servis ücreti almak istiyorum. Bölgem: ' },
   en: { h: 'Tailor service: we come to your address, collect and deliver', p: 'If you are far away or cannot visit the tailor, we collect your garment from your address, do the sewing or repair, and deliver it back. First message us on WhatsApp, send a photo, and get a price and details. The pick-up and delivery fee depends on your area and the distance.', b: 'Call the tailor: ask the service fee', msg: 'Hello, I would like information and the service fee for pick-up and delivery (tailor service) from my address. My area: ' },
   de: { h: 'Schneider-Service: wir holen ab und liefern zu Ihrer Adresse', p: 'Wenn Sie weiter entfernt sind oder nicht vorbeikommen können, holen wir Ihr Kleidungsstück an Ihrer Adresse ab, nähen oder reparieren es und liefern es zurück. Schreiben Sie uns zuerst per WhatsApp, senden Sie ein Foto und erhalten Sie Preis und Infos. Die Gebühr für Abholung und Lieferung hängt von Region und Entfernung ab.', b: 'Schneider rufen: Servicegebühr erfragen', msg: 'Hallo, ich möchte Informationen und die Servicegebühr für Abholung und Lieferung (Schneider-Service) an meiner Adresse. Meine Region: ' },
@@ -33,7 +33,7 @@ export default function AdreseServis() {
   const path = usePathname() || '/';
   if (HIDE.some((h) => path === h || path.startsWith(h + '/'))) return null;
   const l = langOf(path);
-  const t = T[l];
+  const t = SERVIS[l];
   return (
     <section data-adrese-servis="" aria-label={t.h} dir={l === 'ar' ? 'rtl' : 'ltr'}
       style={{ maxWidth: 1100, margin: '1.5rem auto 0', padding: '1.1rem 1rem', textAlign: 'center', border: '1px solid #d1d5db', borderRadius: 14, background: '#fffbeb', color: '#78350f' }}>
