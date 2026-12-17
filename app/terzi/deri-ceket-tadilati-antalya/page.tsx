@@ -8,7 +8,7 @@ const PATH = '/terzi/deri-ceket-tadilati-antalya';
 const DATA: KonuData = {
   path: PATH,
   name: 'Deri Ceket, Pantolon ve Yelek Tadilatı',
-  h1: 'Deri Ceket Tamir ve Tadilatı Konyaaltı, Antalya',
+  h1: 'Deri Ceket Tamir ve Tadilatı · Antalya Terzi',
   kisa: 'Terzi Can, Antalya Konyaaltı\'nda deri ceket, deri pantolon ve deri yelek tamir ve tadilatını 400 TL\'den başlayan fiyatlarla yapar. Önce fotoğraf istenir; deri cinsi görüldükten sonra yapılabilecek işlem, net fiyat ve süre söylenir.',
   waIlk: 'Merhaba, deri ceket/pantolon/yelek tadilatı için fiyat almak istiyorum. Fotoğrafı gönderiyorum.',
   facts: [

@@ -9,7 +9,7 @@ const PATH = '/terzi/kot-ceket-mont-tadilati-antalya';
 const DATA: KonuData = {
   path: PATH,
   name: 'Kot Ceket ve Kot Mont Tadilatı',
-  h1: 'Kot Ceket ve Mont Tamiri Konyaaltı, Antalya',
+  h1: 'Kot Ceket ve Mont Tamiri · Antalya Terzi',
   kisa: 'Terzi Can, Antalya Konyaaltı\'nda kot ceket ve kot mont kol/boy kısaltma ve daraltmayı 400 TL\'den başlayan fiyatlarla yapar; orijinal dikiş görünümü korunur. Normal işler aynı gün, acil işler 1–2 saatte teslim edilir.',
   waIlk: 'Merhaba, kot ceket/mont tadilatı için fiyat almak istiyorum. Fotoğrafı gönderiyorum.',
   facts: [
