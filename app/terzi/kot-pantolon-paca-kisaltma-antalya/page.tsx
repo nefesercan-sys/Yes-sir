@@ -9,7 +9,7 @@ const PATH = '/terzi/kot-pantolon-paca-kisaltma-antalya';
 const DATA: KonuData = {
   path: PATH,
   name: 'Kot Pantolon Paça Kısaltma ve Daraltma',
-  h1: 'Kot Pantolon Paça Kısaltma Antalya',
+  h1: 'Kot Pantolon Paça Kısaltma Konyaaltı, Antalya',
   kisa: 'Terzi Can, Antalya Konyaaltı\'nda kot pantolon paça kısaltma ve daraltmayı 200 TL\'den başlayan fiyatlarla yapar; orijinal paça görünümü korunur. Normal işler aynı gün, acil işler 1–2 saatte teslim edilir.',
   waIlk: 'Merhaba, kot pantolon paça kısaltma/daraltma için fiyat almak istiyorum. Fotoğrafı gönderiyorum.',
   facts: [

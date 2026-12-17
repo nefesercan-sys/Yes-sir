@@ -9,7 +9,7 @@ const PATH = '/terzi/orijinal-kot-paca-yapimi-antalya';
 const DATA: KonuData = {
   path: PATH,
   name: 'Orijinal Kot Paça Yapımı',
-  h1: 'Orijinal Kot Paça Yapımı Antalya',
+  h1: 'Orijinal Kot Paça Yapımı Konyaaltı, Antalya',
   kisa: 'Terzi Can, Antalya Konyaaltı\'nda kot pantolon paçasını kısaltırken orijinal paça görünümünü korur; fiyat 200 TL\'den başlar. Boy giyeceğiniz ayakkabıyla işaretlenir, normal işler aynı gün teslim edilir.',
   waIlk: 'Merhaba, orijinal kot paça yapımı için fiyat almak istiyorum. Fotoğrafı gönderiyorum.',
   facts: [

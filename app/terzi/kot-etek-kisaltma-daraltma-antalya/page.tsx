@@ -9,7 +9,7 @@ const PATH = '/terzi/kot-etek-kisaltma-daraltma-antalya';
 const DATA: KonuData = {
   path: PATH,
   name: 'Kot Etek Kısaltma ve Daraltma',
-  h1: 'Kot Etek Kısaltma ve Daraltma Antalya',
+  h1: 'Kot Etek Kısaltma ve Daraltma Konyaaltı, Antalya',
   kisa: 'Terzi Can, Antalya Konyaaltı\'nda kot etek boy kısaltma ve bel daraltmayı 200 TL\'den başlayan fiyatlarla yapar; orijinal etek ucu görünümü korunur. Normal işler aynı gün, acil işler 1–2 saatte teslim edilir.',
   waIlk: 'Merhaba, kot etek kısaltma/daraltma için fiyat almak istiyorum. Fotoğrafı gönderiyorum.',
   facts: [
