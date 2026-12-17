@@ -407,7 +407,7 @@ export default function TerziCagirPage() {
         <section className="hero">
           <span className="hero-tag">📍 Antalya · Konyaaltı · Terzi Servisi</span>
           <h1>
-            Terzi Çağır,<br/>
+            Terzi Çağır Antalya,<br/>
             <em>Terzi Kapına Gelsin!</em>
           </h1>
           <p className="hero-sub">
