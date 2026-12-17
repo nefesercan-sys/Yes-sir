@@ -192,7 +192,7 @@ export const TATIL_CONTENT: Record<TatilTopic, Record<L4, Pg>> = {
     tr: {
       t: 'Tatilde Abiye ve Takım Tadilatı Antalya | Terzi Can',
       d: "Düğün, gala ya da akşam yemeği için abiye, gece elbisesi ve takım elbise tadilatı. Abiye tadilatı fotoğrafa göre fiyatlanır. Fotoğraf gönderin, tarihinizi yazın.",
-      h1: 'Tatilde Etkinlik Kıyafeti Tadilatı: Abiye, Gece Elbisesi, Takım',
+      h1: 'Antalya\'da Tatilde Etkinlik Kıyafeti Tadilatı: Abiye, Gece Elbisesi, Takım',
       badge: 'Terzi Can · Konyaaltı, Antalya',
       lead: "Düğün, gala ya da özel bir akşam için kıyafetiniz olmuyor mu? Daraltma, kısaltma ve fermuar değişimi için fotoğraf gönderin; etkinlik tarihinizi yazın, buna göre planlayalım.",
       secs: [
@@ -212,7 +212,7 @@ export const TATIL_CONTENT: Record<TatilTopic, Record<L4, Pg>> = {
     en: {
       t: 'Evening Dress & Suit Alteration in Antalya | Terzi Can',
       d: 'Alterations for a wedding, gala or dinner: evening dress, gown and suit. Evening dress alteration. Send a photo and your date.',
-      h1: 'Event Outfit Alteration on Holiday: Evening Dress, Gown, Suit',
+      h1: 'Event Outfit Alteration on Holiday in Antalya: Evening Dress, Gown, Suit',
       badge: 'Terzi Can · Konyaaltı, Antalya',
       lead: 'Is your outfit for a wedding, gala or special evening not fitting right? Send a photo for taking in, shortening or a zipper replacement, and tell us your event date so we can plan around it.',
       secs: [
@@ -231,7 +231,7 @@ export const TATIL_CONTENT: Record<TatilTopic, Record<L4, Pg>> = {
     ru: {
       t: 'Подгонка вечернего платья и костюма в Анталье | Terzi Can',
       d: 'Подгонка наряда для свадьбы, гала или ужина: вечернее платье, костюм. Пришлите фото и дату.',
-      h1: 'Подгонка наряда для события в отпуске: платье, костюм',
+      h1: 'Подгонка наряда для события в отпуске в Анталье: платье, костюм',
       badge: 'Terzi Can · Коньяалты, Анталья',
       lead: 'Наряд для свадьбы, гала или особого вечера сидит не так? Пришлите фото для ушивания, укорачивания или замены молнии и напишите дату события, мы спланируем работу.',
       secs: [
@@ -250,7 +250,7 @@ export const TATIL_CONTENT: Record<TatilTopic, Record<L4, Pg>> = {
     de: {
       t: 'Abendkleid & Anzug ändern in Antalya | Terzi Can',
       d: 'Änderungen für Hochzeit, Gala oder Dinner: Abendkleid, Festkleid, Anzug. Abendkleid ändern. Foto und Termin senden.',
-      h1: 'Festkleidung im Urlaub ändern: Abendkleid, Festkleid, Anzug',
+      h1: 'Festkleidung im Urlaub in Antalya ändern: Abendkleid, Festkleid, Anzug',
       badge: 'Terzi Can · Konyaaltı, Antalya',
       lead: 'Passt Ihr Outfit für Hochzeit, Gala oder einen besonderen Abend nicht richtig? Senden Sie ein Foto für Enger-Machen, Kürzen oder Reißverschlusswechsel und nennen Sie uns Ihren Termin, dann planen wir danach.',
       secs: [
