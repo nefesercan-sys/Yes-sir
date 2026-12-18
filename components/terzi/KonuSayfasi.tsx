@@ -77,6 +77,7 @@ export default function KonuSayfasi({ d, kargoFermuar, kargoKisa }: { d: KonuDat
           { '@type': 'ListItem', position: 2, name: d.name, item: url },
         ],
       },
+      { '@type': 'HowTo', '@id': `${url}#howto`, name: `${d.name}: nasıl ilerler?`, inLanguage: 'tr', step: d.adimlar.map((a, i) => ({ '@type': 'HowToStep', position: i + 1, name: a.baslik, text: a.aciklama })) },
       { '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: d.faq.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
     ],
   };
