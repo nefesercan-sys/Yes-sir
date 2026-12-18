@@ -43,6 +43,11 @@ const TR_SERVICES: MapLink[] = [
   { href: '/terzi/olcu-alma-rehberi', label: 'Evde ölçü nasıl alınır?' },
   { href: '/tekstil-antalya', label: 'Tekstil Antalya' },
   { href: '/terzi-cagir', label: 'Terzi çağır' },
+  { href: '/konyaalti-terzi-adrese-gelen-servis', label: 'Adrese gelen terzi Konyaaltı' },
+  { href: '/otele-gelen-terzi-nasil-calisir', label: 'Otele gelen terzi nasıl çalışır' },
+  { href: '/tatilde-abiye-takim-tadilati-antalya', label: 'Tatilde abiye ve takım tadilatı' },
+  { href: '/tatilde-acil-kiyafet-tamiri-antalya', label: 'Tatilde acil kıyafet tamiri' },
+  { href: '/terzi/iletisim', label: 'İletişim' },
 ];
 
 const OTHER_LANG_HUBS: MapLink[] = [
