@@ -41,7 +41,7 @@ export interface KonuData {
 
 // Konu sayfası → örnek görseller (ilgili iş)
 const KONU_GORSEL: Record<string, GorselAnahtar[]> = {
-  '/terzi/mont-tamiri-tadilati-antalya': ['mont-yirtik-yanik-oncesi-sonrasi', 'sisme-mont-tamiri-oncesi-sonrasi', 'fermuar-degisimi', 'erkek-palto-atolye'],
+  '/terzi/mont-tamiri-tadilati-antalya': ['mont-yirtik-yanik-oncesi-sonrasi', 'fermuar-degisimi', 'erkek-palto-atolye'],
   '/terzi/kot-ceket-mont-tadilati-antalya': ['kadin-trenckot-atolye', 'fermuar-degisimi', 'dikis-makinesi'],
   '/terzi/deri-ceket-tadilati-antalya': ['palto-yaka-detay', 'erkek-palto-atolye', 'fermuar-degisimi'],
   '/terzi/kaban-palto-tadilati-antalya': ['erkek-palto-atolye', 'manken-palto-takim', 'palto-yaka-detay'],
