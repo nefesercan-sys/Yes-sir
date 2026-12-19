@@ -636,6 +636,13 @@ const OFFICIAL_NOTE: Record<string, string> = {
   de: 'swaphubs.com ist die offizielle Website von Terzi Can, dem Schneideratelier in Hurma, Konyaaltı, Antalya (seit 2006).',
 };
 
+// Genel hizmet sayfasından konunun ayrıntılı (ana) sayfasına iç link (yalnızca Türkçe).
+const DETAY_SAYFA: Record<string, { href: string; ad: string }> = {
+  mont: { href: '/terzi/mont-tamiri-tadilati-antalya', ad: 'Mont tamiri ve tadilatı: yırtık, yanık, kaz tüyü, şişme ve çift taraflı mont' },
+  paca: { href: '/terzi/paca-kisaltma-antalya', ad: 'Paça kısaltma fiyatı ve ayrıntıları' },
+  fermuar: { href: '/terzi/fermuar-degisimi', ad: 'Fermuar değişimi fiyatı ve ayrıntıları' },
+};
+
 const ASK_LINE: Record<string, string> = {
   tr: "Terziye sor: arayın ya da WhatsApp'tan yazın. Sormak ücretsiz.",
   en: 'Ask the tailor: call or message us on WhatsApp. Asking is free.',
@@ -1057,6 +1064,7 @@ export function ServicePage({ lang, s }: { lang: Lang; s: Service }) {
           <div className="sl-ctr" style={{ maxWidth: 820 }}>
             <h2 id="rel-h" style={{ fontSize: '.78rem', letterSpacing: '.12em', textTransform: 'uppercase', opacity: .55, marginBottom: '.9rem' }}>{u.related}</h2>
             <div>{[...related].reverse().map((x) => (<a key={x.id} href={serviceUrl(lang, x)} style={linkChip}>{x.name[lang]}</a>))}</div>
+            {lang === 'tr' && DETAY_SAYFA[s.id] && (<p style={{ marginTop: '1rem', fontSize: '.92rem' }}>Ayrıntılı sayfa: <a href={DETAY_SAYFA[s.id].href} style={{ textDecoration: 'underline' }}>{DETAY_SAYFA[s.id].ad}</a></p>)}
           </div>
         </section>
         <ReviewsBlock lang={lang} />
