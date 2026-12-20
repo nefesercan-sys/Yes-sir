@@ -48,7 +48,7 @@ const jsonLd = {
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://swaphubs.com'),
-  title: { absolute: 'Bayan Terzi Antalya · Elbise Tamiri, Tadilat | Terzi Can' },
+  title: { absolute: 'Bayan Terzi Antalya · Alo Terzi 0531 898 64 18' },
   description: "Antalya bayan terzi: elbise tamiri, etek kısaltma ₺200, fermuar ₺300, abiye tamiri fotoğrafa göre. Eve servis.",
   keywords: [
     'bayan tamir tadilat Antalya', 'elbise tamiri ve tadilatı Antalya', 'elbise fermuar değişimi Antalya', 'yırtık elbise tamiri Antalya', 'bayan terzi Antalya', 'kadın terzi Antalya', 'kadın elbise dikimi Antalya',

@@ -30,7 +30,8 @@ const BANK: Record<string, M> = {
 };
 export function mahalleMeta(slug: string, ad: string, phone: string, ilce = 'Konyaaltı') {
   const b = BANK[slug];
-  const title = b ? ([...`${b.t} | Terzi Can`].length <= 60 ? `${b.t} | Terzi Can` : b.t) : `${ad} Terzi Çağır | Terzi Can`;
+  const TEL_BASLIK: Record<string, string> = { hurma: 'Hurma Terzi · Alo Terzi 0531 898 64 18 · Fiyat Al', liman: 'Liman Terzi · Alo Terzi 0531 898 64 18 · Fiyat Al', uncali: 'Uncalı Terzi · Alo Terzi 0531 898 64 18 · Fiyat Al' }; // telefon başlık denemesi (21 Aralık 2026)
+  const title = TEL_BASLIK[slug] ?? (b ? ([...`${b.t} | Terzi Can`].length <= 60 ? `${b.t} | Terzi Can` : b.t) : `${ad} Terzi Çağır | Terzi Can`);
   const dd = b ? b.d.replace(' {{F}}', isFreeService(slug) ? ' Alım-teslim.' : ' Otele servis.') : '';
   const desc = b ? `${dd}` : `${ad} tamir tadilat lazım mı? Fotoğraf at, fiyat al.`;
   const base = [`${ad} terzi`, `${ad} mahallesi terzi`, `${ad} ${ilce} terzi`, `${ad} terzi çağır`];
