@@ -23,6 +23,7 @@ const TR_SERVICES: MapLink[] = [
   { href: '/terzi/mont-tamiri-tadilati-antalya', label: 'Mont tamiri ve tadilatı' },
   { href: '/terzi/kaban-palto-tadilati-antalya', label: 'Kaban ve palto tadilatı' },
   { href: '/terzi/yelek-tamiri-tadilati-antalya', label: 'Yelek tamiri ve tadilatı' },
+  { href: '/terzi/fiyatlar', label: 'Terzi fiyat listesi' },
   { href: '/terzi/sik-sorulan-sorular', label: 'Sık sorulan sorular' },
   { href: '/terzi/deri-ceket-tadilati-antalya', label: 'Deri ceket tadilatı' },
   { href: '/terzi/kot-pantolon-paca-kisaltma-antalya', label: 'Kot paça kısaltma' },
