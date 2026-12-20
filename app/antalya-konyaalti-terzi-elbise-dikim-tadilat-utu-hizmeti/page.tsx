@@ -25,11 +25,11 @@ const TODAY = lastMod('/antalya-konyaalti-terzi-elbise-dikim-tadilat-utu-hizmeti
 const OG_IMAGE = `${BASE_URL}/og/antalya-terzi-can-dikim-tamir-tadilat.jpg`;
 
 // ── Google Business Profile (tek konum: Hurma, Konyaaltı) ─────────────────
-const GBP1_NAME   = 'TERZİ - Antalya Tailoring Service';
-const GBP1_MAPS   = 'https://www.google.com/maps?cid=5846987472659818117';
-const GBP1_EMBED  = 'https://www.google.com/maps?cid=5846987472659818117&z=17&output=embed';
+const GBP1_NAME   = 'TERZİ Can - Antalya Tailoring Service';
+const GBP1_MAPS   = 'https://www.google.com/maps?cid=6436895271281342624';
+const GBP1_EMBED  = 'https://www.google.com/maps?cid=6436895271281342624&z=17&output=embed';
 const GBP1_DIR    = 'https://www.google.com/maps/dir/?api=1&destination=36.8572868,30.5970193';
-const GBP1_REVIEW = 'https://g.page/r/CYUmDLIgrCRREAE/review';
+const GBP1_REVIEW = 'https://g.page/r/CaC4HSUlclRZEAE/review';
 
 const WA = (msg: string) => `https://wa.me/${PHONE_TEL.replace('+','')}?text=${encodeURIComponent(msg)}`;
 const WA_DEFAULT  = WA('Merhaba! Terzi hizmetiniz hakkında bilgi almak istiyorum.');
@@ -96,7 +96,7 @@ const jsonLd = {
       ...reviewSchema(),
       additionalType: ['https://schema.org/SewingService'],
       '@id': `${TERZI_URL}#business`,
-      name: 'TERZİ - Antalya Tailoring Service',
+      name: 'TERZİ Can - Antalya Tailoring Service',
       alternateName: [GBP1_NAME, 'Tailor Can Antalya', 'Портной Кан Анталья'],
       description: 'Elbise dikimi, tamiri, tadilatı, fermuar değişimi, bel/paça ayarlama, elbise daraltma, elbise boyu kısaltma. Bay, bayan, çocuk kıyafetleri. Konyaaltı Hurma, Liman, Sarısu, Gürsu, Uncalı bölgesine adrese servis.',
       url: TERZI_URL, telephone: PHONE_TEL, priceRange: '₺₺',

@@ -36,7 +36,7 @@ const jsonLd = {
     {
       '@type': 'LocalBusiness',
       '@id': `${PARENT}#business`,
-      name: 'TERZİ - Antalya Tailoring Service',
+      name: 'TERZİ Can - Antalya Tailoring Service',
       telephone: PHONE_E,
       url: PARENT,
       address: {

@@ -10,7 +10,7 @@ const SITE = 'https://swaphubs.com';
 const PAGE_URL = `${SITE}/terzi-cagir`;
 const PHONE = '+90 531 898 64 18';
 const PHONE_E164 = '+905318986418';
-const MAPS_URL = 'https://www.google.com/maps?cid=5846987472659818117';
+const MAPS_URL = 'https://www.google.com/maps?cid=6436895271281342624';
 const WA_MSG = 'Merhaba, Konyaaltı bölgesinde terzi hizmetiniz için bilgi almak istiyorum.';
 
 // SSS: görünür liste ve FAQPage şeması bu tek diziden beslenir.
@@ -30,7 +30,7 @@ const jsonLd = {
     {
       '@type': 'LocalBusiness',
       '@id': `${PAGE_URL}#business`,
-      name: 'TERZİ - Antalya Tailoring Service',
+      name: 'TERZİ Can - Antalya Tailoring Service',
       alternateName: [
         'Antalya Terzi', 'Konyaaltı Terzi', 'Terzi Çağır Antalya',
         'Eve Gelen Terzi Antalya', 'Tailor Antalya', 'Портной Анталья',
@@ -522,7 +522,7 @@ export default function TerziCagirPage() {
         <section className="map-sec" id="konum">
           <div className="map-wrap">
             <iframe
-              src="https://www.google.com/maps?cid=5846987472659818117&z=17&output=embed"
+              src="https://www.google.com/maps?cid=6436895271281342624&z=17&output=embed"
               height="240"
               allowFullScreen
               loading="lazy"

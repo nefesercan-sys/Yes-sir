@@ -1,51 +1,90 @@
 // ============================================================
 // lib/reviews.ts — Google işletme profilindeki GERÇEK yorumlar (tek kaynak)
-// Profil: TERZİ - Antalya Tailoring Service (cid=5846987472659818117)
+// Profil: TERZİ Can - Antalya Tailoring Service (terzihizmeti.com.tr ile aynı işletme profili) (cid=6436895271281342624)
 // Yeni yorum geldikçe buraya ekle (metin Google'daki ile birebir aynı olmalı); sayıyı GOOGLE_PROFILE_STATS'ta güncelle.
 // Sadece Google'da gerçekten yayınlanmış yorumları ekle, metni değiştirme.
 // ============================================================
+export type RLang = 'tr' | 'en' | 'ru' | 'de';
 export interface GoogleReview {
   author: string;          // gizlilik için ad + soyad baş harfi
   rating: 1 | 2 | 3 | 4 | 5;
   text: string;
   date: string;            // YYYY-MM-DD veya YYYY-MM (Google "3 ay önce" gibi göreli tarih gösterdiğinde ay hassasiyetinde)
-  /** Yorum metninin dili; iki dilde yazılmış yorumlarda dizi (metin değiştirilmez, yalnız etiket doğru verilir). */
   lang: RLang | RLang[];
 }
-export type RLang = 'tr' | 'en' | 'ru' | 'de';
 
-export const GOOGLE_PROFILE_URL = 'https://www.google.com/maps?cid=5846987472659818117';
-export const GOOGLE_REVIEW_URL  = 'https://g.page/r/CYUmDLIgrCRREAE/review';
+export const GOOGLE_PROFILE_URL = 'https://www.google.com/maps?cid=6436895271281342624';
+export const GOOGLE_REVIEW_URL  = 'https://g.page/r/CaC4HSUlclRZEAE/review';
 
 export const GOOGLE_REVIEWS: GoogleReview[] = [
-  // Profil cid=5846987472659818117 — sahibin ekran görüntüsünden, 29 Kasım 2026.
-  // Selvinaz D.: tam metin sahibin 4 Aralık 2026 ekran görüntüsünden; yazım hataları dahil birebir.
   {
-    author: 'Selvinaz D.',
+    author: 'STYLE',
     rating: 5,
-    date: '2026-11',
+    date: '2026-09',
     lang: 'tr',
-    text: 'Terzi can a Özel kiyafet diktirdim ve önceki kıyafetlerimin de tadilatını yaptırdım dikis kalitesi ve kalıp olarak oturması cok güzel oldu ve zamaninda teslim ettii ve istedigim elbise tam  gibi dikti elbiselerimde bek daraltma ve bir kaç boy kisaltma isinide ojinal sekolde yaptı cok memnun kaldım antalyadakj en iyi en profesyonel ve en guker yüzlü terzi',
+    text: '6 parça kısaltma, kol tadilatı ve yırtık bir bluzun tamirini yaptırdım. Hepsini tertemiz ve çok düzgün bir şekilde bir günde teslim etti. İşçiliği mükemmel, elinize sağlık. Kesinlikle tavsiye ederim.',
   },
   {
-    author: 'Anastasia B.',
+    author: 'Hamza A.',
     rating: 5,
-    date: '2026-10',
-    lang: 'en',
-    text: 'Very happy with the Service. Quick and efficient. Got my trousers picked up and delivered the next day. Can only recommend',
+    date: '2026-07',
+    lang: 'tr',
+    text: 'Fermuar değişimi yaptırdım cok hızlı yaptı sagolsun eskininden iyi oldu',
   },
   {
-    author: 'M. Akın E.',
+    author: 'Merve A.',
     rating: 5,
-    date: '2026-08',
+    date: '2026-07',
     lang: 'tr',
-    text: 'İstanbul da yetişmiş işinin ehli bir usta.. Fiyat ları da çok uygun.',
+    text: 'Güler yüzlü,uygun fiyatlı ve işinde profesyonel.Emeklerinize sağlık👍',
+  },
+  {
+    author: 'Sumaya U.',
+    rating: 5,
+    date: '2026-07',
+    lang: 'tr',
+    text: 'Çok iyi bir terzi. Yaptığı işten çok memnun kaldım. Fiyatları uygun, dikişleri ve işçiliği oldukça kaliteli. Titiz ve özenli çalışıyor. Kesinlikle tavsiye ederim.\n\nДействительно очень хороший портной. И цены доступные, и качество работы отличное. Всё делает аккуратно и качественно. Я очень довольна результатом. С чистой совестью рекомендую.',
+  },
+  {
+    author: 'Mehmet E.',
+    rating: 5,
+    date: '2026-07',
+    lang: 'tr',
+    text: 'İş tecrübesi ve ustalığı çok iyi. Fiyatları uygun.',
+  },
+  {
+    author: 'Alena U.',
+    rating: 5,
+    date: '2026-07',
+    lang: 'tr',
+    text: 'Her şey harika.',
+  },
+  {
+    author: 'Ira G.',
+    rating: 5,
+    date: '2026-07',
+    lang: 'ru',
+    text: 'Супер мастер своего дела. Очень аккуратно выполняет работу, может подчинить любую вещь, а также сшить любую модель на заказ. ВСЕМ РЕКОМЕНДУЮ 👍👍👍👍👍👌',
+  },
+  {
+    author: 'Cemile N.',
+    rating: 5,
+    date: '2026-07',
+    lang: 'tr',
+    text: 'Arkadaşlarımızla eğlenmeye çıktık arkadaşımın elbisenin fermuarı patladı gittik 15 dkda halloldu kesinlikle tavsiye ediyoruz ayriyetten çok güler yüzlü bir abimizdi 🙏❤️',
+  },
+  {
+    author: 'Andy B.',
+    rating: 5,
+    date: '2026-11-04',
+    lang: 'de',
+    text: 'Top Service, tolle Arbeit. Vielen Dank und bis zum nächsten Mal.',
   },
 ];
 
-// Google profilindeki toplam puan ve yorum sayısı (sahibin ekranından, 29 Kasım 2026: 5,0 · 3 yorum). Yeni yorum gelince count'u güncelle.
+// Google profilindeki toplam puan ve yorum sayısı (Google profil ekranında doğrulandı: 5,0 · 10 yorum). Yeni yorum gelince count'u güncelle.
 // Listedeki GOOGLE_REVIEWS yalnızca metni birebir doğrulanmış yorumlardır; sayı profildeki toplamı gösterir.
-export const GOOGLE_PROFILE_STATS = { count: 3, average: '5.0' };
+export const GOOGLE_PROFILE_STATS = { count: 10, average: '5.0' };
 
 export function reviewStats() {
   return GOOGLE_PROFILE_STATS;

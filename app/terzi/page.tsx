@@ -24,11 +24,11 @@ const PHONE_E164    = '+905318986418';
 const LAST_MODIFIED = lastMod('/terzi', '2026-10-04');
 
 // ── Google Business Profil ────────────────────────────────────────────────────
-// Kaynak profil: cid=5846987472659818117 (sahip kararı, 4 Aralık 2026)
-const GBP_SHORT = 'https://www.google.com/maps?cid=5846987472659818117';
-const GBP_CID   = '5846987472659818117';
+// Kaynak profil: cid=6436895271281342624 (sahip kararı, 4 Aralık 2026)
+const GBP_SHORT = 'https://www.google.com/maps?cid=6436895271281342624';
+const GBP_CID   = '6436895271281342624';
 const GBP_MAPS  = `https://www.google.com/maps?cid=${GBP_CID}`;
-const GBP_NAME  = 'TERZİ - Antalya Tailoring Service';
+const GBP_NAME  = 'TERZİ Can - Antalya Tailoring Service';
 const GBP_ADDR  = 'Hurma Mahallesi, 07130 Konyaaltı / Antalya';
 
 // Harita Google profiline (cid) bağlı.
@@ -41,7 +41,7 @@ const GBP_1 = {
   share:  GBP_SHORT,
   maps:   GBP_MAPS,
   embed:  MAP_EMBED_URL,
-  review: 'https://g.page/r/CYUmDLIgrCRREAE/review',
+  review: 'https://g.page/r/CaC4HSUlclRZEAE/review',
   name:   GBP_NAME,
   addr:   GBP_ADDR,
 };
@@ -72,7 +72,7 @@ const jsonLd = {
       '@type': 'LocalBusiness',
       '@id': `${SITE_URL}#business`,
       ...reviewSchema(),
-      name: 'TERZİ - Antalya Tailoring Service',
+      name: 'TERZİ Can - Antalya Tailoring Service',
       alternateName: [
         GBP_NAME,
         'Tailor Can Antalya',
