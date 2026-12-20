@@ -890,7 +890,7 @@ export default function ElbiseDikimiClient() {
 
             <div className="location-btns">
               <a
-                href="https://www.google.com/maps?cid=5846987472659818117"
+                href="https://www.google.com/maps?cid=6436895271281342624"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-map"
@@ -917,7 +917,7 @@ export default function ElbiseDikimiClient() {
             aria-label="Terzi Can Konyaaltı konum haritası"
           >
             <iframe
-              src="https://www.google.com/maps?cid=5846987472659818117&z=17&output=embed"
+              src="https://www.google.com/maps?cid=6436895271281342624&z=17&output=embed"
               width="100%"
               height="100%"
               style={{ border: 0, display: 'block' }}
@@ -953,7 +953,7 @@ export default function ElbiseDikimiClient() {
           <a href="/terzi">Terzi Can Ana Sayfa</a>
           <a href="/online-terzi-hizmeti">Online Terzi Hizmeti</a>
           <a href="/terzi/bay-terzi-antalya">Bay Tailor</a>
-          <a href="https://www.google.com/maps?cid=5846987472659818117" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.google.com/maps?cid=6436895271281342624" target="_blank" rel="noopener noreferrer">
             Google Haritalar
           </a>
         </nav>

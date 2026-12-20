@@ -20,12 +20,12 @@ const OG_IMG    = `${BASE_URL}/og/antalya-terzi-can-dikim-tamir-tadilat.jpg`;
 
 // Tek konum: Hurma, Konyaaltı (Google Business Profile)
 const GBP1 = {
-  name:  'TERZİ - Antalya Tailoring Service',
+  name:  'TERZİ Can - Antalya Tailoring Service',
   addr:  'Hurma Mahallesi, 07130 Konyaaltı / Antalya',
-  maps:  'https://www.google.com/maps?cid=5846987472659818117',
-  short: 'https://www.google.com/maps?cid=5846987472659818117',
-  embed: 'https://www.google.com/maps?cid=5846987472659818117&z=17&output=embed',
-  review:'https://g.page/r/CYUmDLIgrCRREAE/review'
+  maps:  'https://www.google.com/maps?cid=6436895271281342624',
+  short: 'https://www.google.com/maps?cid=6436895271281342624',
+  embed: 'https://www.google.com/maps?cid=6436895271281342624&z=17&output=embed',
+  review:'https://g.page/r/CaC4HSUlclRZEAE/review'
 };
 
 export const metadata: Metadata = {

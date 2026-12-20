@@ -14,7 +14,7 @@ import { hotelKwDesc } from '@/lib/kw-desc';
 import { photoPrice } from '@/lib/meta-fit';
 const HOME_URL = 'https://swaphubs.com';
 const PHONE_TEL = '+905318986418';
-const MAPS = 'https://www.google.com/maps?cid=5846987472659818117';
+const MAPS = 'https://www.google.com/maps?cid=6436895271281342624';
 const BASE_PATH = '/ru/vyezdnoy-portnoy-antalya';
 
 export const dynamicParams = false;
@@ -85,7 +85,7 @@ export default async function BelekLaraGuzelobaSideRuPage({ params }: { params: 
         '@id': `${url}#service`,
         name: `Выездной портной ${r.name} — Забор и Доставка`,
         serviceType: 'Clothing Alterations & Mobile Tailoring',
-        provider: { '@type': 'LocalBusiness', name: 'TERZİ - Antalya Tailoring Service', telephone: PHONE_TEL, url: `${HOME_URL}/terzi`, image: `${HOME_URL}/og/antalya-terzi-can-dikim-tamir-tadilat.jpg`, priceRange: '$$' },
+        provider: { '@type': 'LocalBusiness', name: 'TERZİ Can - Antalya Tailoring Service', telephone: PHONE_TEL, url: `${HOME_URL}/terzi`, image: `${HOME_URL}/og/antalya-terzi-can-dikim-tamir-tadilat.jpg`, priceRange: '$$' },
         areaServed: { '@type': 'Place', name: `${r.name}, Antalya` },
         description: seoContent.body2,
         url,

@@ -19,8 +19,8 @@ export const OG_IMAGES = [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: 'T
 export const PHONE_E164 = '+905318986418';
 export const PHONE_DISPLAY = '+90 531 898 64 18';
 export const WA_NUMBER = '905318986418';
-export const MAPS_URL = 'https://www.google.com/maps?cid=5846987472659818117';
-export const GOOGLE_REVIEW_URL = 'https://g.page/r/CYUmDLIgrCRREAE/review';
+export const MAPS_URL = 'https://www.google.com/maps?cid=6436895271281342624';
+export const GOOGLE_REVIEW_URL = 'https://g.page/r/CaC4HSUlclRZEAE/review';
 /** Aynı işletmenin diğer RESMÎ web sitesi (iki site de resmîdir; her biri kendi adresinde canonical kalır). */
 export const OTHER_OFFICIAL_SITE = 'https://terzihizmeti.com.tr';
 export const OTHER_OFFICIAL_BUSINESS_ID = `${OTHER_OFFICIAL_SITE}/#business`;
@@ -32,7 +32,7 @@ export const AREA_SERVED = ['Konyaaltı', 'Kemer', 'Hurma', 'Liman', 'Sarısu', 
 
 export const BUSINESS = {
   id: BUSINESS_ID,
-  name: 'TERZİ - Antalya Tailoring Service', // Google profil adıyla birebir aynı
+  name: 'TERZİ Can - Antalya Tailoring Service', // terzihizmeti.com.tr ile aynı işletme profili (Google profil adıyla birebir)
   legalShortName: 'Terzi Can',
   alternateName: [
     'Terzi Can',
@@ -41,7 +41,11 @@ export const BUSINESS = {
     'Tailor Can Antalya',
     'Портной Кан Анталья',
     'Schneider Can Antalya',
+    'Konyaaltı Terzi',
+    'Terzi Hizmeti Antalya',
+    'Dikiş Atölyesi Antalya',
   ],
+  slogan: 'Fotoğraf at, fiyat al',
   phone: PHONE_E164,
   phoneDisplay: PHONE_DISPLAY,
   priceRange: '₺₺',
@@ -91,6 +95,9 @@ export function businessCore() {
     paymentAccepted: b.payments,
     knowsLanguage: [...b.languages],
     foundingDate: b.foundingYear,
+    slogan: b.slogan,
+    additionalType: ['https://schema.org/SewingService'],
+    alternateName: [...b.alternateName],
     image: b.image,
     hasMap: MAPS_URL,
     address: { '@type': 'PostalAddress', ...b.address },
