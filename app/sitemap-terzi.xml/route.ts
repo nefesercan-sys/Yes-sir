@@ -64,6 +64,7 @@ export async function GET() {
     { url: `${BASE_URL}/terzi/mont-tamiri-tadilati-antalya`, priority: '0.85', freq: 'weekly' },
     { url: `${BASE_URL}/terzi/kaban-palto-tadilati-antalya`, priority: '0.80', freq: 'weekly' },
     { url: `${BASE_URL}/terzi/yelek-tamiri-tadilati-antalya`, priority: '0.80', freq: 'weekly' },
+    { url: `${BASE_URL}/terzi/fiyatlar`, priority: '0.90', freq: 'weekly' },
     // Sık sorulan sorular merkezi (4 dil)
     { url: `${BASE_URL}/terzi/sik-sorulan-sorular`, priority: '0.85', freq: 'weekly', alt: { tr: `${BASE_URL}/terzi/sik-sorulan-sorular`, en: `${BASE_URL}/en/tailor-faq-antalya`, ru: `${BASE_URL}/ru/chasto-zadavaemye-voprosy-portnoy-antalya`, de: `${BASE_URL}/de/haeufige-fragen-schneider-antalya`, 'x-default': `${BASE_URL}/terzi/sik-sorulan-sorular` } },
     { url: `${BASE_URL}/en/tailor-faq-antalya`, priority: '0.80', freq: 'weekly', alt: { tr: `${BASE_URL}/terzi/sik-sorulan-sorular`, en: `${BASE_URL}/en/tailor-faq-antalya`, ru: `${BASE_URL}/ru/chasto-zadavaemye-voprosy-portnoy-antalya`, de: `${BASE_URL}/de/haeufige-fragen-schneider-antalya`, 'x-default': `${BASE_URL}/terzi/sik-sorulan-sorular` } },

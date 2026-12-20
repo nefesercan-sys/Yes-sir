@@ -478,7 +478,7 @@ export const SERVICES: Service[] = [
   {
     id: 'tisort', icon: '👕', time: 'repair',
     damage: true,
-    rows: { tr: [['Şort kısaltma', '₺200\'den'], ['Şort daraltma', '₺200\'den'], ['Tişört kısaltma ve daraltma', '₺200\'den'], ['Yırtık, sökük, yanık ve delik tamiri', 'Fotoğrafa göre']]},
+    rows: { tr: [['Şort kısaltma', '₺200\'den'], ['Şort daraltma', '₺200\'den'], ['Şort fermuar değişimi', '₺300\'den'], ['Tişört kısaltma ve daraltma', '₺200\'den'], ['Yırtık, sökük, yanık ve delik tamiri', 'Fotoğrafa göre']]},
     slug: { tr: 'tisort-sort-tadilati', en: 'tshirt-shorts-alteration', ru: 'podgonka-futbolok-shortov', de: 'tshirt-shorts-aendern' },
     name: { tr: 'Tişört ve Şort Tadilatı', en: 'T-shirt & Shorts Alteration', ru: 'Подгонка футболок и шортов', de: 'T-Shirt und Shorts ändern' },
     q: { tr: 'tişört şort tadilatı', en: 'shorts alteration', ru: 'подгонка шортов', de: 'Shorts ändern' },
