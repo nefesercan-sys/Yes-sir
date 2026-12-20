@@ -5,6 +5,7 @@
 // Veri: lib/seo-data.ts. Sadece doğrulanmış bilgi kullanılır (bkz. dosya başlığı).
 // ============================================================
 import { RICH } from '@/lib/seo-rich';
+import { RICH_I18N, type RichL } from '@/lib/seo-rich-i18n';
 import IcerikEk from '@/components/terzi/IcerikEk';
 import YakinTerziBlok from '@/components/terzi/YakinTerziBlok';
 import KargoKisaNot from '@/components/terzi/KargoKisaNot';
@@ -971,7 +972,9 @@ export function ServicePage({ lang, s }: { lang: Lang; s: Service }) {
   const nmLow = lang === 'en' ? s.name.en.toLowerCase() : lang === 'tr' ? s.name.tr.toLocaleLowerCase('tr-TR') : s.name[lang];
   // Perde otel odasıyla ilgili değil: otel sorusu (2. soru) perde sayfasında gösterilmez
   const af = angleFaq(lang, nmLow);
-  const rich = lang === 'tr' ? RICH[s.id] : undefined;
+  const rich = lang === 'tr'
+    ? (RICH[s.id] ? { ...RICH[s.id], label: 'Kısa cevap:', eyebrow: 'Süreç', stepsH: `${s.name.tr} Nasıl İlerler?`, cur: 'TRY' as const } as RichL : undefined)
+    : (RICH_I18N as Record<string, Record<string, RichL>>)[lang]?.[s.id];
   const faq = [...(s.id === 'perde' ? af.slice(0, 1) : af), ...serviceFaq(lang, s), ...(rich ? rich.faq : [])] as [string, string][];
   const price = priceOf(lang, s);
   const waMsg = {
@@ -1007,7 +1010,7 @@ export function ServicePage({ lang, s }: { lang: Lang; s: Service }) {
         ...(lang === 'tr' ? (s.priceFrom ? { offers: { '@type': 'Offer', priceCurrency: 'TRY', price: String(s.priceFrom), priceSpecification: { '@type': 'PriceSpecification', priceCurrency: 'TRY', minPrice: String(s.priceFrom) } } } : {}) : (EUR_FROM[s.id] ? { offers: { '@type': 'Offer', priceCurrency: 'EUR', price: String(EUR_FROM[s.id]), priceSpecification: { '@type': 'PriceSpecification', priceCurrency: 'EUR', minPrice: String(EUR_FROM[s.id]) } } } : {})),
       },
       ...(rich ? [{
-        '@type': 'HowTo', '@id': `${url}#howto`, name: `${s.name[lang]} nasıl ilerler?`, inLanguage: lang,
+        '@type': 'HowTo', '@id': `${url}#howto`, name: rich.stepsH, inLanguage: lang,
         step: rich.steps.map(([n, t]) => ({ '@type': 'HowToStep', name: n, text: t })),
       }] : []),
       {
@@ -1019,8 +1022,8 @@ export function ServicePage({ lang, s }: { lang: Lang; s: Service }) {
   if (rich) {
     const svc = (jsonLd['@graph'] as Record<string, unknown>[]).find((n) => n['@id'] === `${url}#service`);
     if (svc) svc.offers = {
-      '@type': 'AggregateOffer', priceCurrency: 'TRY', lowPrice: String(Math.min(...rich.offers.map((o) => o[1]))), offerCount: rich.offers.length,
-      offers: rich.offers.map(([n, p]) => ({ '@type': 'Offer', name: n, price: String(p), priceCurrency: 'TRY', priceValidUntil: '2027-12-31' })),
+      '@type': 'AggregateOffer', priceCurrency: rich.cur, lowPrice: String(Math.min(...rich.offers.map((o) => o[1]))), offerCount: rich.offers.length,
+      offers: rich.offers.map(([n, p]) => ({ '@type': 'Offer', name: n, price: String(p), priceCurrency: rich.cur, priceValidUntil: '2027-12-31' })),
     };
   }
 
@@ -1057,8 +1060,8 @@ export function ServicePage({ lang, s }: { lang: Lang; s: Service }) {
         {rich && (
           <section className="sl-sec" aria-labelledby="steps-h">
             <div className="sl-ctr" style={{ maxWidth: 720 }}>
-              <p className="sl-hero-desc" style={{ marginBottom: '1.2rem' }}><strong>Kısa cevap:</strong> {rich.short}</p>
-              <div className="sl-sec-head"><span className="sl-eyebrow">Süreç</span><h2 className="sl-sec-h sl-ff" id="steps-h">{s.name[lang]} Nasıl İlerler?</h2></div>
+              <p className="sl-hero-desc" style={{ marginBottom: '1.2rem' }}><strong>{rich.label}</strong> {rich.short}</p>
+              <div className="sl-sec-head"><span className="sl-eyebrow">{rich.eyebrow}</span><h2 className="sl-sec-h sl-ff" id="steps-h">{rich.stepsH}</h2></div>
               <div className="sl-howto-list">
                 {rich.steps.map(([k, v]) => (<div className="sl-howto-item" key={k}><div className="sl-howto-t">{k}</div><div className="sl-howto-d">{v}</div></div>))}
               </div>
