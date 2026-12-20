@@ -82,9 +82,9 @@ export const GOOGLE_REVIEWS: GoogleReview[] = [
   },
 ];
 
-// Google profilindeki toplam puan ve yorum sayısı (Google profil ekranında doğrulandı: 5,0 · 10 yorum). Yeni yorum gelince count'u güncelle.
+// Google profilindeki toplam puan ve yorum sayısı (Google profil ekranında doğrulandı: 5,0 · 53 yorum). Yeni yorum gelince count'u güncelle.
 // Listedeki GOOGLE_REVIEWS yalnızca metni birebir doğrulanmış yorumlardır; sayı profildeki toplamı gösterir.
-export const GOOGLE_PROFILE_STATS = { count: 10, average: '5.0' };
+export const GOOGLE_PROFILE_STATS = { count: 53, average: '5.0' };
 
 export function reviewStats() {
   return GOOGLE_PROFILE_STATS;
