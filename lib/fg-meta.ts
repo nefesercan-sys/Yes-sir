@@ -156,9 +156,9 @@ const FG_SERVICE: Record<string, Row> = {
     de: { t: "Kleider nach Maß nähen: Leinen, Baumwolle | Terzi Can", d: "Kleider, Hemden und Outfits aus Leinen oder Baumwolle in Antalya nach Maß, für Damen und Herren, nach Ihrem Modell.", kw: ["Kleid nach Maß", "Maßschneiderei Antalya", "Leinenkleid nähen lassen", "Baumwollkleidung nach Maß"] },
   },
   "elbise-tamir": {
-    en: { t: "Dress Repair & Alteration Antalya, Torn Seams | Terzi Can", d: "Dress repairs in Antalya: take in, shorten, fix straps and sleeves, close open seams and tears.", kw: ["dress repair", "dress alteration Antalya", "mend torn clothes", "shorten dress", "take in dress"] },
-    ru: { t: "Ремонт и переделка платьев, Анталья, швы | Terzi Can", d: "Ремонт платьев в Анталье: ушить, укоротить, поправить бретели и рукава, зашить швы и порывы.", kw: ["ремонт платья", "переделка платья Анталья", "зашить порванную одежду", "ушить платье"] },
-    de: { t: "Kleider ändern & reparieren in Antalya, Nähte | Terzi Can", d: "Kleider in Antalya reparieren: enger machen, kürzen, Träger und Ärmel richten, offene Nähte und Risse schließen.", kw: ["Kleid ändern", "Kleid reparieren Antalya", "Riss nähen lassen", "Kleid kürzen"] },
+    en: { t: "Dress Hemming & Alteration Antalya, Torn Seams | Terzi Can", d: "Dress repairs in Antalya: take in, shorten, fix straps and sleeves, close open seams and tears.", kw: ["dress hemming Antalya", "dress repair", "dress alteration Antalya", "mend torn clothes", "shorten dress", "take in dress", "hem a dress"] },
+    ru: { t: "Подшив и подгонка платьев, Анталья, швы | Terzi Can", d: "Ремонт платьев в Анталье: ушить, укоротить, поправить бретели и рукава, зашить швы и порывы.", kw: ["ремонт платья", "переделка платья Анталья", "зашить порванную одежду", "ушить платье"] },
+    de: { t: "Kleider kürzen & ändern in Antalya, Nähte | Terzi Can", d: "Kleider in Antalya reparieren: enger machen, kürzen, Träger und Ärmel richten, offene Nähte und Risse schließen.", kw: ["Kleid ändern", "Kleid reparieren Antalya", "Riss nähen lassen", "Kleid kürzen"] },
   },
   "gelinlik-abiye": {
     en: { t: "Wedding & Evening Dress Alteration | Terzi Can", d: "Wedding and evening dress alterations in Antalya: bodice, hem, corset and straps, with fittings. Hotel service possible.", kw: ["wedding dress alteration", "evening gown alteration", "bridal gown alterations Antalya", "prom dress alteration"] },
