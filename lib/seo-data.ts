@@ -265,8 +265,8 @@ export const SERVICES: Service[] = [
     damage: true,
     rows: { tr: [['Elbise boyu kısaltma', '₺200\'den'], ['Elbise daraltma', '₺200\'den'], ['Askı ve kol ayarı', 'Fotoğrafa göre'], ['Yırtık ve sökük dikimi', 'Fotoğrafa göre'], ['Yanık ve delik tamiri', 'Fotoğrafa göre']]},
     slug: { tr: 'elbise-tamiri-tadilati', en: 'dress-repair-alteration', ru: 'remont-i-pereshiv-platya', de: 'kleid-aendern-reparieren' },
-    name: { tr: 'Elbise Tamiri ve Tadilatı', en: 'Dress Repair & Alteration', ru: 'Ремонт и переделка платьев', de: 'Kleider ändern und reparieren' },
-    q: { tr: 'elbise tamiri ve tadilatı', en: 'clothing repair and alterations', ru: 'ремонт и переделка одежды', de: 'Kleidung ändern und reparieren' },
+    name: { tr: 'Elbise Tamiri ve Tadilatı', en: 'Dress Hemming & Alteration', ru: 'Подшив и подгонка платьев', de: 'Kleider kürzen und ändern' },
+    q: { tr: 'elbise tamiri ve tadilatı', en: 'dress hemming and alterations', ru: 'подшить и ушить платье', de: 'Kleid kürzen und ändern' },
     intro: {
       tr: 'Elbise daraltma, kısaltma, askı ve kol ayarı, sökük dikimi ve onarım işlerini yapıyoruz. Gündelik elbiseden özel gün elbisesine kadar her kıyafet için ölçü provayla alınır.',
       en: 'We take in, shorten and repair dresses, adjust straps and sleeves, and fix seams. Everything from everyday dresses to special-occasion outfits is fitted on you.',
@@ -275,7 +275,7 @@ export const SERVICES: Service[] = [
     },
     vars: {
       tr: ['tamir tadilat', 'söküğü dikme', 'yırtık tamiri', 'kıyafet tamiri', 'bay bayan tamir tadilat', 'elbise tamiri', 'elbise tadilatı', 'elbise daraltma', 'elbise kısaltma', 'elbise tamiri terzi', 'kıyafet tadilatı', 'her türlü kıyafet tadilatı'],
-      en: ['clothing repair', 'mend torn clothes', 'sewing repair men and women', 'dress alteration', 'dress repair', 'dress tailor near me', 'shorten dress', 'take in dress', 'clothing alterations'],
+      en: ['clothing repair', 'mend torn clothes', 'sewing repair men and women', 'dress alteration', 'dress repair', 'dress tailor near me', 'shorten dress', 'take in dress', 'hem a dress', 'dress alterations for holiday', 'clothing alterations'],
       ru: ['ремонт и переделка одежды', 'зашить дырку на одежде', 'зашить порванную одежду', 'ремонт одежды мужской и женской', 'переделка платья', 'ремонт платья', 'ушить платье', 'укоротить платье', 'ателье по ремонту одежды', 'подгонка платья по фигуре'],
       de: ['Kleidung ändern lassen', 'Kleidung reparieren', 'Riss nähen lassen', 'Loch flicken Schneider', 'Kleid ändern', 'Kleid reparieren', 'Kleid kürzen', 'Kleid enger machen', 'Änderungsschneiderei Kleid', 'Kleidung ändern lassen'],
     },

@@ -76,6 +76,17 @@ export const RICH: Record<string, Rich> = {
       HOME,
     ],
   },
+  'elbise-tamir': {
+    short: "Elbise kısaltma ve elbise daraltma ₺200'den başlar; abiye ve gece elbisesi tadilatı ₺600'den. Yanık, delik ve yırtık onarımında net fiyat fotoğrafa göre söylenir. Fotoğrafını WhatsApp'tan gönderin, fiyatı hemen alın.",
+    offers: [['Elbise Kısaltma', 200], ['Elbise Daraltma', 200], ['Elbise Boyu Kısaltma', 200]],
+    steps: [STEP_PHOTO, STEP_BRING, ['Boy İşaretlenir ve Dikilir', 'Elbise boyu üzerinizdeyken ve giyeceğiniz ayakkabıyla işaretlenir; kısaltma veya daraltma yapılır.'], STEP_DONE],
+    faq: [
+      ['Elbise kısaltma ne kadar?', "Elbise kısaltma ve daraltma ₺200'den başlar; abiye elbiselerde fiyat ₺600'den başlar. Net fiyat kumaşa göre, fotoğrafla WhatsApp'tan söylenir."],
+      ['Elbise boyu nasıl kısaltılır?', 'Boy, elbise üzerinizdeyken ve giyeceğiniz ayakkabıyla işaretlenir; kumaşa ve astara göre uygun yöntemle kısaltılır.'],
+      ['Elbise daraltma yapılıyor mu?', "Evet. Elbise daraltma ₺200'den başlar; yapılabilirlik kumaşa ve dikiş yapısına göre fotoğraftan değerlendirilir."],
+      HOME,
+    ],
+  },
   etek: {
     short: "Etek kısaltma ve daraltma ₺200'den, bel daraltma ₺200'den başlar; abiye ve gece elbisesi tadilatı ₺600'den. Fotoğrafını WhatsApp'tan gönderin, fiyatı hemen alın.",
     offers: [['Etek Kısaltma', 200], ['Etek Daraltma', 200], ['Etek Bel Daraltma', 200]],
